@@ -3,12 +3,12 @@
 # 🚀 TIRIPS Hanareum Platform
 
 **Ultra-Lightweight Pure-Rust AI Office, Engineering (CAD/PCB/FEM/LabPlot) & Enterprise Cloud Platform**
-*Windows · macOS (Apple Silicon & Intel) · Linux — Single Native Binary (Zero Python / Node.js Required)*
+*Windows 10/11 · macOS Universal (Apple Silicon & Intel) · Linux — Single Native Binary (Zero Python / Node.js / VC++ Required)*
 
 [![한국어](https://img.shields.io/badge/🇰🇷_한국어-README.md-0F623C?style=for-the-badge)](./README.md)
 [![English](https://img.shields.io/badge/🇺🇸_English-README.en.md-1E3A8A?style=for-the-badge)](./README.en.md)
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-7C2D12?style=for-the-badge)](./README.ru.md)
-[![Download Latest](https://img.shields.io/badge/📦_Download_Binaries-v0.8.0-0F623C?style=for-the-badge)](https://github.com/minho-source/hanareum-releases/releases/latest)
+[![Download Latest](https://img.shields.io/badge/📦_Download_Binaries-v0.8.1-0F623C?style=for-the-badge)](https://github.com/minho-source/hanareum-releases/releases/latest)
 
 </div>
 
@@ -24,16 +24,20 @@ With a **single portable executable** (zero Python, Node.js, or Docker dependenc
 
 ---
 
-## 📦 1. 60-Second Installation & Launch
+## 📦 1. 60-Second Installation & Launch (v0.8.1 Universal Zero-Crash Edition)
 
-👉 **[Download Official v0.8.0 Binaries](https://github.com/minho-source/hanareum-releases/releases/latest)**
+👉 **[Download Official v0.8.1 Binaries](https://github.com/minho-source/hanareum-releases/releases/latest)**
 
 | Operating System | Archive File | Quick Start |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.8.0-Windows-x64.zip` | 1. Extract ZIP<br>2. Double-click `hanareum.exe`<br>3. Open `http://127.0.0.1:1900` in your browser |
-| **macOS Apple Silicon (M1–M4)** | `TIRIPS-Hanareum-v0.8.0-macOS-AppleSilicon.tar.gz` | 1. Extract `.tar.gz` and open Terminal in that folder<br>2. Run `xattr -dr com.apple.quarantine . && chmod +x hanareum && ./hanareum`<br>3. Open `http://127.0.0.1:1900` |
-| **macOS Intel (x64)** | `TIRIPS-Hanareum-v0.8.0-macOS-Intel.tar.gz` | 1. Extract `.tar.gz` and open Terminal in that folder<br>2. Run `xattr -dr com.apple.quarantine . && chmod +x hanareum && ./hanareum`<br>3. Open `http://127.0.0.1:1900` |
-| **Linux (Ubuntu / Debian / RHEL x64)** | `TIRIPS-Hanareum-v0.8.0-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.8.0-Linux-x64.tar.gz`<br>2. `chmod +x hanareum && ./hanareum`<br>3. Open `http://127.0.0.1:1900` |
+| **Windows 10 / 11 (x64)**<br>*(Static CRT · Zero VCRUNTIME140.dll · Legacy Win10 Safe)* | `TIRIPS-Hanareum-v0.8.1-Windows-x64.zip` | 1. **Extract ZIP to a normal folder (e.g., Desktop)**<br>2. Double-click `hanareum.exe` (or `한아름_시작하기_자동권한.bat`)<br>3. Click **Yes** on the UAC prompt *(or click No on restricted lab PCs to auto-fallback smoothly to Standard User mode)*<br>4. Your browser automatically opens `http://127.0.0.1:1900` |
+| **macOS Universal (Apple Silicon M1–M4 + Intel)**<br>*(macOS 10.15 / 11+ · Ad-Hoc Signed)* | `TIRIPS-Hanareum-v0.8.1-macOS-Universal.tar.gz` | 1. Extract `.tar.gz` and double-click **`Start_Hanareum_macOS.command`**<br>*(or Terminal: `xattr -dr com.apple.quarantine . && chmod +x hanareum && ./hanareum`)*<br>2. Browser opens automatically at `http://127.0.0.1:1900` |
+| **Linux (Ubuntu 22.04+ / Debian / RHEL x64)** | `TIRIPS-Hanareum-v0.8.1-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.8.1-Linux-x64.tar.gz`<br>2. `./start_hanareum.sh` (or `./hanareum`)<br>3. Open `http://127.0.0.1:1900` |
+
+> 🛡️ **v0.8.1 Zero-Crash Launch Highlights**:
+> - **Duplicate Double-Click Safe**: Double-clicking `hanareum.exe` again while already running smoothly opens your existing browser tab instead of crashing on port conflict.
+> - **Automatic Port Fallback**: If port `1900` is occupied by SSDP/Hyper-V/another app, Hanareum automatically shifts to `1901–1920` and opens the active URL.
+> - **Crash Diagnostics & UI Recovery**: Writes `hanareum-error.log` + pauses interactive console on fatal startup errors, auto-backs up corrupted `config.toml`, and wraps the UI in a 1-click React `ErrorBoundary`.
 
 > 💡 **Background Safety**: Closing your browser tab does **NOT** kill running AI tasks. To cleanly stop the local agent server, click **`⏻ Stop Agent Server`** at the bottom-left of the sidebar.
 
@@ -82,7 +86,8 @@ Small local models (2B–8B) achieve dramatically higher JSON tool-calling accur
 - **VESTA · ParaView · Blender · Obsidian · Zotero**: Built-in crystal structure presets, VTK field exports, studio rendering, and automated Markdown lab notebooks.
 - **HiDPI Window Capture & Verification**: `desktop_list_windows` → `desktop_capture_window` (Windows Per-Monitor DPI v2 `PrintWindow`) → `image_inspect` (blank/crop detector) + binary-safe `fs_copy_file` / `fs_move_file` / `fs_stat`.
 
-### ④ Enterprise Security Shield (`/#security`) & Smartphone Remote Control (`/#channels`)
+### ④ Enterprise Security Shield (`/#security`) & WhatsApp / Telegram / Tailscale Remote Control (`/#channels`)
+- **💬 WhatsApp 3-Mode Integration (NEW in v0.8.1)**: Connect via **1-click WhatsApp Web QR login** (zero API key), **Official Meta WhatsApp Business Cloud API v21.0** (two-way webhook with HMAC-SHA256 verification, `/models`/`/agents`/`/schedule` remote control & morning briefings), or a self-hosted **WAHA / Evolution API** bridge.
 - **Real-Time Exfiltration Guard**: 60-second egress monitor, OS firewall/startup/secret scanner, and 7 local cybersecurity LLM presets (`Cisco Foundation-Sec 8B`, `Llama Guard 3`, etc.).
 - **Tailscale Smartphone Access**: 3-step setup with offline SVG QR code to control your desktop Hanareum workspace securely from any phone over Tailscale HTTPS (`:8447`).
 - **Multi-Browser Automation (`/#browser`)**: Supports Google Chrome (CDP), lightweight Mozilla Firefox (W3C WebDriver BiDi), Edge, and Brave with mandatory verbatim source URL links.

@@ -3,12 +3,12 @@
 # 🚀 TIRIPS Hanareum Platform (Ханарым)
 
 **Сверхлёгкая ИИ-платформа на чистом Rust для офиса, инженерии (САПР/PCB/FEM/LabPlot) и корпоративного облака**
-*Windows · macOS (Apple Silicon и Intel) · Linux — один исполняемый файл без Python и Node.js*
+*Windows 10/11 · macOS Universal (Apple Silicon и Intel) · Linux — один исполняемый файл без Python, Node.js и VC++*
 
 [![한국어](https://img.shields.io/badge/🇰🇷_한국어-README.md-0F623C?style=for-the-badge)](./README.md)
 [![English](https://img.shields.io/badge/🇺🇸_English-README.en.md-1E3A8A?style=for-the-badge)](./README.en.md)
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-7C2D12?style=for-the-badge)](./README.ru.md)
-[![Скачать релиз](https://img.shields.io/badge/📦_Скачать_v0.8.0-Бинарники-0F623C?style=for-the-badge)](https://github.com/minho-source/hanareum-releases/releases/latest)
+[![Скачать релиз](https://img.shields.io/badge/📦_Скачать_v0.8.1-Бинарники-0F623C?style=for-the-badge)](https://github.com/minho-source/hanareum-releases/releases/latest)
 
 </div>
 
@@ -24,16 +24,17 @@
 
 ---
 
-## 📦 1. Установка и запуск за 60 секунд
+## 📦 1. Установка и запуск за 60 секунд (v0.8.1 — универсальная защита от вылетов)
 
-👉 **[Перейти на страницу загрузки последней версии v0.8.0](https://github.com/minho-source/hanareum-releases/releases/latest)**
+👉 **[Перейти на страницу загрузки последней версии v0.8.1](https://github.com/minho-source/hanareum-releases/releases/latest)**
 
 | Операционная система | Архив для скачивания | Запуск и подключение |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.8.0-Windows-x64.zip` | 1. Распакуйте ZIP-архив<br>2. Запустите `hanareum.exe`<br>3. Откройте в браузере `http://127.0.0.1:1900` |
-| **macOS Apple Silicon (M1–M4)** | `TIRIPS-Hanareum-v0.8.0-macOS-AppleSilicon.tar.gz` | 1. Распакуйте архив и откройте терминал в этой папке<br>2. Выполните: `xattr -dr com.apple.quarantine . && chmod +x hanareum && ./hanareum`<br>3. Откройте `http://127.0.0.1:1900` |
-| **macOS Intel (x64)** | `TIRIPS-Hanareum-v0.8.0-macOS-Intel.tar.gz` | 1. Распакуйте архив и откройте терминал в этой папке<br>2. Выполните: `xattr -dr com.apple.quarantine . && chmod +x hanareum && ./hanareum`<br>3. Откройте `http://127.0.0.1:1900` |
-| **Linux (Ubuntu / Debian / RHEL x64)** | `TIRIPS-Hanareum-v0.8.0-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.8.0-Linux-x64.tar.gz`<br>2. `chmod +x hanareum && ./hanareum`<br>3. Откройте `http://127.0.0.1:1900` |
+| **Windows 10 / 11 (x64)**<br>*(Статическая CRT · Без VCRUNTIME140.dll)* | `TIRIPS-Hanareum-v0.8.1-Windows-x64.zip` | 1. **Полностью распакуйте ZIP в обычную папку (например, на Рабочий стол)**<br>2. Дважды кликните `hanareum.exe` (или `한아름_시작하기_자동권한.bat`)<br>3. Подтвердите UAC *(при отказе или отсутствии прав администратора программа автоматически запустится в обычном режиме)*<br>4. Браузер автоматически откроет `http://127.0.0.1:1900` |
+| **macOS Universal (M1–M4 + Intel в одном файле)**<br>*(macOS 10.15 / 11+ · Ad-hoc подпись)* | `TIRIPS-Hanareum-v0.8.1-macOS-Universal.tar.gz` | 1. Распакуйте архив и дважды кликните **`Start_Hanareum_macOS.command`**<br>*(или в терминале: `xattr -dr com.apple.quarantine . && chmod +x hanareum && ./hanareum`)*<br>2. Браузер автоматически откроет `http://127.0.0.1:1900` |
+| **Linux (Ubuntu 22.04+ / Debian / RHEL x64)** | `TIRIPS-Hanareum-v0.8.1-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.8.1-Linux-x64.tar.gz`<br>2. `./start_hanareum.sh` (или `./hanareum`)<br>3. Откройте `http://127.0.0.1:1900` |
+
+> 🛡️ **Защита от сбоев в v0.8.1**: повторный двойной клик просто открывает текущую вкладку браузера вместо вылета; при занятости порта `1900` сервер автоматически переходит на `1901–1920`; при ошибках создаётся `hanareum-error.log`, а интерфейс защищён экраном автовосстановления React `ErrorBoundary`.
 
 > 💡 **Фоновая работа**: случайное закрытие вкладки браузера **не прерывает** выполняемые задачи ИИ. Для полной остановки сервера нажмите кнопку **`⏻ Остановить сервер`** в левом нижнем углу интерфейса.
 
@@ -82,7 +83,8 @@
 - **VESTA · ParaView · Blender · Obsidian · Zotero**: пресеты кристаллических решёток, поля VTK, рендеринг Blender и автоматическое ведение лабораторных заметок.
 - **Точный захват окон HiDPI**: `desktop_list_windows` → `desktop_capture_window` → `image_inspect` (контроль пустых/обрезанных кадров) + бинарные файловые операции `fs_copy_file` / `fs_move_file` / `fs_stat`.
 
-### ④ Защита от утечек (`/#security`) и удалённый доступ со смартфона (`/#channels`)
+### ④ Защита от утечек (`/#security`) и удалённый доступ через WhatsApp / Telegram / Tailscale (`/#channels`)
+- **💬 Интеграция WhatsApp в 3 режимах (NEW в v0.8.1)**: быстрый вход по **QR в WhatsApp Web** (без API-ключей), официальный двусторонний бот **Meta WhatsApp Cloud API v21.0** (вебхуки + HMAC-SHA256 + команды `/models`, `/agents`, `/schedule` + утренние сводки) и поддержка локальных мостов **WAHA / Evolution API**.
 - **Центр корпоративной безопасности**: 60-секундный мониторинг исходящего трафика, аудит брандмауэра/автозагрузки и 7 локальных ИИ-моделей кибербезопасности (`Cisco Foundation-Sec 8B` и др.).
 - **Удалённое управление через Tailscale**: офлайн QR-код для безопасного доступа к рабочему столу Hanareum со смартфона по HTTPS (`:8447`).
 - **Мультибраузер (`/#browser`)**: Google Chrome (CDP), лёгкий Mozilla Firefox (WebDriver BiDi), Edge и Brave с обязательными кликабельными ссылками на источники.
