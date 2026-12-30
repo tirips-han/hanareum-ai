@@ -53,24 +53,24 @@
     <th width="50%">🌙 PowerPoint Studio — Тёмная тема (Редактирование слайдов)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/ppt_light.png" alt="PowerPoint Светлая тема" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/ppt_dark.png" alt="PowerPoint Тёмная тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_ppt_light.png" alt="PowerPoint Светлая тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_ppt_dark.png" alt="PowerPoint Тёмная тема" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Excel Pro — Светлая тема (Таблица ROI с формулами)</th>
     <th>🌙 Excel Pro — Тёмная тема (450+ функций и графики)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/excel_light.png" alt="Excel Pro Светлая тема" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/excel_dark.png" alt="Excel Pro Тёмная тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_excel_light.png" alt="Excel Pro Светлая тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_excel_dark.png" alt="Excel Pro Тёмная тема" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Word Pro — Светлая тема (Корпоративное предложение)</th>
     <th>🌙 Word Pro — Тёмная тема (Лента MS 365)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/word_light.png" alt="Word Pro Светлая тема" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/word_dark.png" alt="Word Pro Тёмная тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_word_light.png" alt="Word Pro Светлая тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_word_dark.png" alt="Word Pro Тёмная тема" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Редактор HWPX — Светлая тема</th>

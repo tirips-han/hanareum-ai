@@ -66,24 +66,24 @@ Create executive presentations, formula-backed Excel workbooks, corporate Word r
     <th width="50%">🌙 PowerPoint Studio — Dark Theme (Live Slide Editor)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/ppt_light.png" alt="PowerPoint Studio Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/ppt_dark.png" alt="PowerPoint Studio Dark" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_ppt_light.png" alt="PowerPoint Studio Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_ppt_dark.png" alt="PowerPoint Studio Dark" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Excel Pro — Light Theme (Corporate Navy ROI Workbook)</th>
     <th>🌙 Excel Pro — Dark Theme (450+ Formulas &amp; Live Charts)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/excel_light.png" alt="Excel Pro Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/excel_dark.png" alt="Excel Pro Dark" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_excel_light.png" alt="Excel Pro Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_excel_dark.png" alt="Excel Pro Dark" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Word Pro — Light Theme (Enterprise Proposal)</th>
     <th>🌙 Word Pro — Dark Theme (MS 365 Dual Ribbon)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/word_light.png" alt="Word Pro Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/word_dark.png" alt="Word Pro Dark" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_word_light.png" alt="Word Pro Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_word_dark.png" alt="Word Pro Dark" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Korean HWPX Studio — Light Theme</th>
@@ -100,12 +100,12 @@ Create executive presentations, formula-backed Excel workbooks, corporate Word r
 <br/>
 <table>
   <tr>
-    <td width="50%"><img src="./docs/screenshots/slides/slide_01.jpg" alt="Cover Slide" width="100%"/></td>
-    <td width="50%"><img src="./docs/screenshots/slides/slide_04.jpg" alt="Architecture Slide" width="100%"/></td>
+    <td width="50%"><img src="./docs/screenshots/slides/slide_en_01.jpg" alt="Cover Slide" width="100%"/></td>
+    <td width="50%"><img src="./docs/screenshots/slides/slide_en_02.jpg" alt="Architecture Slide" width="100%"/></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/slides/slide_08.jpg" alt="3-Tier AI Routing Slide" width="100%"/></td>
-    <td><img src="./docs/screenshots/slides/slide_12.jpg" alt="Section Divider Slide" width="100%"/></td>
+    <td><img src="./docs/screenshots/slides/slide_en_03.jpg" alt="3-Tier AI Routing Slide" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_ppt_dark.png" alt="Built-in PowerPoint Studio" width="100%"/></td>
   </tr>
 </table>
 </details>
@@ -191,8 +191,8 @@ Instead of sending every routine task to expensive frontier chatbots, Hanareum r
     <th width="50%">💰 3-Tier Token Cost Structure (80–90% Savings)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/charts/chart_workflow_time.png" alt="Workflow Time Comparison" width="100%"/></td>
-    <td><img src="./docs/screenshots/charts/chart_token_cost.png" alt="Token Cost Comparison" width="100%"/></td>
+    <td><img src="./docs/screenshots/charts/chart_workflow_time_en.png" alt="Workflow Time Comparison" width="100%"/></td>
+    <td><img src="./docs/screenshots/charts/chart_token_cost_en.png" alt="Token Cost Comparison" width="100%"/></td>
   </tr>
 </table>
 

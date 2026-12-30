@@ -8,7 +8,7 @@
   <link rel="icon" href="./assets/favicon.ico" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="./styles.css?v=20261230b" />
+  <link rel="stylesheet" href="./styles.css?v=20261230c" />
 </head>
 <body>
   <!-- Sticky Editorial Header -->
@@ -253,7 +253,7 @@
             <h3 data-i18n="office.slidesTitle">테마 그대로 자동 제작된 프레젠테이션 산출물 예시 (Executive Black Editorial)</h3>
             <span class="badge-mono" data-i18n="office.slidesBadge">클릭하여 고해상도 슬라이드 확인</span>
           </div>
-          <div class="slides-grid">
+          <div class="slides-grid" id="slidesGrid">
             <figure class="slide-thumb">
               <img class="zoomable" src="./screenshots/slides/slide_01.jpg" alt="Cover Slide Black Theme" loading="lazy" />
               <figcaption data-i18n="office.slide1">01 · 건축 표지 &amp; 블랙 프레임 레이아웃</figcaption>
@@ -351,11 +351,11 @@
         <!-- Monochrome Architectural Charts -->
         <div class="charts-grid">
           <figure class="chart-card">
-            <img class="zoomable" src="./screenshots/charts/chart_workflow_time.png" alt="Workflow Time Reduction Chart" loading="lazy" />
+            <img id="chartTimeImg" class="zoomable" src="./screenshots/charts/chart_workflow_time.png" alt="Workflow Time Reduction Chart" loading="lazy" />
             <figcaption data-i18n="sec3.c1Cap">▲ 기존 수작업·웹 챗봇 복붙 대비 로컬 에이전트 직접 위임 소요시간 비교 (-88% ~ -93%)</figcaption>
           </figure>
           <figure class="chart-card">
-            <img class="zoomable" src="./screenshots/charts/chart_token_cost.png" alt="3-Tier Token Cost Structure Chart" loading="lazy" />
+            <img id="chartCostImg" class="zoomable" src="./screenshots/charts/chart_token_cost.png" alt="3-Tier Token Cost Structure Chart" loading="lazy" />
             <figcaption data-i18n="sec3.c2Cap">▲ 3계층 모델 라우팅별 100만 토큰당 참고 단가 구조 (월간 토큰 비용 80~90% 절감)</figcaption>
           </figure>
         </div>
@@ -534,6 +534,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=20261230b"></script>
+  <script src="./app.js?v=20261230c"></script>
 </body>
 </html>

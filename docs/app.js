@@ -605,8 +605,8 @@ const OFFICE_DATA = {
       promptLabel: "Example Prompt",
       prompt: "“Build an 18-slide Executive Black Editorial proposal deck for enterprise local AI adoption, including a 3-tier routing table and benchmark charts.”",
       shots: [
-        { src: "./screenshots/office/ppt_light.png", cap: "PowerPoint Studio · White Theme Editor", tag: "WHITE UI" },
-        { src: "./screenshots/office/ppt_dark.png", cap: "PowerPoint Studio · Black Theme Editor", tag: "BLACK UI" }
+        { src: "./screenshots/office/en_ppt_light.png", cap: "PowerPoint Studio · White Theme Editor", tag: "EN · WHITE" },
+        { src: "./screenshots/office/en_ppt_dark.png", cap: "PowerPoint Studio · Black Theme Editor", tag: "EN · BLACK" }
       ]
     },
     es: {
@@ -615,8 +615,8 @@ const OFFICE_DATA = {
       promptLabel: "Ejemplo de Instrucción",
       prompt: "“Crea una presentación ejecutiva de 18 diapositivas en tema Negro Editorial con tabla de enrutamiento IA y gráficos.”",
       shots: [
-        { src: "./screenshots/office/ppt_light.png", cap: "PowerPoint Studio · Tema Claro", tag: "CLARO" },
-        { src: "./screenshots/office/ppt_dark.png", cap: "PowerPoint Studio · Tema Oscuro", tag: "OSCURO" }
+        { src: "./screenshots/office/en_ppt_light.png", cap: "PowerPoint Studio · Tema Claro", tag: "CLARO" },
+        { src: "./screenshots/office/en_ppt_dark.png", cap: "PowerPoint Studio · Tema Oscuro", tag: "OSCURO" }
       ]
     },
     ru: {
@@ -625,8 +625,8 @@ const OFFICE_DATA = {
       promptLabel: "Пример запроса",
       prompt: "“Создай презентацию из 18 слайдов в строгом чёрном стиле с таблицей трёхуровневой маршрутизации ИИ и графиками.”",
       shots: [
-        { src: "./screenshots/office/ppt_light.png", cap: "PowerPoint Studio · Светлая тема", tag: "СВЕТЛАЯ" },
-        { src: "./screenshots/office/ppt_dark.png", cap: "PowerPoint Studio · Тёмная тема", tag: "ТЁМНАЯ" }
+        { src: "./screenshots/office/en_ppt_light.png", cap: "PowerPoint Studio · Светлая тема", tag: "СВЕТЛАЯ" },
+        { src: "./screenshots/office/en_ppt_dark.png", cap: "PowerPoint Studio · Тёмная тема", tag: "ТЁМНАЯ" }
       ]
     }
   },
@@ -647,8 +647,8 @@ const OFFICE_DATA = {
       promptLabel: "Example Prompt",
       prompt: "“Create a Corporate Navy ROI Excel workbook comparing monthly hours and token costs for 100 employees with SUM/AVERAGE formulas and a bar chart.”",
       shots: [
-        { src: "./screenshots/office/excel_light.png", cap: "Excel Pro · White Theme (Live Formulas)", tag: "WHITE UI" },
-        { src: "./screenshots/office/excel_dark.png", cap: "Excel Pro · Black Theme (450+ Functions)", tag: "BLACK UI" }
+        { src: "./screenshots/office/en_excel_light.png", cap: "Excel Pro · White Theme (Live Formulas)", tag: "EN · WHITE" },
+        { src: "./screenshots/office/en_excel_dark.png", cap: "Excel Pro · Black Theme (450+ Functions)", tag: "EN · BLACK" }
       ]
     },
     es: {
@@ -657,8 +657,8 @@ const OFFICE_DATA = {
       promptLabel: "Ejemplo de Instrucción",
       prompt: "“Genera un Excel corporativo de análisis ROI mensual con fórmulas de suma/promedio y gráfico comparativo.”",
       shots: [
-        { src: "./screenshots/office/excel_light.png", cap: "Excel Pro · Tema Claro", tag: "CLARO" },
-        { src: "./screenshots/office/excel_dark.png", cap: "Excel Pro · Tema Oscuro", tag: "OSCURO" }
+        { src: "./screenshots/office/en_excel_light.png", cap: "Excel Pro · Tema Claro", tag: "CLARO" },
+        { src: "./screenshots/office/en_excel_dark.png", cap: "Excel Pro · Tema Oscuro", tag: "OSCURO" }
       ]
     },
     ru: {
@@ -667,8 +667,8 @@ const OFFICE_DATA = {
       promptLabel: "Пример запроса",
       prompt: "“Создай таблицу ROI автоматизации в корпоративном синем стиле с формулами SUM/AVERAGE и столбчатой диаграммой.”",
       shots: [
-        { src: "./screenshots/office/excel_light.png", cap: "Excel Pro · Светлая тема", tag: "СВЕТЛАЯ" },
-        { src: "./screenshots/office/excel_dark.png", cap: "Excel Pro · Тёмная тема", tag: "ТЁМНАЯ" }
+        { src: "./screenshots/office/en_excel_light.png", cap: "Excel Pro · Светлая тема", tag: "СВЕТЛАЯ" },
+        { src: "./screenshots/office/en_excel_dark.png", cap: "Excel Pro · Тёмная тема", tag: "ТЁМНАЯ" }
       ]
     }
   },
@@ -689,8 +689,8 @@ const OFFICE_DATA = {
       promptLabel: "Example Prompt",
       prompt: "“Draft an Enterprise Local AI Adoption Proposal (.docx) in Clean White & Slate styling with executive summary tables and rollout phases.”",
       shots: [
-        { src: "./screenshots/office/word_light.png", cap: "Word Pro · White Theme (A4 Proposal)", tag: "WHITE UI" },
-        { src: "./screenshots/office/word_dark.png", cap: "Word Pro · Black Theme (MS 365 Ribbon)", tag: "BLACK UI" }
+        { src: "./screenshots/office/en_word_light.png", cap: "Word Pro · White Theme (A4 Proposal)", tag: "EN · WHITE" },
+        { src: "./screenshots/office/en_word_dark.png", cap: "Word Pro · Black Theme (MS 365 Ribbon)", tag: "EN · BLACK" }
       ]
     },
     es: {
@@ -699,8 +699,8 @@ const OFFICE_DATA = {
       promptLabel: "Ejemplo de Instrucción",
       prompt: "“Redacta un plan corporativo de adopción de IA local (.docx) en estilo Blanco Limpio con tabla resumen.”",
       shots: [
-        { src: "./screenshots/office/word_light.png", cap: "Word Pro · Tema Claro", tag: "CLARO" },
-        { src: "./screenshots/office/word_dark.png", cap: "Word Pro · Tema Oscuro", tag: "OSCURO" }
+        { src: "./screenshots/office/en_word_light.png", cap: "Word Pro · Tema Claro", tag: "CLARO" },
+        { src: "./screenshots/office/en_word_dark.png", cap: "Word Pro · Tema Oscuro", tag: "OSCURO" }
       ]
     },
     ru: {
@@ -709,8 +709,8 @@ const OFFICE_DATA = {
       promptLabel: "Пример запроса",
       prompt: "“Подготовь план внедрения локального ИИ-агента (.docx) в чистом светлом стиле со сводной таблицей.”",
       shots: [
-        { src: "./screenshots/office/word_light.png", cap: "Word Pro · Светлая тема", tag: "СВЕТЛАЯ" },
-        { src: "./screenshots/office/word_dark.png", cap: "Word Pro · Тёмная тема", tag: "ТЁМНАЯ" }
+        { src: "./screenshots/office/en_word_light.png", cap: "Word Pro · Светлая тема", tag: "СВЕТЛАЯ" },
+        { src: "./screenshots/office/en_word_dark.png", cap: "Word Pro · Тёмная тема", tag: "ТЁМНАЯ" }
       ]
     }
   },
@@ -939,6 +939,41 @@ function applyTranslations() {
 
   // Update Blender caption
   document.getElementById("blenderActiveCap").textContent = t(BLENDER_IMAGES[state.blenderIdx].capKey);
+
+  // Swap monochrome economics charts to English for non-Korean languages
+  const isKo = state.lang === "ko";
+  const chartTime = document.getElementById("chartTimeImg");
+  const chartCost = document.getElementById("chartCostImg");
+  if (chartTime) chartTime.src = isKo ? "./screenshots/charts/chart_workflow_time.png" : "./screenshots/charts/chart_workflow_time_en.png";
+  if (chartCost) chartCost.src = isKo ? "./screenshots/charts/chart_token_cost.png" : "./screenshots/charts/chart_token_cost_en.png";
+
+  // Swap sample slide strip between Korean and English decks
+  const slidesGrid = document.getElementById("slidesGrid");
+  if (slidesGrid) {
+    const slides = isKo
+      ? [
+          { src: "./screenshots/slides/slide_01.jpg", cap: t("office.slide1") },
+          { src: "./screenshots/slides/slide_04.jpg", cap: t("office.slide2") },
+          { src: "./screenshots/slides/slide_08.jpg", cap: t("office.slide3") },
+          { src: "./screenshots/slides/slide_12.jpg", cap: t("office.slide4") }
+        ]
+      : [
+          { src: "./screenshots/slides/slide_en_01.jpg", cap: t("office.slide1") },
+          { src: "./screenshots/slides/slide_en_02.jpg", cap: t("office.slide2") },
+          { src: "./screenshots/slides/slide_en_03.jpg", cap: t("office.slide3") },
+          { src: "./screenshots/office/en_ppt_dark.png", cap: "04 · Built-in PowerPoint Studio (Dark)" }
+        ];
+    slidesGrid.innerHTML = slides
+      .map(
+        (sl) => `
+      <figure class="slide-thumb">
+        <img class="zoomable" src="${sl.src}" alt="${sl.cap}" loading="lazy" />
+        <figcaption>${sl.cap}</figcaption>
+      </figure>
+    `
+      )
+      .join("");
+  }
 
   renderOfficeStage();
   renderThemeGallery();

@@ -53,24 +53,24 @@ Crea presentaciones ejecutivas, hojas de cálculo con fórmulas reales, propuest
     <th width="50%">🌙 PowerPoint Studio — Tema Oscuro (Edición en Vivo)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/ppt_light.png" alt="PowerPoint Tema Claro" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/ppt_dark.png" alt="PowerPoint Tema Oscuro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_ppt_light.png" alt="PowerPoint Tema Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_ppt_dark.png" alt="PowerPoint Tema Oscuro" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Excel Pro — Tema Claro (Análisis ROI con Fórmulas)</th>
     <th>🌙 Excel Pro — Tema Oscuro (450+ Funciones y Gráficos)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/excel_light.png" alt="Excel Pro Claro" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/excel_dark.png" alt="Excel Pro Oscuro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_excel_light.png" alt="Excel Pro Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_excel_dark.png" alt="Excel Pro Oscuro" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Word Pro — Tema Claro (Propuesta Corporativa)</th>
     <th>🌙 Word Pro — Tema Oscuro (Cinta MS 365)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/word_light.png" alt="Word Pro Claro" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/word_dark.png" alt="Word Pro Oscuro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_word_light.png" alt="Word Pro Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_word_dark.png" alt="Word Pro Oscuro" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Estudio HWPX — Tema Claro</th>
