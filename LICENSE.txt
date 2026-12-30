@@ -9,4 +9,4 @@ Copyright (c) 2026 TIRIPS Inc. (주식회사 티립스). All Rights Reserved.
    macOS, and Linux in accordance with TIRIPS Inc. terms of service.
 3. Restrictions: Reverse engineering, decompilation, disassembly, unauthorized
    commercial redistribution, or removal of proprietary notices is strictly prohibited.
-4. Enterprise & Commercial Inquiries: TIRIPS Inc. (luke4399@gmail.com)
+4. Enterprise & Commercial Inquiries: TIRIPS Inc. (minho@tiripstec.com)

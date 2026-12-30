@@ -161,4 +161,4 @@ Crea presentaciones ejecutivas, hojas de cálculo con fórmulas reales, propuest
 
 - **Implementación a Medida e Infraestructura Sistemática de LLM Local**:
   - Construimos sistemas a medida para profesionales y empresas (plantillas corporativas, MCP dedicado y despliegue sistemático de LLM local on-premise con GPU).
-  - 👉 **[Solicitar Consulta Dedicada](https://tirips-han.github.io/hanareum-ai/?lang=es#enterprise-inquiry)** · `luke4399@gmail.com` · [`LICENSE.txt`](./LICENSE.txt)
+  - 👉 **[Solicitar Consulta Dedicada](https://tirips-han.github.io/hanareum-ai/?lang=es#enterprise-inquiry)** · `minho@tiripstec.com` · [`LICENSE.txt`](./LICENSE.txt)

@@ -161,4 +161,4 @@
 
 - **Индивидуальная настройка и системное построение локальных LLM для бизнеса**:
   - Принимаем отдельные заявки на адаптацию под шаблоны и процессы специалистов/компаний, а также системное развёртывание локальных LLM на корпоративных GPU-серверах (vLLM/SGLang/Ollama).
-  - 👉 **[Оставить заявку на внедрение](https://tirips-han.github.io/hanareum-ai/?lang=ru#enterprise-inquiry)** · `luke4399@gmail.com` · [`LICENSE.txt`](./LICENSE.txt)
+  - 👉 **[Оставить заявку на внедрение](https://tirips-han.github.io/hanareum-ai/?lang=ru#enterprise-inquiry)** · `minho@tiripstec.com` · [`LICENSE.txt`](./LICENSE.txt)

@@ -250,5 +250,5 @@ Deploy the exact same binary as a centralized Google-SSO, Zero-Data-Retention, P
 
 - **Custom Personal/Enterprise Deployment & Systematic On-Premise Local LLM Consulting**:
   - Need a tailored AI workbench matched to your templates/MCP stack or a systematic zero-egress Local LLM infrastructure (vLLM/SGLang/Ollama GPU cluster + staff training)? Contact our dedicated engineering team:
-  - 👉 **[Request Custom Build / Local LLM Consultation](https://tirips-han.github.io/hanareum-ai/?lang=en#enterprise-inquiry)** · Direct Email: `luke4399@gmail.com` (TIRIPS Inc.)
+  - 👉 **[Request Custom Build / Local LLM Consultation](https://tirips-han.github.io/hanareum-ai/?lang=en#enterprise-inquiry)** · Direct Email: `minho@tiripstec.com` (TIRIPS Inc.)
 - **License**: Copyright © 2026 TIRIPS Inc. All Rights Reserved. ([`LICENSE.txt`](./LICENSE.txt))

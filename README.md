@@ -253,6 +253,6 @@
 
 - **개인·기업 맞춤형 시스템 구축 & 사내 로컬 LLM 체계적 도입 별도 문의**:
   - 개인 실무자 맞춤 양식/하네스 세팅, 기업 표준 오피스·CAD·MCP 통합 구축, 폐쇄망·GPU 서버(vLLM/SGLang/Ollama) 기반 사내 로컬 LLM 체계적 인프라 설계 및 임직원 실무 교육은 별도 전담 상담을 진행합니다.
-  - 👉 **[웹사이트 맞춤 구축·로컬 LLM 도입 문의 섹션 바로가기](https://tirips-han.github.io/hanareum-ai/#enterprise-inquiry)** · 직접 이메일: `luke4399@gmail.com` (주식회사 티립스 · TIRIPS Inc.)
+  - 👉 **[웹사이트 맞춤 구축·로컬 LLM 도입 문의 섹션 바로가기](https://tirips-han.github.io/hanareum-ai/#enterprise-inquiry)** · 직접 이메일: `minho@tiripstec.com` (주식회사 티립스 · TIRIPS Inc.)
 - **파일 무결성 검증**: 각 릴리즈에 포함된 `SHA256SUMS.txt`로 실행파일 해시를 검증할 수 있습니다.
 - **라이선스**: Copyright © 2026 TIRIPS Inc. All Rights Reserved. ([`LICENSE.txt`](./LICENSE.txt))

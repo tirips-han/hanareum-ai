@@ -192,8 +192,8 @@ const I18N = {
     "inq.phNote": "예: 한글/엑셀 보고서 자동화 및 외부 유출 없는 사내 로컬 LLM 구축 상담을 요청합니다.",
     "inq.btnEmail": "✉️ 이메일로 바로 문의 보내기",
     "inq.btnCopy": "📋 문의 양식 복사하기",
-    "inq.copied": "✓ 문의 양식이 클립보드에 복사되었습니다! 이메일(luke4399@gmail.com)에 바로 붙여넣어 보내세요.",
-    "inq.opened": "✓ 메일 앱이 열렸습니다. 웹메일을 쓰시는 경우 [문의 양식 복사하기]를 눌러 luke4399@gmail.com 으로 보내주세요.",
+    "inq.copied": "✓ 문의 양식이 클립보드에 복사되었습니다! 이메일(minho@tiripstec.com)에 바로 붙여넣어 보내세요.",
+    "inq.opened": "✓ 메일 앱이 열렸습니다. 웹메일을 쓰시는 경우 [문의 양식 복사하기]를 눌러 minho@tiripstec.com 으로 보내주세요.",
     "footer.copy": "Copyright © 2026 TIRIPS Inc. (주식회사 티립스). All Rights Reserved. Closed-Source Official Binary Distribution."
   },
   en: {
@@ -387,8 +387,8 @@ const I18N = {
     "inq.phNote": "e.g. Looking for automated Excel/Word reporting and a systematic zero-egress Local LLM deployment.",
     "inq.btnEmail": "✉️ Send Inquiry via Email",
     "inq.btnCopy": "📋 Copy Structured Brief",
-    "inq.copied": "✓ Inquiry brief copied! Paste directly into your email to luke4399@gmail.com.",
-    "inq.opened": "✓ Email client opened. If using webmail, click [Copy Structured Brief] and email luke4399@gmail.com.",
+    "inq.copied": "✓ Inquiry brief copied! Paste directly into your email to minho@tiripstec.com.",
+    "inq.opened": "✓ Email client opened. If using webmail, click [Copy Structured Brief] and email minho@tiripstec.com.",
     "footer.copy": "Copyright © 2026 TIRIPS Inc. All Rights Reserved. Closed-Source Official Binary Distribution."
   },
   es: {
@@ -582,8 +582,8 @@ const I18N = {
     "inq.phNote": "Ej.: Buscamos automatizar informes y desplegar LLM local sin salida a la nube.",
     "inq.btnEmail": "✉️ Enviar Consulta por Correo",
     "inq.btnCopy": "📋 Copiar Resumen de Consulta",
-    "inq.copied": "✓ Resumen copiado. Pégalo en tu correo dirigido a luke4399@gmail.com.",
-    "inq.opened": "✓ Cliente de correo abierto. Si usas webmail, copia el resumen y envíalo a luke4399@gmail.com.",
+    "inq.copied": "✓ Resumen copiado. Pégalo en tu correo dirigido a minho@tiripstec.com.",
+    "inq.opened": "✓ Cliente de correo abierto. Si usas webmail, copia el resumen y envíalo a minho@tiripstec.com.",
     "footer.copy": "Copyright © 2026 TIRIPS Inc. Todos los derechos reservados. Distribución oficial de binarios cerrados."
   },
   ru: {
@@ -777,8 +777,8 @@ const I18N = {
     "inq.phNote": "Напр.: Нужна автоматизация отчётов и закрытый контур локальных LLM.",
     "inq.btnEmail": "✉️ Отправить заявку по Email",
     "inq.btnCopy": "📋 Скопировать текст заявки",
-    "inq.copied": "✓ Текст заявки скопирован! Отправьте его на luke4399@gmail.com.",
-    "inq.opened": "✓ Почтовый клиент открыт. Для веб-почты скопируйте текст и отправьте на luke4399@gmail.com.",
+    "inq.copied": "✓ Текст заявки скопирован! Отправьте его на minho@tiripstec.com.",
+    "inq.opened": "✓ Почтовый клиент открыт. Для веб-почты скопируйте текст и отправьте на minho@tiripstec.com.",
     "footer.copy": "Copyright © 2026 TIRIPS Inc. Все права защищены. Официальное распространение закрытых бинарных сборок."
   }
 };
@@ -1378,7 +1378,7 @@ if (inquiryForm) {
   inquiryForm.addEventListener("submit", (e) => {
     e.preventDefault();
     const { subject, body } = buildInquiryText();
-    const mailto = `mailto:luke4399@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const mailto = `mailto:minho@tiripstec.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     window.location.href = mailto;
     const st = document.getElementById("inquiryStatus");
     if (st) st.textContent = t("inq.opened");
@@ -1389,7 +1389,7 @@ const copyInquiryBtn = document.getElementById("copyInquiryBtn");
 if (copyInquiryBtn) {
   copyInquiryBtn.addEventListener("click", async () => {
     const { subject, body } = buildInquiryText();
-    const fullText = `To: luke4399@gmail.com\nSubject: ${subject}\n\n${body}`;
+    const fullText = `To: minho@tiripstec.com\nSubject: ${subject}\n\n${body}`;
     try {
       await navigator.clipboard.writeText(fullText);
     } catch {
