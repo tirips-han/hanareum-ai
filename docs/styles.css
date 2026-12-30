@@ -919,6 +919,7 @@ a {
   display: grid;
   grid-template-columns: 1fr 220px;
   gap: 18px;
+  align-items: start;
   margin-bottom: 36px;
 }
 

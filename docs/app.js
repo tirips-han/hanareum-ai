@@ -130,7 +130,7 @@ const I18N = {
     "common.white": "White",
     "common.black": "Black",
     "hero.kicker": "2026 ENTERPRISE & PERSONAL LOCAL AI WORKBENCH",
-    "hero.title": "From Office Paperwork<br/>to 3D CAD & Remote Ops —<br/>One Local AI Binary",
+    "hero.title": "From Office Paperwork<br/>to 3D CAD &amp; Remote Ops.<br/>One Local AI Binary.",
     "hero.desc": "Zero Python, Node.js, or Docker. Run a single pure-Rust executable to automate PowerPoint, Excel, Word, and HWPX documents without breaking templates, run 75 local GGUF models, and orchestrate 94 MCP engineering tools.",
     "hero.ctaPrimary": "Download v0.9.4 Free (Win · macOS · Linux)",
     "hero.ctaSecondary": "Explore Document Automation",
@@ -588,7 +588,7 @@ const OFFICE_DATA = {
   },
   hwpx: {
     ko: {
-      title: "한컴오피스 편집 (`.hwpx`) & 문서 내 실시간 AI 편집 도우미",
+      title: "한컴오피스 편집 (.hwpx) & 문서 내 실시간 AI 편집 도우미",
       desc: "정품 @rhwp/editor WASM으로 관공서·기업 표준 한글 양식을 100% 그대로 열고, 우측 [문서 내 AI 편집 도우미]에서 자연어로 표·문단을 즉시 수정하거나 100회차 문서를 한 번에 생성합니다.",
       promptLabel: "한 줄 지시 예시",
       prompt: "“첨부한 공식 한글 양식(.hwpx)의 표 서식은 1픽셀도 건드리지 말고, 1~12회차 자문 결과 보고서를 한 번에 생성해 줘.”",
