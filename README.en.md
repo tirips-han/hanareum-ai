@@ -16,9 +16,9 @@
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/en/home_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/en/home_light.png">
-  <img alt="TIRIPS Hanareum v0.9.4 English Dashboard" src="./docs/screenshots/en/home_light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/en/home_dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/en/home_light.webp">
+  <img alt="TIRIPS Hanareum v0.9.4 English Dashboard" src="./docs/screenshots/en/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ Adaptive English hero dashboard — switches automatically with GitHub Dark/Light mode. Explore the full Light & Dark comparison gallery below.</sub>
@@ -66,32 +66,32 @@ Create executive presentations, formula-backed Excel workbooks, corporate Word r
     <th width="50%">🌙 PowerPoint Studio — Dark Theme (Live Slide Editor)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/en_ppt_light.png" alt="PowerPoint Studio Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/en_ppt_dark.png" alt="PowerPoint Studio Dark" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_ppt_light.webp" alt="PowerPoint Studio Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_ppt_dark.webp" alt="PowerPoint Studio Dark" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Excel Pro — Light Theme (Corporate Navy ROI Workbook)</th>
     <th>🌙 Excel Pro — Dark Theme (450+ Formulas &amp; Live Charts)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/en_excel_light.png" alt="Excel Pro Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/en_excel_dark.png" alt="Excel Pro Dark" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_excel_light.webp" alt="Excel Pro Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_excel_dark.webp" alt="Excel Pro Dark" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Word Pro — Light Theme (Enterprise Proposal)</th>
     <th>🌙 Word Pro — Dark Theme (MS 365 Dual Ribbon)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/en_word_light.png" alt="Word Pro Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/en_word_dark.png" alt="Word Pro Dark" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_word_light.webp" alt="Word Pro Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_word_dark.webp" alt="Word Pro Dark" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Korean HWPX Studio — Light Theme</th>
     <th>✨ Built-in Live AI Document Copilot Drawer</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/hwpx_light.png" alt="HWPX Studio Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/ai_copilot.png" alt="Live AI Document Copilot" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/hwpx_light.webp" alt="HWPX Studio Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/ai_copilot.webp" alt="Live AI Document Copilot" width="100%"/></td>
   </tr>
 </table>
 
@@ -105,7 +105,7 @@ Create executive presentations, formula-backed Excel workbooks, corporate Word r
   </tr>
   <tr>
     <td><img src="./docs/screenshots/slides/slide_en_03.jpg" alt="3-Tier AI Routing Slide" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/en_ppt_dark.png" alt="Built-in PowerPoint Studio" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_ppt_dark.webp" alt="Built-in PowerPoint Studio" width="100%"/></td>
   </tr>
 </table>
 </details>
@@ -125,57 +125,57 @@ Toggle cleanly between **Light (White)** and **Dark (Black)** themes at any time
     <td colspan="2" align="center"><b>① Control Center Home (<code>#home</code>) — 94 Built-in MCP Tools &amp; 1-Click Local AI Onboarding</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/en/home_light.png" alt="English Home Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/en/home_dark.png" alt="English Home Dark" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/home_light.webp" alt="English Home Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/home_dark.webp" alt="English Home Dark" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>② Multimodal AI Chat Workbench (<code>#chat</code>) — Non-Blocking Steer/Followup &amp; 64 MB Uploads</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/en/chat_light.png" alt="English Chat Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/en/chat_dark.png" alt="English Chat Dark" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/chat_light.webp" alt="English Chat Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/chat_dark.webp" alt="English Chat Dark" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>③ Artifacts Explorer &amp; Live OS Sync (<code>#files</code>) — Folder Drag &amp; Drop + Instant Office Open</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/en/files_light.png" alt="English Files Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/en/files_dark.png" alt="English Files Dark" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/files_light.webp" alt="English Files Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/files_dark.webp" alt="English Files Dark" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>④ Universal External MCP Host &amp; SW Hub (<code>#mcp</code>) — 94 Native Tools &amp; 29 Integrated Apps</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/en/mcp_light.png" alt="English MCP Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/en/mcp_dark.png" alt="English MCP Dark" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/mcp_light.webp" alt="English MCP Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/mcp_dark.webp" alt="English MCP Dark" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>⑤ Settings · 75 Local GGUF Models &amp; Zero-GPU Translation Bridge (<code>#settings</code>)</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/en/local_llm_light.png" alt="English Local LLM Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/en/local_llm_dark.png" alt="English Local LLM Dark" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/local_llm_light.webp" alt="English Local LLM Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/local_llm_dark.webp" alt="English Local LLM Dark" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>⑥ Tailscale Smartphone Control · Telegram · WhatsApp Pairing (<code>#channels</code>)</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/en/channels_light.png" alt="English Channels Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/en/channels_dark.png" alt="English Channels Dark" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/channels_light.webp" alt="English Channels Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/channels_dark.webp" alt="English Channels Dark" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>⑦ Enterprise Security · Exfiltration Guard &amp; 7 Local Cyber-Sec LLMs (<code>#security</code>)</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/en/security_light.png" alt="English Security Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/en/security_dark.png" alt="English Security Dark" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/security_light.webp" alt="English Security Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/security_dark.webp" alt="English Security Dark" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>⑧ Token &amp; Cost Analytics · Audit Logs · Approval Gate (<code>#ops</code>)</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/en/ops_light.png" alt="English Ops Light" width="100%"/></td>
-    <td><img src="./docs/screenshots/en/ops_dark.png" alt="English Ops Dark" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/ops_light.webp" alt="English Ops Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/ops_dark.webp" alt="English Ops Dark" width="100%"/></td>
   </tr>
 </table>
 
@@ -191,8 +191,8 @@ Instead of sending every routine task to expensive frontier chatbots, Hanareum r
     <th width="50%">💰 3-Tier Token Cost Structure (80–90% Savings)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/charts/chart_workflow_time_en.png" alt="Workflow Time Comparison" width="100%"/></td>
-    <td><img src="./docs/screenshots/charts/chart_token_cost_en.png" alt="Token Cost Comparison" width="100%"/></td>
+    <td><img src="./docs/screenshots/charts/chart_workflow_time_en.webp" alt="Workflow Time Comparison" width="100%"/></td>
+    <td><img src="./docs/screenshots/charts/chart_token_cost_en.webp" alt="Token Cost Comparison" width="100%"/></td>
   </tr>
 </table>
 

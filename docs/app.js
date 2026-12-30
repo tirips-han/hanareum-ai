@@ -791,8 +791,8 @@ const OFFICE_DATA = {
       promptLabel: "한 줄 지시 예시",
       prompt: "“첨부한 블랙 에디토리얼 테마로 2026 기업 로컬 AI 도입 제안서 18장 PPTX를 제작해 줘. 3계층 모델 분배표와 소요시간 차트도 넣어줘.”",
       shots: [
-        { src: "./screenshots/office/ppt_light.png", cap: "PowerPoint Studio · 화이트 테마 편집 화면", tag: "WHITE UI" },
-        { src: "./screenshots/office/ppt_dark.png", cap: "PowerPoint Studio · 블랙 테마 편집 화면", tag: "BLACK UI" }
+        { src: "./screenshots/office/ppt_light.webp", cap: "PowerPoint Studio · 화이트 테마 편집 화면", tag: "WHITE UI" },
+        { src: "./screenshots/office/ppt_dark.webp", cap: "PowerPoint Studio · 블랙 테마 편집 화면", tag: "BLACK UI" }
       ]
     },
     en: {
@@ -801,8 +801,8 @@ const OFFICE_DATA = {
       promptLabel: "Example Prompt",
       prompt: "“Build an 18-slide Executive Black Editorial proposal deck for enterprise local AI adoption, including a 3-tier routing table and benchmark charts.”",
       shots: [
-        { src: "./screenshots/office/en_ppt_light.png", cap: "PowerPoint Studio · White Theme Editor", tag: "EN · WHITE" },
-        { src: "./screenshots/office/en_ppt_dark.png", cap: "PowerPoint Studio · Black Theme Editor", tag: "EN · BLACK" }
+        { src: "./screenshots/office/en_ppt_light.webp", cap: "PowerPoint Studio · White Theme Editor", tag: "EN · WHITE" },
+        { src: "./screenshots/office/en_ppt_dark.webp", cap: "PowerPoint Studio · Black Theme Editor", tag: "EN · BLACK" }
       ]
     },
     es: {
@@ -811,8 +811,8 @@ const OFFICE_DATA = {
       promptLabel: "Ejemplo de Instrucción",
       prompt: "“Crea una presentación ejecutiva de 18 diapositivas en tema Negro Editorial con tabla de enrutamiento IA y gráficos.”",
       shots: [
-        { src: "./screenshots/office/en_ppt_light.png", cap: "PowerPoint Studio · Tema Claro", tag: "CLARO" },
-        { src: "./screenshots/office/en_ppt_dark.png", cap: "PowerPoint Studio · Tema Oscuro", tag: "OSCURO" }
+        { src: "./screenshots/office/en_ppt_light.webp", cap: "PowerPoint Studio · Tema Claro", tag: "CLARO" },
+        { src: "./screenshots/office/en_ppt_dark.webp", cap: "PowerPoint Studio · Tema Oscuro", tag: "OSCURO" }
       ]
     },
     ru: {
@@ -821,8 +821,8 @@ const OFFICE_DATA = {
       promptLabel: "Пример запроса",
       prompt: "“Создай презентацию из 18 слайдов в строгом чёрном стиле с таблицей трёхуровневой маршрутизации ИИ и графиками.”",
       shots: [
-        { src: "./screenshots/office/en_ppt_light.png", cap: "PowerPoint Studio · Светлая тема", tag: "СВЕТЛАЯ" },
-        { src: "./screenshots/office/en_ppt_dark.png", cap: "PowerPoint Studio · Тёмная тема", tag: "ТЁМНАЯ" }
+        { src: "./screenshots/office/en_ppt_light.webp", cap: "PowerPoint Studio · Светлая тема", tag: "СВЕТЛАЯ" },
+        { src: "./screenshots/office/en_ppt_dark.webp", cap: "PowerPoint Studio · Тёмная тема", tag: "ТЁМНАЯ" }
       ]
     }
   },
@@ -833,8 +833,8 @@ const OFFICE_DATA = {
       promptLabel: "한 줄 지시 예시",
       prompt: "“100명 조직 기준 AI 업무 자동화 월간 비용·소요시간 ROI 비교표(.xlsx)를 네이비 테마와 합계/평균 수식, 막대 차트까지 포함해 만들어 줘.”",
       shots: [
-        { src: "./screenshots/office/excel_light.png", cap: "Excel Pro · 화이트 테마 (수식·한글 완벽 렌더링)", tag: "WHITE UI" },
-        { src: "./screenshots/office/excel_dark.png", cap: "Excel Pro · 블랙 테마 (450+ 함수 · 차트 편집)", tag: "BLACK UI" }
+        { src: "./screenshots/office/excel_light.webp", cap: "Excel Pro · 화이트 테마 (수식·한글 완벽 렌더링)", tag: "WHITE UI" },
+        { src: "./screenshots/office/excel_dark.webp", cap: "Excel Pro · 블랙 테마 (450+ 함수 · 차트 편집)", tag: "BLACK UI" }
       ]
     },
     en: {
@@ -843,8 +843,8 @@ const OFFICE_DATA = {
       promptLabel: "Example Prompt",
       prompt: "“Create a Corporate Navy ROI Excel workbook comparing monthly hours and token costs for 100 employees with SUM/AVERAGE formulas and a bar chart.”",
       shots: [
-        { src: "./screenshots/office/en_excel_light.png", cap: "Excel Pro · White Theme (Live Formulas)", tag: "EN · WHITE" },
-        { src: "./screenshots/office/en_excel_dark.png", cap: "Excel Pro · Black Theme (450+ Functions)", tag: "EN · BLACK" }
+        { src: "./screenshots/office/en_excel_light.webp", cap: "Excel Pro · White Theme (Live Formulas)", tag: "EN · WHITE" },
+        { src: "./screenshots/office/en_excel_dark.webp", cap: "Excel Pro · Black Theme (450+ Functions)", tag: "EN · BLACK" }
       ]
     },
     es: {
@@ -853,8 +853,8 @@ const OFFICE_DATA = {
       promptLabel: "Ejemplo de Instrucción",
       prompt: "“Genera un Excel corporativo de análisis ROI mensual con fórmulas de suma/promedio y gráfico comparativo.”",
       shots: [
-        { src: "./screenshots/office/en_excel_light.png", cap: "Excel Pro · Tema Claro", tag: "CLARO" },
-        { src: "./screenshots/office/en_excel_dark.png", cap: "Excel Pro · Tema Oscuro", tag: "OSCURO" }
+        { src: "./screenshots/office/en_excel_light.webp", cap: "Excel Pro · Tema Claro", tag: "CLARO" },
+        { src: "./screenshots/office/en_excel_dark.webp", cap: "Excel Pro · Tema Oscuro", tag: "OSCURO" }
       ]
     },
     ru: {
@@ -863,8 +863,8 @@ const OFFICE_DATA = {
       promptLabel: "Пример запроса",
       prompt: "“Создай таблицу ROI автоматизации в корпоративном синем стиле с формулами SUM/AVERAGE и столбчатой диаграммой.”",
       shots: [
-        { src: "./screenshots/office/en_excel_light.png", cap: "Excel Pro · Светлая тема", tag: "СВЕТЛАЯ" },
-        { src: "./screenshots/office/en_excel_dark.png", cap: "Excel Pro · Тёмная тема", tag: "ТЁМНАЯ" }
+        { src: "./screenshots/office/en_excel_light.webp", cap: "Excel Pro · Светлая тема", tag: "СВЕТЛАЯ" },
+        { src: "./screenshots/office/en_excel_dark.webp", cap: "Excel Pro · Тёмная тема", tag: "ТЁМНАЯ" }
       ]
     }
   },
@@ -875,8 +875,8 @@ const OFFICE_DATA = {
       promptLabel: "한 줄 지시 예시",
       prompt: "“사내 로컬 AI 에이전트 도입 추진 계획서(.docx)를 깔끔한 화이트·슬레이트 테마로 작성하고 요약 표와 기대효과를 정리해 줘.”",
       shots: [
-        { src: "./screenshots/office/word_light.png", cap: "Word Pro · 화이트 테마 (A4 추진 계획서)", tag: "WHITE UI" },
-        { src: "./screenshots/office/word_dark.png", cap: "Word Pro · 블랙 테마 (MS 365 2단 리본)", tag: "BLACK UI" }
+        { src: "./screenshots/office/word_light.webp", cap: "Word Pro · 화이트 테마 (A4 추진 계획서)", tag: "WHITE UI" },
+        { src: "./screenshots/office/word_dark.webp", cap: "Word Pro · 블랙 테마 (MS 365 2단 리본)", tag: "BLACK UI" }
       ]
     },
     en: {
@@ -885,8 +885,8 @@ const OFFICE_DATA = {
       promptLabel: "Example Prompt",
       prompt: "“Draft an Enterprise Local AI Adoption Proposal (.docx) in Clean White & Slate styling with executive summary tables and rollout phases.”",
       shots: [
-        { src: "./screenshots/office/en_word_light.png", cap: "Word Pro · White Theme (A4 Proposal)", tag: "EN · WHITE" },
-        { src: "./screenshots/office/en_word_dark.png", cap: "Word Pro · Black Theme (MS 365 Ribbon)", tag: "EN · BLACK" }
+        { src: "./screenshots/office/en_word_light.webp", cap: "Word Pro · White Theme (A4 Proposal)", tag: "EN · WHITE" },
+        { src: "./screenshots/office/en_word_dark.webp", cap: "Word Pro · Black Theme (MS 365 Ribbon)", tag: "EN · BLACK" }
       ]
     },
     es: {
@@ -895,8 +895,8 @@ const OFFICE_DATA = {
       promptLabel: "Ejemplo de Instrucción",
       prompt: "“Redacta un plan corporativo de adopción de IA local (.docx) en estilo Blanco Limpio con tabla resumen.”",
       shots: [
-        { src: "./screenshots/office/en_word_light.png", cap: "Word Pro · Tema Claro", tag: "CLARO" },
-        { src: "./screenshots/office/en_word_dark.png", cap: "Word Pro · Tema Oscuro", tag: "OSCURO" }
+        { src: "./screenshots/office/en_word_light.webp", cap: "Word Pro · Tema Claro", tag: "CLARO" },
+        { src: "./screenshots/office/en_word_dark.webp", cap: "Word Pro · Tema Oscuro", tag: "OSCURO" }
       ]
     },
     ru: {
@@ -905,8 +905,8 @@ const OFFICE_DATA = {
       promptLabel: "Пример запроса",
       prompt: "“Подготовь план внедрения локального ИИ-агента (.docx) в чистом светлом стиле со сводной таблицей.”",
       shots: [
-        { src: "./screenshots/office/en_word_light.png", cap: "Word Pro · Светлая тема", tag: "СВЕТЛАЯ" },
-        { src: "./screenshots/office/en_word_dark.png", cap: "Word Pro · Тёмная тема", tag: "ТЁМНАЯ" }
+        { src: "./screenshots/office/en_word_light.webp", cap: "Word Pro · Светлая тема", tag: "СВЕТЛАЯ" },
+        { src: "./screenshots/office/en_word_dark.webp", cap: "Word Pro · Тёмная тема", tag: "ТЁМНАЯ" }
       ]
     }
   },
@@ -917,9 +917,9 @@ const OFFICE_DATA = {
       promptLabel: "한 줄 지시 예시",
       prompt: "“첨부한 공식 한글 양식(.hwpx)의 표 서식은 1픽셀도 건드리지 말고, 1~12회차 자문 결과 보고서를 한 번에 생성해 줘.”",
       shots: [
-        { src: "./screenshots/office/hwpx_light.png", cap: "한컴오피스 편집 · 화이트 테마", tag: "WHITE UI" },
-        { src: "./screenshots/office/hwpx_dark.png", cap: "한컴오피스 편집 · 블랙 테마", tag: "BLACK UI" },
-        { src: "./screenshots/office/ai_copilot.png", cap: "문서 내 AI 편집 도우미 (실시간 수정 패널)", tag: "AI COPILOT" }
+        { src: "./screenshots/office/hwpx_light.webp", cap: "한컴오피스 편집 · 화이트 테마", tag: "WHITE UI" },
+        { src: "./screenshots/office/hwpx_dark.webp", cap: "한컴오피스 편집 · 블랙 테마", tag: "BLACK UI" },
+        { src: "./screenshots/office/ai_copilot.webp", cap: "문서 내 AI 편집 도우미 (실시간 수정 패널)", tag: "AI COPILOT" }
       ]
     },
     en: {
@@ -928,9 +928,9 @@ const OFFICE_DATA = {
       promptLabel: "Example Prompt",
       prompt: "“Preserve the exact table layout of this official HWPX form and batch-generate 12 monthly consulting reports in one shot.”",
       shots: [
-        { src: "./screenshots/office/hwpx_light.png", cap: "HWPX Studio · White Theme", tag: "WHITE UI" },
-        { src: "./screenshots/office/hwpx_dark.png", cap: "HWPX Studio · Black Theme", tag: "BLACK UI" },
-        { src: "./screenshots/office/ai_copilot.png", cap: "Live In-Document AI Copilot Drawer", tag: "AI COPILOT" }
+        { src: "./screenshots/office/hwpx_light.webp", cap: "HWPX Studio · White Theme", tag: "WHITE UI" },
+        { src: "./screenshots/office/hwpx_dark.webp", cap: "HWPX Studio · Black Theme", tag: "BLACK UI" },
+        { src: "./screenshots/office/ai_copilot.webp", cap: "Live In-Document AI Copilot Drawer", tag: "AI COPILOT" }
       ]
     },
     es: {
@@ -939,9 +939,9 @@ const OFFICE_DATA = {
       promptLabel: "Ejemplo de Instrucción",
       prompt: "“Mantén intacto el formato de tabla de este formulario oficial y genera automáticamente 12 informes mensuales.”",
       shots: [
-        { src: "./screenshots/office/hwpx_light.png", cap: "Estudio HWPX · Tema Claro", tag: "CLARO" },
-        { src: "./screenshots/office/hwpx_dark.png", cap: "Estudio HWPX · Tema Oscuro", tag: "OSCURO" },
-        { src: "./screenshots/office/ai_copilot.png", cap: "Copiloto IA en Vivo", tag: "AI COPILOT" }
+        { src: "./screenshots/office/hwpx_light.webp", cap: "Estudio HWPX · Tema Claro", tag: "CLARO" },
+        { src: "./screenshots/office/hwpx_dark.webp", cap: "Estudio HWPX · Tema Oscuro", tag: "OSCURO" },
+        { src: "./screenshots/office/ai_copilot.webp", cap: "Copiloto IA en Vivo", tag: "AI COPILOT" }
       ]
     },
     ru: {
@@ -950,9 +950,9 @@ const OFFICE_DATA = {
       promptLabel: "Пример запроса",
       prompt: "“Сохрани верстку всех таблиц официального бланка и выпусти пакет из 12 ежемесячных отчётов одной командой.”",
       shots: [
-        { src: "./screenshots/office/hwpx_light.png", cap: "HWPX · Светлая тема", tag: "СВЕТЛАЯ" },
-        { src: "./screenshots/office/hwpx_dark.png", cap: "HWPX · Тёмная тема", tag: "ТЁМНАЯ" },
-        { src: "./screenshots/office/ai_copilot.png", cap: "ИИ-помощник в документе", tag: "AI COPILOT" }
+        { src: "./screenshots/office/hwpx_light.webp", cap: "HWPX · Светлая тема", tag: "СВЕТЛАЯ" },
+        { src: "./screenshots/office/hwpx_dark.webp", cap: "HWPX · Тёмная тема", tag: "ТЁМНАЯ" },
+        { src: "./screenshots/office/ai_copilot.webp", cap: "ИИ-помощник в документе", tag: "AI COPILOT" }
       ]
     }
   }
@@ -1128,7 +1128,7 @@ function applyTranslations() {
 
   // Update Hero Screenshot to active language & mode
   const heroShot = document.getElementById("heroShot");
-  heroShot.src = `./screenshots/${state.lang}/home_${state.heroShotMode}.png`;
+  heroShot.src = `./screenshots/${state.lang}/home_${state.heroShotMode}.webp`;
   document.getElementById("heroLangTag").textContent = state.lang.toUpperCase();
   document.getElementById("galleryLangBadge").textContent = I18N[state.lang].langName;
 
@@ -1143,8 +1143,8 @@ function applyTranslations() {
   const isKo = state.lang === "ko";
   const chartTime = document.getElementById("chartTimeImg");
   const chartCost = document.getElementById("chartCostImg");
-  if (chartTime) chartTime.src = isKo ? "./screenshots/charts/chart_workflow_time.png" : "./screenshots/charts/chart_workflow_time_en.png";
-  if (chartCost) chartCost.src = isKo ? "./screenshots/charts/chart_token_cost.png" : "./screenshots/charts/chart_token_cost_en.png";
+  if (chartTime) chartTime.src = isKo ? "./screenshots/charts/chart_workflow_time.webp" : "./screenshots/charts/chart_workflow_time_en.webp";
+  if (chartCost) chartCost.src = isKo ? "./screenshots/charts/chart_token_cost.webp" : "./screenshots/charts/chart_token_cost_en.webp";
 
   // Swap sample slide strip between Korean and English decks
   const slidesGrid = document.getElementById("slidesGrid");
@@ -1160,13 +1160,13 @@ function applyTranslations() {
           { src: "./screenshots/slides/slide_en_01.jpg", cap: t("office.slide1") },
           { src: "./screenshots/slides/slide_en_02.jpg", cap: t("office.slide2") },
           { src: "./screenshots/slides/slide_en_03.jpg", cap: t("office.slide3") },
-          { src: "./screenshots/office/en_ppt_dark.png", cap: "04 · Built-in PowerPoint Studio (Dark)" }
+          { src: "./screenshots/office/en_ppt_dark.webp", cap: "04 · Built-in PowerPoint Studio (Dark)" }
         ];
     slidesGrid.innerHTML = slides
       .map(
         (sl) => `
       <figure class="slide-thumb">
-        <img class="zoomable" src="${sl.src}" alt="${sl.cap}" loading="lazy" />
+        <img class="zoomable" src="${sl.src}" alt="${sl.cap}" decoding="async" loading="lazy" />
         <figcaption>${sl.cap}</figcaption>
       </figure>
     `
@@ -1199,7 +1199,7 @@ function renderOfficeStage() {
         .map(
           (s) => `
         <figure class="shot-card">
-          <img class="zoomable" src="${s.src}" alt="${s.cap}" loading="lazy" />
+          <img class="zoomable" src="${s.src}" alt="${s.cap}" decoding="async" loading="lazy" />
           <figcaption>
             <span>${s.cap}</span>
             <span class="shot-tag">${s.tag}</span>
@@ -1230,7 +1230,7 @@ function renderThemeGallery() {
     if (mode === "both" || mode === "light") {
       cards.push(`
         <figure class="shot-card">
-          <img class="zoomable" src="./screenshots/${assetLang}/${scr.key}_light.png" alt="${title} (${whiteLabel})" loading="lazy" />
+          <img class="zoomable" src="./screenshots/${assetLang}/${scr.key}_light.webp" alt="${title} (${whiteLabel})" decoding="async" loading="lazy" />
           <figcaption>
             <span>☀️ ${whiteLabel} Theme</span>
             <span class="shot-tag">${langTag} · LIGHT</span>
@@ -1241,7 +1241,7 @@ function renderThemeGallery() {
     if (mode === "both" || mode === "dark") {
       cards.push(`
         <figure class="shot-card">
-          <img class="zoomable" src="./screenshots/${assetLang}/${scr.key}_dark.png" alt="${title} (${blackLabel})" loading="lazy" />
+          <img class="zoomable" src="./screenshots/${assetLang}/${scr.key}_dark.webp" alt="${title} (${blackLabel})" decoding="async" loading="lazy" />
           <figcaption>
             <span>🌙 ${blackLabel} Theme</span>
             <span class="shot-tag">${langTag} · DARK</span>
@@ -1273,7 +1273,7 @@ function setSiteTheme(theme) {
   document.querySelectorAll("[data-hero-mode]").forEach((b) => {
     b.classList.toggle("active", b.getAttribute("data-hero-mode") === theme);
   });
-  document.getElementById("heroShot").src = `./screenshots/${state.lang}/home_${state.heroShotMode}.png`;
+  document.getElementById("heroShot").src = `./screenshots/${state.lang}/home_${state.heroShotMode}.webp`;
 }
 
 // Event Bindings
@@ -1293,7 +1293,7 @@ document.querySelectorAll("[data-hero-mode]").forEach((btn) => {
   btn.addEventListener("click", () => {
     state.heroShotMode = btn.getAttribute("data-hero-mode");
     document.querySelectorAll("[data-hero-mode]").forEach((b) => b.classList.toggle("active", b === btn));
-    document.getElementById("heroShot").src = `./screenshots/${state.lang}/home_${state.heroShotMode}.png`;
+    document.getElementById("heroShot").src = `./screenshots/${state.lang}/home_${state.heroShotMode}.webp`;
   });
 });
 

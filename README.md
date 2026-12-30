@@ -16,9 +16,9 @@
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/ko/home_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/ko/home_light.png">
-  <img alt="TIRIPS 한아름 v0.9.4 한국어 메인 대시보드" src="./docs/screenshots/ko/home_light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/ko/home_dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/ko/home_light.webp">
+  <img alt="TIRIPS 한아름 v0.9.4 한국어 메인 대시보드" src="./docs/screenshots/ko/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ GitHub 화면 테마(다크/라이트)에 맞춰 한국어 메인 대시보드가 자동 전환됩니다. 아래에서 화이트·블랙 전체 화면을 모두 비교해 보세요.</sub>
@@ -67,32 +67,32 @@
     <th width="50%">🌙 PowerPoint Studio — 블랙 테마 (실시간 슬라이드 편집)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/ppt_light.png" alt="PowerPoint 화이트 테마" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/ppt_dark.png" alt="PowerPoint 블랙 테마" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/ppt_light.webp" alt="PowerPoint 화이트 테마" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/ppt_dark.webp" alt="PowerPoint 블랙 테마" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Excel Pro — 화이트 테마 (Corporate Navy ROI 수식표)</th>
     <th>🌙 Excel Pro — 블랙 테마 (450+ 함수·실시간 차트)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/excel_light.png" alt="Excel Pro 화이트 테마" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/excel_dark.png" alt="Excel Pro 블랙 테마" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/excel_light.webp" alt="Excel Pro 화이트 테마" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/excel_dark.webp" alt="Excel Pro 블랙 테마" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Word Pro — 화이트 테마 (기업 추진 계획서)</th>
     <th>🌙 Word Pro — 블랙 테마 (MS 365 리본 편집)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/word_light.png" alt="Word Pro 화이트 테마" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/word_dark.png" alt="Word Pro 블랙 테마" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/word_light.webp" alt="Word Pro 화이트 테마" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/word_dark.webp" alt="Word Pro 블랙 테마" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ 한컴오피스 편집 (`.hwpx`) — 화이트 테마</th>
     <th>✨ 문서 내 AI 편집 도우미 (실시간 양식 보존 AI 수정)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/hwpx_light.png" alt="한글 HWPX 화이트 테마" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/ai_copilot.png" alt="문서 내 AI 편집 도우미" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/hwpx_light.webp" alt="한글 HWPX 화이트 테마" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/ai_copilot.webp" alt="문서 내 AI 편집 도우미" width="100%"/></td>
   </tr>
 </table>
 
@@ -126,57 +126,57 @@
     <td colspan="2" align="center"><b>① 종합 관제 홈 대시보드 (<code>#home</code>) — 94종 MCP 상태 · 로컬 AI 원클릭 온보딩</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/ko/home_light.png" alt="한국어 홈 화이트" width="100%"/></td>
-    <td><img src="./docs/screenshots/ko/home_dark.png" alt="한국어 홈 블랙" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/home_light.webp" alt="한국어 홈 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/home_dark.webp" alt="한국어 홈 블랙" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>② AI 에이전트 멀티모달 채팅 워크벤치 (<code>#chat</code>) — Steer/Followup · 64MB 첨부 · 실시간 3D/화면 뷰어</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/ko/chat_light.png" alt="한국어 채팅 화이트" width="100%"/></td>
-    <td><img src="./docs/screenshots/ko/chat_dark.png" alt="한국어 채팅 블랙" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/chat_light.webp" alt="한국어 채팅 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/chat_dark.webp" alt="한국어 채팅 블랙" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>③ 산출물 파일 탐색기 &amp; 실시간 OS 동기화 (<code>#files</code>) — 폴더째 드래그앤드롭 · 4대 오피스 즉시 열기</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/ko/files_light.png" alt="한국어 파일 화이트" width="100%"/></td>
-    <td><img src="./docs/screenshots/ko/files_dark.png" alt="한국어 파일 블랙" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/files_light.webp" alt="한국어 파일 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/files_dark.webp" alt="한국어 파일 블랙" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>④ 범용 MCP 허브 &amp; 연동 SW 센터 (<code>#mcp</code>) — 94종 내장 도구 · 29종 SW · 외부 AI 양방향 지시</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/ko/mcp_light.png" alt="한국어 MCP 화이트" width="100%"/></td>
-    <td><img src="./docs/screenshots/ko/mcp_dark.png" alt="한국어 MCP 블랙" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/mcp_light.webp" alt="한국어 MCP 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/mcp_dark.webp" alt="한국어 MCP 블랙" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>⑤ 로컬 LLM · 75종 GGUF 매니저 &amp; 제로-GPU 번역 센터 (<code>#settings</code>)</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/ko/local_llm_light.png" alt="한국어 로컬 LLM 화이트" width="100%"/></td>
-    <td><img src="./docs/screenshots/ko/local_llm_dark.png" alt="한국어 로컬 LLM 블랙" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/local_llm_light.webp" alt="한국어 로컬 LLM 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/local_llm_dark.webp" alt="한국어 로컬 LLM 블랙" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>⑥ Tailscale 스마트폰 원격 접속 · 텔레그램 · WhatsApp 멀티 채널 (<code>#channels</code>)</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/ko/channels_light.png" alt="한국어 채널 화이트" width="100%"/></td>
-    <td><img src="./docs/screenshots/ko/channels_dark.png" alt="한국어 채널 블랙" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/channels_light.webp" alt="한국어 채널 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/channels_dark.webp" alt="한국어 채널 블랙" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>⑦ 기업 보안 · 외부 유출 감시 &amp; 로컬 보안 특화 LLM 7종 (<code>#security</code>)</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/ko/security_light.png" alt="한국어 보안 화이트" width="100%"/></td>
-    <td><img src="./docs/screenshots/ko/security_dark.png" alt="한국어 보안 블랙" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/security_light.webp" alt="한국어 보안 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/security_dark.webp" alt="한국어 보안 블랙" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>⑧ 토큰·비용 실시간 애널리틱스 · 감사 로그 · 보안 승인 게이트 (<code>#ops</code>)</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/ko/ops_light.png" alt="한국어 분석 화이트" width="100%"/></td>
-    <td><img src="./docs/screenshots/ko/ops_dark.png" alt="한국어 분석 블랙" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/ops_light.webp" alt="한국어 분석 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/ops_dark.webp" alt="한국어 분석 블랙" width="100%"/></td>
   </tr>
 </table>
 
@@ -192,8 +192,8 @@
     <th width="50%">💰 3계층 AI 모델 토큰 단가 비교 (80~90% 절감)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/charts/chart_workflow_time.png" alt="업무 소요시간 비교 차트" width="100%"/></td>
-    <td><img src="./docs/screenshots/charts/chart_token_cost.png" alt="모델 계층별 비용 비교 차트" width="100%"/></td>
+    <td><img src="./docs/screenshots/charts/chart_workflow_time.webp" alt="업무 소요시간 비교 차트" width="100%"/></td>
+    <td><img src="./docs/screenshots/charts/chart_token_cost.webp" alt="모델 계층별 비용 비교 차트" width="100%"/></td>
   </tr>
 </table>
 

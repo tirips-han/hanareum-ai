@@ -16,9 +16,9 @@
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/es/home_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/es/home_light.png">
-  <img alt="Panel principal en Español de TIRIPS Hanareum v0.9.4" src="./docs/screenshots/es/home_light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/es/home_dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/es/home_light.webp">
+  <img alt="Panel principal en Español de TIRIPS Hanareum v0.9.4" src="./docs/screenshots/es/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ Panel de control en Español: se adapta automáticamente al modo oscuro o claro de GitHub. Explora abajo todas las capturas en tema Claro y Oscuro.</sub>
@@ -53,32 +53,32 @@ Crea presentaciones ejecutivas, hojas de cálculo con fórmulas reales, propuest
     <th width="50%">🌙 PowerPoint Studio — Tema Oscuro (Edición en Vivo)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/en_ppt_light.png" alt="PowerPoint Tema Claro" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/en_ppt_dark.png" alt="PowerPoint Tema Oscuro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_ppt_light.webp" alt="PowerPoint Tema Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_ppt_dark.webp" alt="PowerPoint Tema Oscuro" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Excel Pro — Tema Claro (Análisis ROI con Fórmulas)</th>
     <th>🌙 Excel Pro — Tema Oscuro (450+ Funciones y Gráficos)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/en_excel_light.png" alt="Excel Pro Claro" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/en_excel_dark.png" alt="Excel Pro Oscuro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_excel_light.webp" alt="Excel Pro Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_excel_dark.webp" alt="Excel Pro Oscuro" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Word Pro — Tema Claro (Propuesta Corporativa)</th>
     <th>🌙 Word Pro — Tema Oscuro (Cinta MS 365)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/en_word_light.png" alt="Word Pro Claro" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/en_word_dark.png" alt="Word Pro Oscuro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_word_light.webp" alt="Word Pro Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_word_dark.webp" alt="Word Pro Oscuro" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Estudio HWPX — Tema Claro</th>
     <th>✨ Copiloto IA Integrado en el Documento</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/hwpx_light.png" alt="HWPX Claro" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/ai_copilot.png" alt="Copiloto IA de Documentos" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/hwpx_light.webp" alt="HWPX Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/ai_copilot.webp" alt="Copiloto IA de Documentos" width="100%"/></td>
   </tr>
 </table>
 
@@ -95,36 +95,36 @@ Crea presentaciones ejecutivas, hojas de cálculo con fórmulas reales, propuest
     <td colspan="2" align="center"><b>① Centro de Control Principal (<code>#home</code>) — 94 Herramientas MCP y Modelo Local en 1 Clic</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/es/home_light.png" alt="Español Inicio Claro" width="100%"/></td>
-    <td><img src="./docs/screenshots/es/home_dark.png" alt="Español Inicio Oscuro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/home_light.webp" alt="Español Inicio Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/home_dark.webp" alt="Español Inicio Oscuro" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>② Chat Multimodal del Orquestador Principal (<code>#chat</code>) — Adjuntos de 64 MB y Steer/Followup</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/es/chat_light.png" alt="Español Chat Claro" width="100%"/></td>
-    <td><img src="./docs/screenshots/es/chat_dark.png" alt="Español Chat Oscuro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/chat_light.webp" alt="Español Chat Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/chat_dark.webp" alt="Español Chat Oscuro" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>③ Explorador de Archivos y Sesiones (<code>#files</code>) — Arrastrar Carpetas y Sincronización en Vivo</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/es/files_light.png" alt="Español Archivos Claro" width="100%"/></td>
-    <td><img src="./docs/screenshots/es/files_dark.png" alt="Español Archivos Oscuro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/files_light.webp" alt="Español Archivos Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/files_dark.webp" alt="Español Archivos Oscuro" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>④ Host MCP Externo Universal y Centro de Apps (<code>#mcp</code>)</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/es/mcp_light.png" alt="Español MCP Claro" width="100%"/></td>
-    <td><img src="./docs/screenshots/es/mcp_dark.png" alt="Español MCP Oscuro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/mcp_light.webp" alt="Español MCP Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/mcp_dark.webp" alt="Español MCP Oscuro" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>⑤ Ajustes · 75 Modelos LLM Locales GGUF y Traductor CPU sin GPU (<code>#settings</code>)</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/es/local_llm_light.png" alt="Español LLM Local Claro" width="100%"/></td>
-    <td><img src="./docs/screenshots/es/local_llm_dark.png" alt="Español LLM Local Oscuro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/local_llm_light.webp" alt="Español LLM Local Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/local_llm_dark.webp" alt="Español LLM Local Oscuro" width="100%"/></td>
   </tr>
 </table>
 

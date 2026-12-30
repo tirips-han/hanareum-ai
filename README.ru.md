@@ -16,9 +16,9 @@
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/ru/home_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/ru/home_light.png">
-  <img alt="Главная панель TIRIPS Hanareum v0.9.4 на русском языке" src="./docs/screenshots/ru/home_light.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/ru/home_dark.webp">
+  <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/ru/home_light.webp">
+  <img alt="Главная панель TIRIPS Hanareum v0.9.4 на русском языке" src="./docs/screenshots/ru/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ Русскоязычный интерфейс автоматически подстраивается под светлую или тёмную тему GitHub. Ниже — полная галерея обеих тем.</sub>
@@ -53,32 +53,32 @@
     <th width="50%">🌙 PowerPoint Studio — Тёмная тема (Редактирование слайдов)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/en_ppt_light.png" alt="PowerPoint Светлая тема" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/en_ppt_dark.png" alt="PowerPoint Тёмная тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_ppt_light.webp" alt="PowerPoint Светлая тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_ppt_dark.webp" alt="PowerPoint Тёмная тема" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Excel Pro — Светлая тема (Таблица ROI с формулами)</th>
     <th>🌙 Excel Pro — Тёмная тема (450+ функций и графики)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/en_excel_light.png" alt="Excel Pro Светлая тема" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/en_excel_dark.png" alt="Excel Pro Тёмная тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_excel_light.webp" alt="Excel Pro Светлая тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_excel_dark.webp" alt="Excel Pro Тёмная тема" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Word Pro — Светлая тема (Корпоративное предложение)</th>
     <th>🌙 Word Pro — Тёмная тема (Лента MS 365)</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/en_word_light.png" alt="Word Pro Светлая тема" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/en_word_dark.png" alt="Word Pro Тёмная тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_word_light.webp" alt="Word Pro Светлая тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/en_word_dark.webp" alt="Word Pro Тёмная тема" width="100%"/></td>
   </tr>
   <tr>
     <th>☀️ Редактор HWPX — Светлая тема</th>
     <th>✨ Встроенный ИИ-помощник редактирования документа</th>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/office/hwpx_light.png" alt="HWPX Светлая тема" width="100%"/></td>
-    <td><img src="./docs/screenshots/office/ai_copilot.png" alt="ИИ-помощник документа" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/hwpx_light.webp" alt="HWPX Светлая тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/ai_copilot.webp" alt="ИИ-помощник документа" width="100%"/></td>
   </tr>
 </table>
 
@@ -95,36 +95,36 @@
     <td colspan="2" align="center"><b>① Центр управления (<code>#home</code>) — 94 MCP-инструмента и локальный ИИ в 1 клик</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/ru/home_light.png" alt="Русский Главная Светлая" width="100%"/></td>
-    <td><img src="./docs/screenshots/ru/home_dark.png" alt="Русский Главная Тёмная" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/home_light.webp" alt="Русский Главная Светлая" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/home_dark.webp" alt="Русский Главная Тёмная" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>② Мультимодальный чат Главного оркестратора (<code>#chat</code>) — Вложения до 64 МБ и Steer/Followup</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/ru/chat_light.png" alt="Русский Чат Светлая" width="100%"/></td>
-    <td><img src="./docs/screenshots/ru/chat_dark.png" alt="Русский Чат Тёмная" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/chat_light.webp" alt="Русский Чат Светлая" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/chat_dark.webp" alt="Русский Чат Тёмная" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>③ Проводник файлов и сессий (<code>#files</code>) — Загрузка папок и синхронизация с ОС</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/ru/files_light.png" alt="Русский Файлы Светлая" width="100%"/></td>
-    <td><img src="./docs/screenshots/ru/files_dark.png" alt="Русский Файлы Тёмная" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/files_light.webp" alt="Русский Файлы Светлая" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/files_dark.webp" alt="Русский Файлы Тёмная" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>④ Универсальный внешний MCP-хост и центр ПО (<code>#mcp</code>)</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/ru/mcp_light.png" alt="Русский MCP Светлая" width="100%"/></td>
-    <td><img src="./docs/screenshots/ru/mcp_dark.png" alt="Русский MCP Тёмная" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/mcp_light.webp" alt="Русский MCP Светлая" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/mcp_dark.webp" alt="Русский MCP Тёмная" width="100%"/></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>⑤ Настройки · 75 локальных моделей GGUF и CPU-переводчик без GPU (<code>#settings</code>)</b></td>
   </tr>
   <tr>
-    <td><img src="./docs/screenshots/ru/local_llm_light.png" alt="Русский Лок. LLM Светлая" width="100%"/></td>
-    <td><img src="./docs/screenshots/ru/local_llm_dark.png" alt="Русский Лок. LLM Тёмная" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/local_llm_light.webp" alt="Русский Лок. LLM Светлая" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/local_llm_dark.webp" alt="Русский Лок. LLM Тёмная" width="100%"/></td>
   </tr>
 </table>
 
