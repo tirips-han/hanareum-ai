@@ -1,115 +1,238 @@
 <div align="center">
 
-# 🚀 TIRIPS Hanareum Platform
+# TIRIPS Hanareum Platform
 
-**Ultra-Lightweight Pure-Rust AI Office, Engineering (CAD/PCB/FEM/LabPlot) & Enterprise Cloud Platform**
-*Windows 10/11 · macOS Universal (Apple Silicon & Intel) · Linux — Single Native Binary (Zero Python / Node.js / VC++ Required)*
+**Single Native Rust Binary for Local AI Agents, Effortless 4-Office Automation & 94 Built-in Engineering/3D MCP Tools**
+*Windows · macOS Universal (Apple Silicon & Intel) · Linux — Zero Python, Node.js, or Docker Required*
 
-[![한국어](https://img.shields.io/badge/🇰🇷_한국어-README.md-0F623C?style=for-the-badge)](./README.md)
-[![English](https://img.shields.io/badge/🇺🇸_English-README.en.md-1E3A8A?style=for-the-badge)](./README.en.md)
-[![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-7C2D12?style=for-the-badge)](./README.ru.md)
-[![Download Latest](https://img.shields.io/badge/📦_Download_Binaries-v0.8.1-0F623C?style=for-the-badge)](https://github.com/minho-source/hanareum-releases/releases/latest)
+[![한국어](https://img.shields.io/badge/🇰🇷_한국어-README.md-44546A?style=for-the-badge)](./README.md)
+[![English](https://img.shields.io/badge/🇺🇸_English-README.en.md-111111?style=for-the-badge)](./README.en.md)
+[![Español](https://img.shields.io/badge/🇪🇸_Español-README.es.md-44546A?style=for-the-badge)](./README.es.md)
+[![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
+
+[![Official Showcase Site](https://img.shields.io/badge/🌐_Interactive_Showcase_Website-Light_&_Dark_Themes-0F623C?style=for-the-badge)](https://minho-source.github.io/hanareum-releases/)
+[![Download Latest](https://img.shields.io/badge/📦_Download_v0.9.4-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/minho-source/hanareum-releases/releases/latest)
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/en/home_dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/en/home_light.png">
+  <img alt="TIRIPS Hanareum v0.9.4 English Dashboard" src="./docs/screenshots/en/home_light.png" width="100%">
+</picture>
+
+<sub>▲ Adaptive English hero dashboard — switches automatically with GitHub Dark/Light mode. Explore the full Light & Dark comparison gallery below.</sub>
 
 </div>
 
 ---
 
-## 📌 Overview
+## 📌 What is TIRIPS Hanareum (v0.9.4)?
 
-**TIRIPS Hanareum Platform** is an all-in-one local desktop AI agent and enterprise AI platform built in **pure Rust** by **TIRIPS Inc.**
+**TIRIPS Hanareum Platform** is an ultra-lightweight **pure-Rust local AI agent workbench** developed by **TIRIPS Inc.**
 
-With a **single portable executable** (zero Python, Node.js, or Docker dependencies), users can launch a modern local web studio at `http://127.0.0.1:1900` to automate Office documents (PowerPoint, Word, Excel, Korean HWP/HWPX), 3D CAD/FEM engineering (FreeCAD, CalculiX, OrcaSlicer), electronics (KiCad 10), scientific data analysis (KDE LabPlot 2.10+/3.x, VESTA, ParaView), live browser automation, local Ollama LLMs, and Google-SSO corporate AI cloud access.
+Move beyond copy-pasting into web chatbots. With **one portable binary** (`http://127.0.0.1:1900`), Hanareum directly creates, edits, and verifies **PowerPoint (`.pptx`), Excel (`.xlsx`), Word (`.docx`), and Korean HWP/HWPX (`.hwpx`)** documents inside built-in pro studios — alongside **75 verified offline GGUF local LLMs**, **94 native MCP tools** (FreeCAD 1.1, CalculiX FEM, KiCad 10, Blender 3D, LabPlot, VESTA), **Enterprise Security Shield**, and **Tailscale / Telegram / WhatsApp** smartphone control.
 
-> 🔒 **Closed-Source Binary Distribution**: This public repository provides **official prebuilt binaries and multilingual user documentation only**. Source code is privately maintained by TIRIPS Inc.
+> 🔒 **Official Closed-Source Binary Distribution**: This public repository provides GitHub Actions SHA-256 verified executables, multilingual guides, and our interactive showcase site. No proprietary source code is distributed here ([`LICENSE.txt`](./LICENSE.txt)).
 
 ---
 
-## 📦 1. 60-Second Installation & Launch (v0.8.1 Universal Zero-Crash Edition)
+## 📄 1. Effortless Document Automation — Built-in 4-Office Studio + Live AI Copilot
 
-👉 **[Download Official v0.8.1 Binaries](https://github.com/minho-source/hanareum-releases/releases/latest)**
+Create executive presentations, formula-backed Excel workbooks, corporate Word reports, and form-preserving HWPX paperwork — **without even installing MS Office**. Switch seamlessly between **Light (White)** and **Dark (Black)** studio themes, or open the side **Live AI Document Copilot** to modify tables, charts, and slides in plain language.
+
+- **PowerPoint Studio (`.pptx`)**: Custom theme palettes (Executive Black, Corporate Navy, Clean White), native OOXML tables, vector diagrams, KPI cards, and slide-by-slide live editing.
+- **Excel Pro (`.xlsx`, Univer 450+ Functions)**: Real formulas, conditional formatting, and 7 native ECMA-376 OOXML chart types.
+- **Word Pro (`.docx`, MS 365 Ribbon)**: Cover pages, executive callouts, structured tables, automatic page numbers, and layout-preserving surgical edits (`office_surgical_edit`).
+- **Korean Hancom HWP/HWPX Studio (`@rhwp/editor` WASM)** & **1-Shot Batch Generation (`doc_batch_apply`)**: Generate up to 100 form-preserving files from a single master template with zero layout breakage.
+
+<table>
+  <tr>
+    <th width="50%">☀️ PowerPoint Studio — Light Theme (Executive Black Deck)</th>
+    <th width="50%">🌙 PowerPoint Studio — Dark Theme (Live Slide Editor)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/ppt_light.png" alt="PowerPoint Studio Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/ppt_dark.png" alt="PowerPoint Studio Dark" width="100%"/></td>
+  </tr>
+  <tr>
+    <th>☀️ Excel Pro — Light Theme (Corporate Navy ROI Workbook)</th>
+    <th>🌙 Excel Pro — Dark Theme (450+ Formulas &amp; Live Charts)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/excel_light.png" alt="Excel Pro Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/excel_dark.png" alt="Excel Pro Dark" width="100%"/></td>
+  </tr>
+  <tr>
+    <th>☀️ Word Pro — Light Theme (Enterprise Proposal)</th>
+    <th>🌙 Word Pro — Dark Theme (MS 365 Dual Ribbon)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/word_light.png" alt="Word Pro Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/word_dark.png" alt="Word Pro Dark" width="100%"/></td>
+  </tr>
+  <tr>
+    <th>☀️ Korean HWPX Studio — Light Theme</th>
+    <th>✨ Built-in Live AI Document Copilot Drawer</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/hwpx_light.png" alt="HWPX Studio Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/ai_copilot.png" alt="Live AI Document Copilot" width="100%"/></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>🎨 Sample Auto-Generated Slides (Executive Black Editorial Theme)</b></summary>
+<br/>
+<table>
+  <tr>
+    <td width="50%"><img src="./docs/screenshots/slides/slide_01.jpg" alt="Cover Slide" width="100%"/></td>
+    <td width="50%"><img src="./docs/screenshots/slides/slide_04.jpg" alt="Architecture Slide" width="100%"/></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/slides/slide_08.jpg" alt="3-Tier AI Routing Slide" width="100%"/></td>
+    <td><img src="./docs/screenshots/slides/slide_12.jpg" alt="Section Divider Slide" width="100%"/></td>
+  </tr>
+</table>
+</details>
+
+---
+
+## 🌗 2. Complete English UI Gallery — White (Light) vs Black (Dark) Themes
+
+Toggle cleanly between **Light (White)** and **Dark (Black)** themes at any time from the top toolbar across all 8 core workspaces.
+
+<table>
+  <tr>
+    <th width="50%">☀️ White / Light Theme</th>
+    <th width="50%">🌙 Black / Dark Theme</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>① Control Center Home (<code>#home</code>) — 94 Built-in MCP Tools &amp; 1-Click Local AI Onboarding</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/en/home_light.png" alt="English Home Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/home_dark.png" alt="English Home Dark" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>② Multimodal AI Chat Workbench (<code>#chat</code>) — Non-Blocking Steer/Followup &amp; 64 MB Uploads</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/en/chat_light.png" alt="English Chat Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/chat_dark.png" alt="English Chat Dark" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>③ Artifacts Explorer &amp; Live OS Sync (<code>#files</code>) — Folder Drag &amp; Drop + Instant Office Open</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/en/files_light.png" alt="English Files Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/files_dark.png" alt="English Files Dark" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>④ Universal External MCP Host &amp; SW Hub (<code>#mcp</code>) — 94 Native Tools &amp; 29 Integrated Apps</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/en/mcp_light.png" alt="English MCP Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/mcp_dark.png" alt="English MCP Dark" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>⑤ Settings · 75 Local GGUF Models &amp; Zero-GPU Translation Bridge (<code>#settings</code>)</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/en/local_llm_light.png" alt="English Local LLM Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/local_llm_dark.png" alt="English Local LLM Dark" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>⑥ Tailscale Smartphone Control · Telegram · WhatsApp Pairing (<code>#channels</code>)</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/en/channels_light.png" alt="English Channels Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/channels_dark.png" alt="English Channels Dark" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>⑦ Enterprise Security · Exfiltration Guard &amp; 7 Local Cyber-Sec LLMs (<code>#security</code>)</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/en/security_light.png" alt="English Security Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/security_dark.png" alt="English Security Dark" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>⑧ Token &amp; Cost Analytics · Audit Logs · Approval Gate (<code>#ops</code>)</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/en/ops_light.png" alt="English Ops Light" width="100%"/></td>
+    <td><img src="./docs/screenshots/en/ops_dark.png" alt="English Ops Dark" width="100%"/></td>
+  </tr>
+</table>
+
+---
+
+## 📊 3. Real-World Productivity & 3-Tier Intelligence Routing
+
+Instead of sending every routine task to expensive frontier chatbots, Hanareum routes workloads across **Tier 1 Offline Local LLMs (40% · $0 cost, 100% private)**, **Tier 2 OpenRouter Open-Weights (45% · ultra-low cost bulk processing)**, and **Tier 3 Frontier Models (15% · complex architecture)** — cutting workflow duration by **88–93%** and monthly token spend by **80–90%**.
+
+<table>
+  <tr>
+    <th width="50%">⏱️ Task Completion Benchmark (-88% to -93%)</th>
+    <th width="50%">💰 3-Tier Token Cost Structure (80–90% Savings)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/charts/chart_workflow_time.png" alt="Workflow Time Comparison" width="100%"/></td>
+    <td><img src="./docs/screenshots/charts/chart_token_cost.png" alt="Token Cost Comparison" width="100%"/></td>
+  </tr>
+</table>
+
+> ⚡ **Verified Live Run (DeepSeek v4.1 Flash)**:
+> Automated an end-to-end project with **11/11 MCP tool calls succeeded in 63.4 seconds** (Excel BOM `.xlsx` + Word engineering brief `.docx` + 5 verified 3D renders) at a measured total cost of **`$0.0302` (~3 cents)**!
+
+---
+
+## 🎨 4. 94 Built-in MCP Tools & Open-Source Blender 3D Photorealistic Rendering
+
+Beyond documents, Hanareum orchestrates **FreeCAD 1.1 + CalculiX FEM**, **KiCad 10 EDA/PCB**, **Blender 3D (Cycles GPU)**, **KDE LabPlot**, and **VESTA** directly via MCP. Below are actual photorealistic Cycles GPU renders generated by converting street-view & satellite imagery into a 3D industrial energy complex equipped with a 3MWh ESS array:
+
+<table>
+  <tr>
+    <th width="50%">① Aerial Hero View (Complex + 3MWh ESS Array)</th>
+    <th width="50%">② Street-Level Architectural Perspective</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/blender/render_01_aerial_hero.jpg" alt="Blender Aerial Hero" width="100%"/></td>
+    <td><img src="./docs/screenshots/blender/render_02_streetview_ess.jpg" alt="Blender Street View" width="100%"/></td>
+  </tr>
+  <tr>
+    <th>③ ESS Container, PCS &amp; Transformer Close-Up</th>
+    <th>④ Twilight Architectural Visualization</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/blender/render_03_ess_closeup.jpg" alt="ESS Close-Up" width="100%"/></td>
+    <td><img src="./docs/screenshots/blender/render_04_sunset_dusk.jpg" alt="Twilight Visualization" width="100%"/></td>
+  </tr>
+</table>
+
+---
+
+## 📦 5. 60-Second Multi-OS Installation
+
+👉 **[Download Official v0.9.4 Binaries](https://github.com/minho-source/hanareum-releases/releases/latest)** · **[🌐 Open Official Showcase Website](https://minho-source.github.io/hanareum-releases/)**
 
 | Operating System | Archive File | Quick Start |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)**<br>*(Static CRT · Zero VCRUNTIME140.dll · Legacy Win10 Safe)* | `TIRIPS-Hanareum-v0.8.1-Windows-x64.zip` | 1. **Extract ZIP to a normal folder (e.g., Desktop)**<br>2. Double-click `hanareum.exe` (or `한아름_시작하기_자동권한.bat`)<br>3. Click **Yes** on the UAC prompt *(or click No on restricted lab PCs to auto-fallback smoothly to Standard User mode)*<br>4. Your browser automatically opens `http://127.0.0.1:1900` |
-| **macOS Universal (Apple Silicon M1–M4 + Intel)**<br>*(macOS 10.15 / 11+ · Ad-Hoc Signed)* | `TIRIPS-Hanareum-v0.8.1-macOS-Universal.tar.gz` | 1. Extract `.tar.gz` and double-click **`Start_Hanareum_macOS.command`**<br>*(or Terminal: `xattr -dr com.apple.quarantine . && chmod +x hanareum && ./hanareum`)*<br>2. Browser opens automatically at `http://127.0.0.1:1900` |
-| **Linux (Ubuntu 22.04+ / Debian / RHEL x64)** | `TIRIPS-Hanareum-v0.8.1-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.8.1-Linux-x64.tar.gz`<br>2. `./start_hanareum.sh` (or `./hanareum`)<br>3. Open `http://127.0.0.1:1900` |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.4-Windows-x64.zip` | 1. Extract ZIP<br>2. Double-click `hanareum.exe`<br>3. Open `http://127.0.0.1:1900` |
+| **macOS Universal (M1–M4 & Intel)** | `TIRIPS-Hanareum-v0.9.4-macOS-Universal.tar.gz` | 1. Extract `.tar.gz` (run `xattr -dr com.apple.quarantine .` if needed)<br>2. Double-click `Start_Hanareum_macOS.command`<br>3. Open `http://127.0.0.1:1900` |
+| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz`<br>2. Run `./start_hanareum.sh`<br>3. Open `http://127.0.0.1:1900` |
 
-> 🛡️ **v0.8.1 Zero-Crash Launch Highlights**:
-> - **Duplicate Double-Click Safe**: Double-clicking `hanareum.exe` again while already running smoothly opens your existing browser tab instead of crashing on port conflict.
-> - **Automatic Port Fallback**: If port `1900` is occupied by SSDP/Hyper-V/another app, Hanareum automatically shifts to `1901–1920` and opens the active URL.
-> - **Crash Diagnostics & UI Recovery**: Writes `hanareum-error.log` + pauses interactive console on fatal startup errors, auto-backs up corrupted `config.toml`, and wraps the UI in a 1-click React `ErrorBoundary`.
-
-> 💡 **Background Safety**: Closing your browser tab does **NOT** kill running AI tasks. To cleanly stop the local agent server, click **`⏻ Stop Agent Server`** at the bottom-left of the sidebar.
-
-> 🛡️ **1-Click OS Permission Setup**: Visit **`Settings → OS Permission Elevation Center`** inside Hanareum to configure macOS Accessibility/Screen Recording permissions or Windows execution/firewall rules in one click.
+> 💡 **Lossless 1-Click Auto-Updater & Background Safety**: Closing your browser tab never interrupts running AI jobs. Use **`⏻ Shut Down Agent Server`** at the bottom-left to exit cleanly, and verify binary hashes against `SHA256SUMS.txt`.
 
 ---
 
-## 🧭 2. Connecting Your AI Brain (3 Flexible Options)
+## 🏢 6. Enterprise Cloud Gateway & Contact
 
-1. **🏢 TIRIPS Enterprise Cloud (Google SSO — B2B Managed LLM)** (`/#enterprise`)
-   - Sign in with your corporate **Google Workspace** account (`OAuth 2.0 + PKCE S256`) to access 6 wholesale security large-LLM tiers at **40–75% lower cost** than direct retail APIs — with **zero API keys stored on client PCs**.
-   - Includes **double-layer reversible PII/Secret redaction** (masks national IDs, corporate IDs, phones, credit cards, `sk-`/`ghp_`/`AKIA` keys, and custom confidential project codenames before leaving the PC), **Zero-Data-Retention**, and a **SHA-256 hash-chained audit ledger**.
-2. **🔑 Direct Cloud API Vault** (`/#vault`)
-   - Paste an **OpenRouter, OpenAI, Google Gemini, or Anthropic** API key to auto-detect the provider and fetch the complete live model catalog automatically.
-3. **🦙 100% Offline Local LLM (Ollama)** (`/#settings`)
-   - Built-in 42-model prioritized store + **7 CPU-only ultra-lightweight models** for laptops without GPUs, with 1-click Ollama install/pull/delete and safe context-window (`num_ctx`) controls.
-
----
-
-## 🧠 3. Golden Workflow for Tiny 2B–7B Local & Free LLMs
-
-Small local models (2B–8B) achieve dramatically higher JSON tool-calling accuracy when given structured, step-locked English prompts. Visit **`One-Click Examples & 2B Prompt Library` (`/#recipes`)** to use 8 built-in bilingual engineering/office templates:
-
-1. **Step 1 — Draft Requirements in Your Native Language**: Specify exact dimensions (`mm`), absolute folder paths, filenames, and pass/fail gates (`SF >= 2.0`, `DRC 0 errors`, `R² > 0.99`).
-2. **Step 2 — Translate to English**: Use Hanareum's built-in **Zero-GPU Translation Bridge**, or paste into **Gemini (`gemini.google.com`) / ChatGPT (`chatgpt.com`) / DeepL** and ask to convert into atomic `STEP 1 → 2 → 3` English tool instructions.
-3. **Step 3 — Execute in English inside Hanareum**: Click **`🚀 Run in English`** (or paste the translated English prompt). Even 2B models execute multi-step CAD, PCB, LabPlot, and Office workflows cleanly and deliver the final verified report in your language.
-
----
-
-## ✨ 4. Complete Feature Guide
-
-### ① OpenClaw-Class Live Chat & 64 MB Multimodal Attachments (`/#chat`)
-- **Non-Blocking Mid-Run Follow-Ups (`Steer` & `Followup`)**: Keep typing while an agent is working — inject instant course corrections (`Steer`) at the next step or queue sequential tasks (`Followup`) without cancelling completed progress.
-- **64 MB Multi-File Upload & Global `Ctrl+V` Screenshot Paste**: Automatic client-side `<canvas>` resizing for 4K screenshots, inline thumbnails inside user chat bubbles with lightbox zoom, and automatic text-only fallback if a non-vision model is active.
-- **Continuous Autonomous Mode & Deep Reasoning Directives**: Enter free-text reasoning instructions, toggle automatic multi-round continuation, and enable the mandatory pre-finish self-verification gate.
-- **Docked Live Software & 3D Viewport Monitor**: Watch **FreeCAD Live 3D RPC (`:9875`)**, live PC GUI window mirroring, interactive **360° `.stl`/`.obj` 3D preview**, and live Chrome/Firefox browser screens directly inside the chat workspace.
-
-### ② Pure-Rust Office & Korean Document Studio (`/#files`)
-- **PowerPoint (`.pptx`)**: Zero-Office styled deck generator supporting Cover slides, visual cards, native OOXML tables (`<a:tbl>`), dark-slate code blocks, embedded PNG/JPEG charts, and blank-slide prevention guardrails.
-- **Word (`.docx`) · Excel (`.xlsx`) · Korean HWP/HWPX (`rhwp Studio`)**: Form-preserving surgical editing (`office_surgical_edit`, `rhwp_surgical_edit`) that keeps original corporate templates, logos, tables, and Excel formulas intact.
-
-### ③ 84+ Native Engineering, Science & Desktop MCP Tools (`/#mcp`)
-- **FreeCAD 1.1 & CalculiX FEM**: Headless parametric CAD (`.FCStd`/`.step`/`.stl`), Live viewport capture (`freecad_capture_view`), real Gmsh/CalculiX FEA solving, and OrcaSlicer 3D-printing cost/time estimation.
-- **KiCad 10 EDA/PCB**: Real netlisted schematics & 2-layer PCBs, `kicad-cli` ERC/DRC 0-error verification, 3D STEP export, and board rendering.
-- **KDE LabPlot 2.10+/3.x**: Pure-Rust descriptive statistics + OLS linear regression (`x_col`/`y_col`) + authentic Gzip `LabPlotXML` (`.lml`) generator with Base64 IEEE-754 `f64` columns and live `<xyCurve>` plots.
-- **VESTA · ParaView · Blender · Obsidian · Zotero**: Built-in crystal structure presets, VTK field exports, studio rendering, and automated Markdown lab notebooks.
-- **HiDPI Window Capture & Verification**: `desktop_list_windows` → `desktop_capture_window` (Windows Per-Monitor DPI v2 `PrintWindow`) → `image_inspect` (blank/crop detector) + binary-safe `fs_copy_file` / `fs_move_file` / `fs_stat`.
-
-### ④ Enterprise Security Shield (`/#security`) & WhatsApp / Telegram / Tailscale Remote Control (`/#channels`)
-- **💬 WhatsApp 3-Mode Integration (NEW in v0.8.1)**: Connect via **1-click WhatsApp Web QR login** (zero API key), **Official Meta WhatsApp Business Cloud API v21.0** (two-way webhook with HMAC-SHA256 verification, `/models`/`/agents`/`/schedule` remote control & morning briefings), or a self-hosted **WAHA / Evolution API** bridge.
-- **Real-Time Exfiltration Guard**: 60-second egress monitor, OS firewall/startup/secret scanner, and 7 local cybersecurity LLM presets (`Cisco Foundation-Sec 8B`, `Llama Guard 3`, etc.).
-- **Tailscale Smartphone Access**: 3-step setup with offline SVG QR code to control your desktop Hanareum workspace securely from any phone over Tailscale HTTPS (`:8447`).
-- **Multi-Browser Automation (`/#browser`)**: Supports Google Chrome (CDP), lightweight Mozilla Firefox (W3C WebDriver BiDi), Edge, and Brave with mandatory verbatim source URL links.
-
----
-
-## 🏢 5. Self-Hosting TIRIPS Enterprise Cloud Gateway (B2B Deployment)
-
-Organizations or TIRIPS operators can run the exact same binary as a centralized multi-tenant cloud gateway behind HTTPS (Caddy/Nginx):
+Deploy the exact same binary as a centralized Google-SSO, Zero-Data-Retention, PII-redacting B2B LLM gateway:
 
 ```bash
 ./hanareum enterprise-gateway --host 0.0.0.0 --port 8443
 ```
 
-- **OpenAI-Compatible JWT Proxy**: `POST /api/v1/enterprise/v1/chat/completions` (`Authorization: Bearer <TIRIPS_JWT>`)
-- **Google OAuth 2.0 Redirect URI**: `https://<your-domain>/api/v1/enterprise/auth/google/callback`
 - **Enterprise Licensing & Dedicated GPU Deployment**: TIRIPS Inc. — `luke4399@gmail.com`
-
----
-
-## ❓ 6. Troubleshooting & Integrity Check
-
-- **Custom Port**: Default port is **`1900`**. Override via `./hanareum serve --host 127.0.0.1 --port 1910`.
-- **SHA-256 Verification**: Verify downloaded binaries against `SHA256SUMS.txt` attached to every release.
-- **macOS Gatekeeper Notice**: Run `xattr -dr com.apple.quarantine .` inside the extracted directory before running `./hanareum`.
+- **License**: Copyright © 2026 TIRIPS Inc. All Rights Reserved. ([`LICENSE.txt`](./LICENSE.txt))

@@ -1,0 +1,156 @@
+<div align="center">
+
+# TIRIPS Hanareum Platform
+
+**Agente de IA Local en Rust Puro · Automatización de 4 Suites de Oficina · 94 Herramientas MCP de Ingeniería y 3D**
+*Windows · macOS Universal (Apple Silicon e Intel) · Linux — Un Solo Ejecutable sin Python ni Node.js*
+
+[![한국어](https://img.shields.io/badge/🇰🇷_한국어-README.md-44546A?style=for-the-badge)](./README.md)
+[![English](https://img.shields.io/badge/🇺🇸_English-README.en.md-44546A?style=for-the-badge)](./README.en.md)
+[![Español](https://img.shields.io/badge/🇪🇸_Español-README.es.md-111111?style=for-the-badge)](./README.es.md)
+[![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
+
+[![Sitio Web Oficial](https://img.shields.io/badge/🌐_Sitio_Web_Promocional-Temas_Claro_y_Oscuro-0F623C?style=for-the-badge)](https://minho-source.github.io/hanareum-releases/)
+[![Descargar v0.9.4](https://img.shields.io/badge/📦_Descargar_v0.9.4-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/minho-source/hanareum-releases/releases/latest)
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/es/home_dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/es/home_light.png">
+  <img alt="Panel principal en Español de TIRIPS Hanareum v0.9.4" src="./docs/screenshots/es/home_light.png" width="100%">
+</picture>
+
+<sub>▲ Panel de control en Español: se adapta automáticamente al modo oscuro o claro de GitHub. Explora abajo todas las capturas en tema Claro y Oscuro.</sub>
+
+</div>
+
+---
+
+## 📌 ¿Qué es TIRIPS Hanareum (v0.9.4)?
+
+**TIRIPS Hanareum Platform** es una estación de trabajo ultraligera de **agentes de IA locales** desarrollada en **Rust puro** por **TIRIPS Inc.**
+
+Con un **único archivo ejecutable** (`http://127.0.0.1:1900`), automatiza la creación y edición de documentos reales (**PowerPoint `.pptx`**, **Excel `.xlsx`**, **Word `.docx`** y **HWP/HWPX**), ejecuta **75 modelos LLM locales offline (GGUF)**, controla **94 herramientas MCP** (FreeCAD 1.1, CalculiX FEM, KiCad 10, Blender 3D, LabPlot, VESTA) y permite control remoto seguro desde tu móvil vía **Tailscale, Telegram y WhatsApp**.
+
+> 🔒 **Distribución Oficial de Binarios Cerrados**: Este repositorio público distribuye únicamente los binarios oficiales verificados por SHA-256, documentación multilingüe y el sitio web promocional ([`LICENSE.txt`](./LICENSE.txt)).
+
+---
+
+## 📄 1. Automatización de Documentos sin Esfuerzo — Estudio 4-Office + Copiloto IA
+
+Crea presentaciones ejecutivas, hojas de cálculo con fórmulas reales, propuestas en Word y formularios oficiales **sin necesidad de instalar MS Office**, alternando entre **tema Claro (Blanco)** y **tema Oscuro (Negro)** con edición en tiempo real asistida por IA.
+
+<table>
+  <tr>
+    <th width="50%">☀️ PowerPoint Studio — Tema Claro (Editorial Negro)</th>
+    <th width="50%">🌙 PowerPoint Studio — Tema Oscuro (Edición en Vivo)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/ppt_light.png" alt="PowerPoint Tema Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/ppt_dark.png" alt="PowerPoint Tema Oscuro" width="100%"/></td>
+  </tr>
+  <tr>
+    <th>☀️ Excel Pro — Tema Claro (Análisis ROI con Fórmulas)</th>
+    <th>🌙 Excel Pro — Tema Oscuro (450+ Funciones y Gráficos)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/excel_light.png" alt="Excel Pro Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/excel_dark.png" alt="Excel Pro Oscuro" width="100%"/></td>
+  </tr>
+  <tr>
+    <th>☀️ Word Pro — Tema Claro (Propuesta Corporativa)</th>
+    <th>🌙 Word Pro — Tema Oscuro (Cinta MS 365)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/word_light.png" alt="Word Pro Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/word_dark.png" alt="Word Pro Oscuro" width="100%"/></td>
+  </tr>
+  <tr>
+    <th>☀️ Estudio HWPX — Tema Claro</th>
+    <th>✨ Copiloto IA Integrado en el Documento</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/hwpx_light.png" alt="HWPX Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/ai_copilot.png" alt="Copiloto IA de Documentos" width="100%"/></td>
+  </tr>
+</table>
+
+---
+
+## 🌗 2. Galería de Interfaz en Español — Tema Claro vs Tema Oscuro
+
+<table>
+  <tr>
+    <th width="50%">☀️ Tema Claro (White / Claro)</th>
+    <th width="50%">🌙 Tema Oscuro (Black / Oscuro)</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>① Centro de Control Principal (<code>#home</code>) — 94 Herramientas MCP y Modelo Local en 1 Clic</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/es/home_light.png" alt="Español Inicio Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/home_dark.png" alt="Español Inicio Oscuro" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>② Chat Multimodal del Orquestador Principal (<code>#chat</code>) — Adjuntos de 64 MB y Steer/Followup</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/es/chat_light.png" alt="Español Chat Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/chat_dark.png" alt="Español Chat Oscuro" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>③ Explorador de Archivos y Sesiones (<code>#files</code>) — Arrastrar Carpetas y Sincronización en Vivo</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/es/files_light.png" alt="Español Archivos Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/files_dark.png" alt="Español Archivos Oscuro" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>④ Host MCP Externo Universal y Centro de Apps (<code>#mcp</code>)</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/es/mcp_light.png" alt="Español MCP Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/mcp_dark.png" alt="Español MCP Oscuro" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>⑤ Ajustes · 75 Modelos LLM Locales GGUF y Traductor CPU sin GPU (<code>#settings</code>)</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/es/local_llm_light.png" alt="Español LLM Local Claro" width="100%"/></td>
+    <td><img src="./docs/screenshots/es/local_llm_dark.png" alt="Español LLM Local Oscuro" width="100%"/></td>
+  </tr>
+</table>
+
+---
+
+## 📊 3. Productividad Comprobada y Renderizado 3D con Blender MCP
+
+- **Reducción de tiempo de 88% a 93%** en creación de informes, hojas de cálculo, presentaciones y modelado CAD.
+- **Ahorro de costos de tokens del 80–90%** gracias al enrutamiento en 3 niveles (LLM local offline `$0` → OpenRouter open-weight → Frontier).
+- **Prueba real medida con DeepSeek v4.1 Flash**: **11/11 herramientas MCP exitosas en 63,4 s** por **`$0.0302`**.
+
+<table>
+  <tr>
+    <th width="50%">① Vista Aérea 3D — Complejo Energético + ESS 3MWh</th>
+    <th width="50%">② Perspectiva Urbana — Renderizado Blender Cycles GPU</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/blender/render_01_aerial_hero.jpg" alt="Renderizado Aéreo Blender 3D" width="100%"/></td>
+    <td><img src="./docs/screenshots/blender/render_02_streetview_ess.jpg" alt="Vista Calle Blender 3D" width="100%"/></td>
+  </tr>
+</table>
+
+---
+
+## 📦 4. Instalación en 60 Segundos
+
+👉 **[Descargar Binarios Oficiales v0.9.4](https://github.com/minho-source/hanareum-releases/releases/latest)** · **[🌐 Abrir Sitio Web Promocional](https://minho-source.github.io/hanareum-releases/)**
+
+| Sistema Operativo | Archivo de Descarga | Inicio Rápido |
+| :--- | :--- | :--- |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.4-Windows-x64.zip` | 1. Descomprimir ZIP<br>2. Doble clic en `hanareum.exe`<br>3. Abrir `http://127.0.0.1:1900` |
+| **macOS Universal (M1–M4 e Intel)** | `TIRIPS-Hanareum-v0.9.4-macOS-Universal.tar.gz` | 1. Descomprimir `.tar.gz`<br>2. Doble clic en `Start_Hanareum_macOS.command`<br>3. Abrir `http://127.0.0.1:1900` |
+| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz`<br>2. Ejecutar `./start_hanareum.sh`<br>3. Abrir `http://127.0.0.1:1900` |
+
+- **Contacto Empresarial y Licencias**: TIRIPS Inc. — `luke4399@gmail.com` · [`LICENSE.txt`](./LICENSE.txt)

@@ -1,124 +1,242 @@
 <div align="center">
 
-# 🚀 TIRIPS Hanareum Platform (한아름 AI 실무·공학·기업용 플랫폼)
+# TIRIPS Hanareum Platform (한아름)
 
-**Windows 10/11 · macOS Universal (M1~M4 & Intel 통합) · Linux — 순수 Rust 단일 실행 파일 (Python / Node.js / VC++ 설치 불필요)**
+**단일 초경량 Rust 실행파일로 완성하는 로컬 AI 에이전트 · 4대 오피스 자동화 · 94종 MCP 공학·3D 워크벤치**
+*Windows · macOS Universal (M1–M4 / Intel) · Linux — Python · Node.js · Docker 설치 불필요*
 
-[![한국어](https://img.shields.io/badge/🇰🇷_한국어-README.md-0F623C?style=for-the-badge)](./README.md)
-[![English](https://img.shields.io/badge/🇺🇸_English-README.en.md-1E3A8A?style=for-the-badge)](./README.en.md)
-[![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-7C2D12?style=for-the-badge)](./README.ru.md)
-[![Latest Release](https://img.shields.io/badge/📦_최신_실행파일_다운로드-v0.8.1-0F623C?style=for-the-badge)](https://github.com/minho-source/hanareum-releases/releases/latest)
+[![한국어](https://img.shields.io/badge/🇰🇷_한국어-README.md-111111?style=for-the-badge)](./README.md)
+[![English](https://img.shields.io/badge/🇺🇸_English-README.en.md-44546A?style=for-the-badge)](./README.en.md)
+[![Español](https://img.shields.io/badge/🇪🇸_Español-README.es.md-44546A?style=for-the-badge)](./README.es.md)
+[![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
+
+[![공식 홍보 사이트](https://img.shields.io/badge/🌐_공식_홍보_웹사이트_바로가기-화이트·블랙_테마_체험-0F623C?style=for-the-badge)](https://minho-source.github.io/hanareum-releases/)
+[![최신 릴리즈 다운로드](https://img.shields.io/badge/📦_v0.9.4_실행파일_다운로드-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/minho-source/hanareum-releases/releases/latest)
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/ko/home_dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/ko/home_light.png">
+  <img alt="TIRIPS 한아름 v0.9.4 한국어 메인 대시보드" src="./docs/screenshots/ko/home_light.png" width="100%">
+</picture>
+
+<sub>▲ GitHub 화면 테마(다크/라이트)에 맞춰 한국어 메인 대시보드가 자동 전환됩니다. 아래에서 화이트·블랙 전체 화면을 모두 비교해 보세요.</sub>
 
 </div>
 
 ---
 
-## 📌 한아름(Hanareum)이란?
+## 📌 한눈에 보는 TIRIPS 한아름 (v0.9.4)
 
-**TIRIPS Hanareum Platform**은 주식회사 티립스(TIRIPS Inc.)가 개발한 **초경량 Rust 기반 올인원 로컬 AI 에이전트 · 오피스 · 공학(CAD/PCB/FEM/과학데이터) · 기업 보안 클라우드 플랫폼**입니다.
+**TIRIPS Hanareum Platform(한아름)**은 주식회사 티립스(TIRIPS Inc.)가 순수 **Rust**로 개발한 **올인원 로컬 AI 에이전트 · 4대 오피스 스튜디오 · 공학(CAD/PCB/FEM/Blender 3D) · 기업 보안 자동화 플랫폼**입니다.
 
-복잡한 Python 가상환경, Node.js, Docker 설정 없이 **단일 실행 파일 1개**만 실행하면 브라우저(`http://127.0.0.1:1900`)에서 바로 문서 작업, 3D CAD 설계, PCB 회로 검증, LabPlot 그래프 분석, 웹·메일 자동화, 로컬 Ollama LLM 관리, 기업용 Google SSO 보안 클라우드까지 모두 수행할 수 있습니다.
+웹 챗봇에 텍스트를 복사·붙여넣기하는 방식을 넘어, **내 PC에서 직접 파일을 읽고·편집하고·검증**합니다. 단일 실행파일 하나만 실행하면 브라우저(`http://127.0.0.1:1900`)에서 **한/글(`.hwpx`) · Word(`.docx`) · Excel(`.xlsx`) · PowerPoint(`.pptx`)** 서류 자동화부터 **로컬 오프라인 LLM(75종 GGUF)**, **94종 내장 MCP 도구**, **스마트폰 원격 제어(Tailscale · Telegram · WhatsApp)**까지 즉시 사용할 수 있습니다.
 
-> 🔒 **배포 정책 안내**: 본 공개 저장소는 **실행 바이너리 배포 및 공식 사용설명서 전용**입니다. 핵심 엔진 소스코드는 지식재산권 보호를 위해 주식회사 티립스 비공개 저장소에서 관리됩니다.
+> 🔒 **공식 클로즈드소스 바이너리 배포 저장소**: 본 공개 저장소는 GitHub Actions로 자동 빌드 및 SHA-256 검증을 거친 공식 실행파일과 다국어 가이드·홍보 사이트만 배포합니다. (상세 라이선스: [`LICENSE.txt`](./LICENSE.txt))
 
 ---
 
-## 📦 1. 운영체제별 60초 설치 및 실행 방법 (v0.8.1 무크래시 범용 호환)
+## 📄 1. 서류 작업이 이렇게 쉬워집니다 — 4대 오피스 & AI 실시간 편집 스튜디오
 
-👉 **[최신 v0.8.1 실행파일 다운로드 페이지 바로가기](https://github.com/minho-source/hanareum-releases/releases/latest)**
+한아름의 가장 강력한 실무 강점은 **기존 기업·관공서 서류 양식을 깨뜨리지 않고 AI와 함께 즉시 생성·수정·대량 제작**할 수 있다는 점입니다. MS Office나 한/글이 설치되어 있지 않아도 브라우저 내장 정품급 스튜디오에서 **화이트 테마와 블랙 테마**를 오가며 모든 서류를 바로 편집합니다.
+
+- **PowerPoint Studio (`.pptx`)**: 표지·KPI 카드·네이티브 표·벡터 도형·다이어그램·커스텀 테마(Executive Black, Corporate Navy, Clean White 등) 발표자료를 1회 지시로 생성 및 실시간 편집.
+- **Excel Pro (`.xlsx`, Univer 450+ 함수)**: 수식(`SUM`/`AVERAGE`)·조건부 서식·7종 실시간 ECMA-376 차트를 포함한 견적서·ROI 분석표·장비 BOM을 자동 작성.
+- **Word Pro (`.docx`, MS 365 스타일 리본)**: 제안서·추진계획서·기술보고서를 표·콜아웃·자동 페이지 번호까지 갖춘 정품 OOXML 서식으로 완성.
+- **한컴오피스 편집 (`.hwp` / `.hwpx`, 정품 `@rhwp/editor` WASM)**: 관공서·기업 표준 한글 양식의 표 좌표를 정밀 파악해 **양식 100% 보존 외과적 편집** + **1방 대량 회차 생성(`doc_batch_apply`)**.
+- **문서 내 AI 편집 도우미 (Live AI Copilot)**: 문서를 열어둔 상태에서 우측 AI 패널에 *"표 2행 수치를 최신화하고 요약 결론 문단을 추가해 줘"*라고 말하면 실시간으로 문서가 수정됩니다.
+
+<table>
+  <tr>
+    <th width="50%">☀️ PowerPoint Studio — 화이트 테마 (블랙 에디토리얼 제안서)</th>
+    <th width="50%">🌙 PowerPoint Studio — 블랙 테마 (실시간 슬라이드 편집)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/ppt_light.png" alt="PowerPoint 화이트 테마" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/ppt_dark.png" alt="PowerPoint 블랙 테마" width="100%"/></td>
+  </tr>
+  <tr>
+    <th>☀️ Excel Pro — 화이트 테마 (Corporate Navy ROI 수식표)</th>
+    <th>🌙 Excel Pro — 블랙 테마 (450+ 함수·실시간 차트)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/excel_light.png" alt="Excel Pro 화이트 테마" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/excel_dark.png" alt="Excel Pro 블랙 테마" width="100%"/></td>
+  </tr>
+  <tr>
+    <th>☀️ Word Pro — 화이트 테마 (기업 추진 계획서)</th>
+    <th>🌙 Word Pro — 블랙 테마 (MS 365 리본 편집)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/word_light.png" alt="Word Pro 화이트 테마" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/word_dark.png" alt="Word Pro 블랙 테마" width="100%"/></td>
+  </tr>
+  <tr>
+    <th>☀️ 한컴오피스 편집 (`.hwpx`) — 화이트 테마</th>
+    <th>✨ 문서 내 AI 편집 도우미 (실시간 양식 보존 AI 수정)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/hwpx_light.png" alt="한글 HWPX 화이트 테마" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/ai_copilot.png" alt="문서 내 AI 편집 도우미" width="100%"/></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>🎨 다양한 테마의 자동 생성 프레젠테이션 예시 더 보기 (Executive Black Editorial 슬라이드 4선)</b></summary>
+<br/>
+<table>
+  <tr>
+    <td width="50%"><img src="./docs/screenshots/slides/slide_01.jpg" alt="표지 슬라이드" width="100%"/></td>
+    <td width="50%"><img src="./docs/screenshots/slides/slide_04.jpg" alt="설계 철학 슬라이드" width="100%"/></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/slides/slide_08.jpg" alt="3계층 AI 분배 슬라이드" width="100%"/></td>
+    <td><img src="./docs/screenshots/slides/slide_12.jpg" alt="섹션 간지 슬라이드" width="100%"/></td>
+  </tr>
+</table>
+</details>
+
+---
+
+## 🌗 2. 한국어 UI 전체 화면 갤러리 — 화이트 테마 vs 블랙 테마
+
+한아름은 상단 원클릭 토글로 **화이트 테마(Light)**와 **블랙 테마(Dark)**를 즉시 전환하며, 모든 주요 모듈이 일관된 프로페셔널 인터페이스를 제공합니다.
+
+<table>
+  <tr>
+    <th width="50%">☀️ 화이트 테마 (White / Light)</th>
+    <th width="50%">🌙 블랙 테마 (Black / Dark)</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>① 종합 관제 홈 대시보드 (<code>#home</code>) — 94종 MCP 상태 · 로컬 AI 원클릭 온보딩</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/ko/home_light.png" alt="한국어 홈 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/home_dark.png" alt="한국어 홈 블랙" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>② AI 에이전트 멀티모달 채팅 워크벤치 (<code>#chat</code>) — Steer/Followup · 64MB 첨부 · 실시간 3D/화면 뷰어</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/ko/chat_light.png" alt="한국어 채팅 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/chat_dark.png" alt="한국어 채팅 블랙" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>③ 산출물 파일 탐색기 &amp; 실시간 OS 동기화 (<code>#files</code>) — 폴더째 드래그앤드롭 · 4대 오피스 즉시 열기</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/ko/files_light.png" alt="한국어 파일 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/files_dark.png" alt="한국어 파일 블랙" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>④ 범용 MCP 허브 &amp; 연동 SW 센터 (<code>#mcp</code>) — 94종 내장 도구 · 29종 SW · 외부 AI 양방향 지시</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/ko/mcp_light.png" alt="한국어 MCP 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/mcp_dark.png" alt="한국어 MCP 블랙" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>⑤ 로컬 LLM · 75종 GGUF 매니저 &amp; 제로-GPU 번역 센터 (<code>#settings</code>)</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/ko/local_llm_light.png" alt="한국어 로컬 LLM 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/local_llm_dark.png" alt="한국어 로컬 LLM 블랙" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>⑥ Tailscale 스마트폰 원격 접속 · 텔레그램 · WhatsApp 멀티 채널 (<code>#channels</code>)</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/ko/channels_light.png" alt="한국어 채널 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/channels_dark.png" alt="한국어 채널 블랙" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>⑦ 기업 보안 · 외부 유출 감시 &amp; 로컬 보안 특화 LLM 7종 (<code>#security</code>)</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/ko/security_light.png" alt="한국어 보안 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/security_dark.png" alt="한국어 보안 블랙" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>⑧ 토큰·비용 실시간 애널리틱스 · 감사 로그 · 보안 승인 게이트 (<code>#ops</code>)</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/ko/ops_light.png" alt="한국어 분석 화이트" width="100%"/></td>
+    <td><img src="./docs/screenshots/ko/ops_dark.png" alt="한국어 분석 블랙" width="100%"/></td>
+  </tr>
+</table>
+
+---
+
+## 📊 3. 실무 효율과 비용 혁신 — 왜 로컬 AI 에이전트인가?
+
+단일 고가 유료 챗봇에 모든 작업을 몰아넣지 않고, **① 사내 로컬 LLM(40% · 무료/보안 100%) → ② OpenRouter 오픈소스 모델(45% · 초저비용 대량 처리) → ③ 최상위 프런티어 모델(15% · 고난도 설계)**의 3계층 지능 분배로 **소요시간 88~93% 단축**과 **월간 토큰 비용 80~90% 절감**을 동시에 달성합니다.
+
+<table>
+  <tr>
+    <th width="50%">⏱️ 실무 과업별 소요 시간 비교 (-88% ~ -93%)</th>
+    <th width="50%">💰 3계층 AI 모델 토큰 단가 비교 (80~90% 절감)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/charts/chart_workflow_time.png" alt="업무 소요시간 비교 차트" width="100%"/></td>
+    <td><img src="./docs/screenshots/charts/chart_token_cost.png" alt="모델 계층별 비용 비교 차트" width="100%"/></td>
+  </tr>
+</table>
+
+> ⚡ **실측 벤치마크 (DeepSeek v4.1 Flash 연동 실전 테스트)**:
+> 복합 프로젝트 폴더 생성 + Python 3D 데이터 검증 + **Excel BOM(`.xlsx`) + Word 기술 보고서(`.docx`) + 5장 렌더링 이미지 검증**까지 **11개 MCP 도구 연속 호출을 63.4초 만에 100% 성공** — 실측 총 토큰 비용 **`$0.0302` (약 42원)**!
+
+---
+
+## 🎨 4. 94종 내장 MCP & 오픈소스 Blender 3D 실사 렌더링 연계
+
+한아름은 문서 작업을 넘어 **FreeCAD 1.1(3D CAD + CalculiX FEM)**, **KiCad 10(회로/PCB)**, **Blender 3D(Cycles GPU 실사 렌더링)**, **LabPlot(과학 데이터 분석)**, **VESTA(결정구조)**, **Obsidian**까지 MCP로 통합 제어합니다. 아래는 실제 길거리뷰·위성사진을 기반으로 Blender MCP를 통해 건축물과 3MWh 산업용 ESS 설비를 3D 모델링·실사 렌더링한 산출물 예시입니다.
+
+<table>
+  <tr>
+    <th width="50%">① 조감도 (Aerial Hero · 복합 건축물 + 3MWh ESS)</th>
+    <th width="50%">② 보행자 시점 (Street View · 전면 진입로 &amp; ESS)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/blender/render_01_aerial_hero.jpg" alt="Blender 3D 조감도" width="100%"/></td>
+    <td><img src="./docs/screenshots/blender/render_02_streetview_ess.jpg" alt="Blender 3D 거리뷰" width="100%"/></td>
+  </tr>
+  <tr>
+    <th>③ ESS 컨테이너·PCS·변압기 정밀 클로즈업</th>
+    <th>④ 야간 황혼 투시도 (Twilight · 내부 발광 &amp; LED)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/blender/render_03_ess_closeup.jpg" alt="ESS 클로즈업" width="100%"/></td>
+    <td><img src="./docs/screenshots/blender/render_04_sunset_dusk.jpg" alt="야간 투시도" width="100%"/></td>
+  </tr>
+</table>
+
+---
+
+## 📦 5. 운영체제별 60초 설치 및 실행 방법
+
+👉 **[공식 최신 v0.9.4 실행파일 다운로드](https://github.com/minho-source/hanareum-releases/releases/latest)** · **[🌐 공식 홍보 사이트 열기](https://minho-source.github.io/hanareum-releases/)**
 
 | 운영체제 (OS) | 다운로드 파일명 | 실행 및 접속 방법 |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)**<br>*(VC++ 런타임 불필요 · 구버전 Win10 완벽 호환)* | `TIRIPS-Hanareum-v0.8.1-Windows-x64.zip` | 1. **압축을 바탕화면 등 일반 폴더에 완전히 해제**<br>2. `hanareum.exe` 또는 `한아름_시작하기_자동권한.bat` 더블클릭<br>3. 관리자 권한(UAC) 창이 뜨면 **예** 클릭 *(실습실/일반 계정에서 '아니오'를 눌러도 일반 권한으로 자동 실행!)*<br>4. 브라우저(`http://127.0.0.1:1900`)가 자동으로 열립니다 |
-| **macOS Universal (M1~M4 & Intel 공용 1개 파일)**<br>*(macOS 10.15 / 11+ 완벽 호환 · Ad-hoc 서명)* | `TIRIPS-Hanareum-v0.8.1-macOS-Universal.tar.gz` | 1. 압축 해제 후 **`Start_Hanareum_macOS.command`** 더블클릭<br>*(또는 터미널에서 `xattr -dr com.apple.quarantine . && chmod +x hanareum && ./hanareum`)*<br>2. 브라우저(`http://127.0.0.1:1900`)가 자동으로 열립니다 |
-| **Linux (Ubuntu 22.04+ / Debian / Rocky x64)** | `TIRIPS-Hanareum-v0.8.1-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.8.1-Linux-x64.tar.gz`<br>2. `./start_hanareum.sh` (또는 `./hanareum`)<br>3. 브라우저에서 `http://127.0.0.1:1900` 열기 |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.4-Windows-x64.zip` | 1. 압축 해제<br>2. `hanareum.exe` (또는 `한아름_시작하기_자동권한.bat`) 더블클릭<br>3. 브라우저에서 `http://127.0.0.1:1900` 자동 열기 |
+| **macOS Universal (M1–M4 · Intel)** | `TIRIPS-Hanareum-v0.9.4-macOS-Universal.tar.gz` | 1. 압축 해제<br>2. `Start_Hanareum_macOS.command` 더블클릭 (또는 `./hanareum`)<br>3. 브라우저에서 `http://127.0.0.1:1900` 열기 |
+| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz`<br>2. `./start_hanareum.sh` 실행<br>3. 브라우저에서 `http://127.0.0.1:1900` 열기 |
 
-> 🛡️ **v0.8.1 튕김·호환성 완벽 방어 설계**
-> - **중복 더블클릭 안전**: 이미 켜져 있을 때 아이콘을 2~3번 더 눌러도 튕기지 않고 **기존 브라우저 탭만 깔끔하게 열어줍니다**.
-> - **포트 충돌 자동 우회**: `1900` 포트를 다른 프로그램이나 Windows 예약 대역이 사용 중이면 **`1901~1920` 포트로 자동 전환**해 즉시 실행됩니다.
-> - **실습실/회사 표준계정 전용 런처**: UAC 팝업 없이 바로 켜고 싶으면 동봉된 **`한아름_일반권한_실행.bat`**을 실행하세요.
-> - **크래시 원인 자동 기록**: 예기치 않은 오류 시 창이 0.05초 만에 사라지지 않고 원인을 표시하며 `hanareum-error.log`에 기록합니다.
-
-> 💡 **중요 — 브라우저 창을 닫아도 서버는 안전하게 유지됩니다!**
-> 실수로 브라우저 탭을 닫아도 진행 중이던 AI 작업은 멈추지 않고 계속 실행됩니다. 완전히 종료하려면 좌측 하단 **`⏻ 에이전트 서버 종료`** 버튼을 눌러주세요.
-
-> 🍎 **macOS / Windows 권한 팝업이 자주 뜰 때**:
-> 한아름 상단/사이드바 **`[설정 → OS 원클릭 권한 상승 센터]`**에서 최초 1회 권한 일괄 설정 버튼을 누르면 macOS 손쉬운 사용·화면 기록 권한과 Windows 방화벽·실행 정책을 한 번에 정리할 수 있습니다.
+> 💡 **무손실 자동 업데이트 & 백그라운드 안전성**:
+> - 브라우저 탭을 실수로 닫아도 진행 중인 AI 작업은 멈추지 않습니다. 완전 종료는 좌측 하단 **`⏻ 에이전트 서버 종료`**를 눌러주세요.
+> - 신버전이 나오면 기존 설정·API 키·작업 폴더를 100% 유지한 채 앱 내 **`업데이트 센터`**에서 SHA-256 검증 후 1클릭 자동 교체됩니다.
 
 ---
 
-## 🧭 2. 처음 시작하기 — 3가지 AI 두뇌 연결 방식 (택 1 또는 병행)
+## 🏢 6. 기업 도입 · 중앙 보안 클라우드 게이트웨이 & 문의
 
-1. **🏢 TIRIPS 기업용 보안 AI 클라우드 (Google SSO — 추천 B2B)** (`/#enterprise`)
-   - 기업 임직원이 **Google 계정(Google Workspace)**으로 로그인만 하면 별도 API 키 발급 없이 **TIRIPS 보안 중앙 서버**를 통해 대형 LLM을 **직접 API 대비 최대 55~75% 저렴한 도매가**로 안전하게 사용합니다.
-   - 전송 전 **주민등록번호·사업자등록번호·전화번호·법인카드·API 키·사내 기밀어 자동 마스킹(이중 PII Shield)** + **Zero-Data-Retention(원문 저장·학습 0%)** + **SHA-256 해시체인 감사 로그** 기본 적용.
-2. **🔑 OpenRouter / OpenAI / Gemini / Anthropic API 연결** (`/#vault`)
-   - API 키를 붙여넣기만 하면 공급자를 자동 판별하고 해당 플랫폼의 전체 실시간 모델 목록을 자동으로 불러옵니다.
-3. **🦙 완전 무료 · 오프라인 로컬 LLM (Ollama)** (`/#settings`)
-   - GPU 사양별 추천 42종 + **GPU 없는 사무용 PC 전용 CPU 특화 모델 7종**을 한아름 화면에서 딸깍 한 번으로 설치·실행·삭제하고 컨텍스트(`num_ctx`)까지 맞춤 제어할 수 있습니다.
-
----
-
-## 🧠 3. 초소형 2B~7B LLM도 실패 없이 시키는 황금 워크플로
-
-작은 로컬 모델(2B~8B)이나 무료 모델은 한국어의 모호한 지시에서 JSON 도구 호출(Tool Calling) 오류가 잦습니다. 한아름 **`[원클릭 실무 예시 & 시연 갤러리]` (`/#recipes`)**에 내장된 8대 한·영 이중 샘플 프롬프트를 아래 3단계로 활용해 보세요!
-
-1. **1단계 — 한국어로 조건 작성**: 치수(`mm`), 저장 폴더 절대경로, 출력 파일명(`.FCStd`, `.step`, `.xlsx`, `.lml`, `.pptx`), 합격 기준(`SF ≥ 2.0`, `DRC 0건`, `R² > 0.99`)을 한국어로 또렷하게 정리합니다.
-2. **2단계 — 영어로 번역**: 한아름 내장 **제로-GPU 번역 브리지** 또는 브라우저의 **Gemini (`gemini.google.com`) / ChatGPT (`chatgpt.com`) / DeepL**에 넣고 *"AI 에이전트가 STEP 1→2→3으로 바로 실행할 수 있게 영어로 번역해줘"*라고 변환합니다.
-3. **3단계 — 한아름에는 영어로 실행**: 번역된 영문 프롬프트를 한아름에 전송하면 2B 초소형 모델도 도구 호출 성공률이 **3배 이상 향상**되며, 최종 보고서와 검증표는 깔끔한 한국어로 받아볼 수 있습니다.
-
----
-
-## ✨ 4. 핵심 기능 상세 사용 가이드
-
-### ① OpenClaw급 채팅 UX & 대용량 이미지 첨부 (`/#chat`)
-- **진행 중 중단 없는 추가 지시 (`Steer` / `Followup`)**: AI가 작업하는 도중에도 입력창이 잠기지 않습니다. 즉시 방향을 바꾸는 `⚡ 즉시 반영(Steer)` 또는 완료 후 자동 이어하기 `📋 이어서 실행(Followup)`을 선택해 연속 지시할 수 있습니다.
-- **최대 64 MB 다중 파일 첨부 & 전역 `Ctrl+V` 스크린샷 붙여넣기**: 4K 스크린샷을 복사해 `Ctrl+V`만 누르면 자동 리사이즈 후 썸네일이 첨부되며, 보낸 말풍선 안에서도 클릭 확대 라이트박스로 확인할 수 있습니다.
-- **심층 추론 자유 지시 & 연속 자율 검증 모드**: 채팅창 상단 제어바에서 원하는 추론 강도를 텍스트(예: *"3단계 반례 검증 후 수식 검산"*)로 직접 지정하고, **연속 자율 실행** + **완료 전 자가 검증 게이트**를 켤 수 있습니다.
-- **실시간 SW · 3D 뷰어 미니패널**: 채팅창 우측에서 실행 중인 **FreeCAD 3D 뷰포트**, **PC 앱 GUI 화면 미러링**, **360° 인터랙티브 `.stl`/`.obj` 뷰어**, **실시간 Chrome/Firefox 브라우저 화면**을 동시에 보며 작업할 수 있습니다.
-
-### ② 순수 Rust 오피스 & 한글 문서 스튜디오 (`/#files`)
-- **한글(`.hwp` / `.hwpx`) — 정품 `rhwp Studio` 탑재**: A4 규격 원본 양식 뷰어 + 화이트 편집창 + 기존 양식을 절대 깨지 않는 외과적 수정(`rhwp_inspect` → `rhwp_surgical_edit`).
-- **PowerPoint(`.pptx`) · Word(`.docx`) · Excel(`.xlsx`)**: MS Office 설치 없이도 표지·카드·네이티브 표·코드블록·실제 PNG/JPG 차트가 들어간 정품 OOXML 발표자료 및 수식 포함 엑셀 보고서를 즉시 생성·수정합니다.
-
-### ③ 공학 CAD · FEM · PCB · 과학 데이터 84+ 내장 MCP 도구 (`/#mcp`)
-- **FreeCAD 1.1**: 헤드리스 Python 3D 모델링(`.FCStd`/`.step`/`.stl`), Live XML-RPC(`:9875`) 실시간 뷰포트 캡처(`freecad_capture_view`), **Gmsh + CalculiX 실제 구조해석(FEM)**, **OrcaSlicer 3D 프린팅 견적**.
-- **KiCad 10**: 회로도(`.kicad_sch`) + 2층 PCB(`.kicad_pcb`) BOM 추출, `kicad-cli` ERC/DRC 0에러 검증, 3D STEP 및 보드 렌더링.
-- **LabPlot 2.10+/3.x**: CSV 통계·선형회귀(`x_col`/`y_col` 지정) + 공식 Base64 IEEE-754 `f64` 스키마 정품 `.lml` 프로젝트 자동 생성.
-- **VESTA & ParaView & Blender**: 결정구조 `.cif` 프리셋 6종, VTK 열·유동 필드 생성, Blender 스튜디오 렌더링.
-- **HiDPI 창 캡처 & 시각 검증**: `desktop_list_windows` → `desktop_capture_window` → `image_inspect`로 125~200% 배율에서도 잘림·빈 화면 없는 정확한 캡처 검증.
-
-### ④ 기업 보안 유출 방어(`/#security`) · WhatsApp / Telegram / Tailscale 원격 제어(`/#channels`)
-- **💬 WhatsApp 3모드 양방향 연동 (NEW in v0.8.1)**:
-  - **1) WhatsApp Web QR (개인용·1분 시작)**: API 키 없이 원클릭으로 전용 크롬을 열어 QR 스캔 → `@web-chrome-operator`가 메시지 확인·답장 자동화.
-  - **2) Meta WhatsApp Cloud API (공식 양방향 봇)**: Graph API v21.0 + Webhook 검증 + HMAC-SHA256 서명 검증 + `/help`, `/status`, `/models`, `/model`, `/agents`, `/schedule` 원격 제어 및 매일 아침 자동 브리핑.
-  - **3) 로컬 브리지 (WAHA / Evolution API)**: 개인 번호 자동 봇 연동.
-- **백신형 기업 보안 센터**: 60초 주기 외부 네트워크 유출 실시간 감시, OS 방화벽·시작프로그램·기밀파일 진단, 로컬 보안 특화 LLM 7종 스토어(`Cisco Foundation-Sec 8B` 등).
-- **Tailscale 스마트폰 원격 제어**: 오프라인 QR 코드 스캔만으로 카페·출장지에서도 스마트폰으로 내 PC의 한아름을 안전하게 원격 조작.
-- **텔레그램 양방향 봇 & 스케줄 자동 브리핑(`/#automation`)**: 매일 아침 뉴스·지원사업 공고 자동 수집 및 텔레그램/WhatsApp/옵시디언 자동 발송.
-
----
-
-## 🏢 5. 기업 도입 · 중앙 게이트웨이 단독 실행 (B2B 관리자용)
-
-TIRIPS 기업용 클라우드 중앙 서버를 AWS · GCP · Naver Cloud 또는 사내 GPU 클러스터(vLLM/SGLang)에 직접 구축할 때는 동일한 단일 바이너리로 아래 명령어만 실행하면 됩니다:
+사내 전 직원이 별도 API 키 없이 **Google SSO 로그인 + 이중 PII 개인정보 자동 마스킹 + Zero-Data-Retention + SHA-256 감사 로그** 환경으로 사용하려면 동일한 단일 바이너리를 중앙 게이트웨이 모드로 실행하세요:
 
 ```bash
-# 중앙 기업용 게이트웨이 모드 실행 (Google SSO + 멀티 테넌트 과금 + 이중 PII 방패 + OpenAI 호환 프록시)
 ./hanareum enterprise-gateway --host 0.0.0.0 --port 8443
 ```
 
-- **OpenAI 호환 보안 프록시 엔드포인트**: `POST /api/v1/enterprise/v1/chat/completions` (`Authorization: Bearer <TIRIPS_HS256_JWT>`)
-- **Google OAuth 2.0 콜백 URI**: `https://<your-domain>/api/v1/enterprise/auth/google/callback`
-- **기업 도입 · 전용 GPU 구축 · 라이선스 문의**: 주식회사 티립스 (TIRIPS Inc.) · `luke4399@gmail.com`
-
----
-
-## ❓ 6. 자주 묻는 질문 (FAQ)
-
-- **Q. 기본 접속 주소가 무엇인가요?**
-  - `http://127.0.0.1:1900` 입니다. 다른 포트가 필요하면 `./hanareum serve --host 127.0.0.1 --port 1910`처럼 지정할 수 있습니다.
-- **Q. 설치된 외부 도구(FreeCAD, KiCad, LabPlot, VESTA, Obsidian, n8n 등)는 꼭 직접 설치해야 하나요?**
-  - 아니요! 한아름 **`[MCP 허브 / SW 설치 센터]` (`/#mcp`)**에서 Windows(`winget`) · macOS(`brew`) · Linux(`apt`/`flatpak`)에 맞춰 원클릭 설치 및 MCP 자동 연동을 지원합니다.
-- **Q. 파일 무결성은 어떻게 확인하나요?**
-  - 릴리스에 함께 포함된 `SHA256SUMS.txt`로 다운로드한 압축 파일의 SHA-256 해시를 대조할 수 있습니다.
+- **기업 도입 · 전용 GPU 구축 · 단체 교육 · 라이선스 문의**: 주식회사 티립스 (TIRIPS Inc.) · `luke4399@gmail.com`
+- **파일 무결성 검증**: 각 릴리즈에 포함된 `SHA256SUMS.txt`로 실행파일 해시를 검증할 수 있습니다.
+- **라이선스**: Copyright © 2026 TIRIPS Inc. All Rights Reserved. ([`LICENSE.txt`](./LICENSE.txt))

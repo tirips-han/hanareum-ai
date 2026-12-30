@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TIRIPS Hanareum — 로컬 AI 에이전트 · 4대 오피스 자동화 · 94 MCP 플랫폼</title>
+  <meta name="description" content="단일 순수 Rust 실행파일로 한/글·Word·Excel·PowerPoint 서류 작업부터 로컬 LLM, 94종 MCP 공학·Blender 3D 렌더링, 스마트폰 원격 제어까지 자동화하는 TIRIPS 한아름 플랫폼 v0.9.4" />
+  <link rel="icon" href="./assets/favicon.ico" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Editorial Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="TIRIPS Hanareum Home">
+        <img class="brand-logo logo-for-light" src="./assets/tirips-logo.png" alt="TIRIPS Logo" />
+        <img class="brand-logo logo-for-dark" src="./assets/tirips-logo-light.png" alt="TIRIPS Logo" />
+        <div class="brand-text">
+          <span class="brand-name">TIRIPS HANAREUM</span>
+          <span class="brand-sub" data-i18n="brand.sub">LOCAL AI AGENT · v0.9.4</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#office" data-i18n="nav.office">서류 자동화</a>
+        <a href="#themes" data-i18n="nav.themes">화이트·블랙 UI</a>
+        <a href="#economics" data-i18n="nav.economics">효율·비용</a>
+        <a href="#mcp3d" data-i18n="nav.mcp3d">MCP·3D</a>
+        <a href="#download" data-i18n="nav.download">다운로드</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="ko">KO</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+        </div>
+        <button type="button" id="themeToggle" class="theme-btn" aria-label="Toggle site theme">
+          <span class="theme-icon" id="themeIcon">◐</span>
+          <span id="themeLabel" data-i18n="theme.toDark">블랙 테마</span>
+        </button>
+        <a class="btn btn-primary btn-sm header-dl" href="#download" data-i18n="nav.getApp">v0.9.4 다운로드</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 00 · HERO SECTION (Template 165 Architectural Split + Jet-Black Framing Band) -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="kicker" data-i18n="hero.kicker">2026 ENTERPRISE &amp; PERSONAL LOCAL AI WORKBENCH</div>
+            <h1 class="hero-title" data-i18n="hero.title">복잡한 서류 작업부터<br/>3D 설계·원격 업무까지,<br/>내 PC에서 끝내는 로컬 AI</h1>
+            <p class="hero-desc" data-i18n="hero.desc">
+              Python·Node.js·Docker 설치 없이 순수 Rust 실행파일 하나로 한/글(.hwpx)·Word·Excel·PowerPoint 양식을 깨뜨리지 않고 자동 작성하고, 75종 로컬 LLM과 94종 MCP 공학 도구를 통합 제어합니다.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#download" data-i18n="hero.ctaPrimary">v0.9.4 무료 다운로드 (Win · macOS · Linux)</a>
+              <a class="btn btn-outline" href="#office" data-i18n="hero.ctaSecondary">쉬운 서류 작업 예시 보기</a>
+            </div>
+            <div class="hero-meta">
+              <span data-i18n="hero.meta1">단일 실행파일 · 60초 실행</span>
+              <span>·</span>
+              <span data-i18n="hero.meta2">화이트 &amp; 블랙 테마 완벽 지원</span>
+              <span>·</span>
+              <span data-i18n="hero.meta3">4개국어 UI (KO · EN · ES · RU)</span>
+            </div>
+          </div>
+
+          <!-- Hero Live Screenshot Showcase Frame with Instant White/Black Preview Switcher -->
+          <div class="hero-visual">
+            <div class="frame-bar">
+              <div class="frame-dots"><span></span><span></span><span></span></div>
+              <span class="frame-url">http://127.0.0.1:1900/#home · <strong id="heroLangTag">KO</strong></span>
+              <div class="frame-theme-pills">
+                <button type="button" class="pill-mini active" data-hero-mode="light" data-i18n="common.white">화이트</button>
+                <button type="button" class="pill-mini" data-hero-mode="dark" data-i18n="common.black">블랙</button>
+              </div>
+            </div>
+            <div class="frame-img-wrap">
+              <img id="heroShot" class="zoomable" src="./screenshots/ko/home_light.png" alt="Hanareum Main Workspace" loading="eager" />
+            </div>
+            <div class="frame-caption">
+              <span data-i18n="hero.shotCaption">▲ 실제 실행 화면 — 상단 언어(KO/EN/ES/RU) 또는 화이트/블랙 버튼을 눌러 즉시 비교하세요 (클릭 시 확대)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Template 165 Jet-Black KPI Strip -->
+      <div class="kpi-band">
+        <div class="container kpi-grid">
+          <div class="kpi-item">
+            <div class="kpi-num">-88~93%</div>
+            <div class="kpi-label" data-i18n="kpi.time">서류·보고서 소요시간 단축</div>
+          </div>
+          <div class="kpi-item">
+            <div class="kpi-num">4-Office</div>
+            <div class="kpi-label" data-i18n="kpi.office">HWPX · Word · Excel · PPT 내장 편집</div>
+          </div>
+          <div class="kpi-item">
+            <div class="kpi-num">94 MCP</div>
+            <div class="kpi-label" data-i18n="kpi.mcp">내장 자동화 · CAD · 3D · 과학 도구</div>
+          </div>
+          <div class="kpi-item">
+            <div class="kpi-num">$0.03</div>
+            <div class="kpi-label" data-i18n="kpi.cost">11단계 복합 실무 실측 토큰 비용</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 · EFFORTLESS DOCUMENT AUTOMATION (MULTI-THEME OFFICE SHOWCASE) -->
+    <section id="office" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker" data-i18n="sec1.kicker">01 · EFFORTLESS DOCUMENT AUTOMATION</div>
+          <h2 class="section-title" data-i18n="sec1.title">서류 작업이 이렇게 쉬워집니다 — 4대 오피스 내장 스튜디오</h2>
+          <p class="section-sub" data-i18n="sec1.sub">
+            MS Office나 한/글이 없어도 브라우저 안에서 정품급 편집기로 바로 열고 수정합니다. 원하는 테마(블랙 에디토리얼 · 코퍼레이트 네이비 · 클린 화이트 · 관공서 표준)를 말로 지시하면 기존 양식을 깨뜨리지 않고 완성합니다.
+          </p>
+        </div>
+
+        <!-- 3-Step Simple Flow -->
+        <div class="step-strip">
+          <div class="step-card">
+            <div class="step-no">STEP 01</div>
+            <h3 data-i18n="sec1.s1Title">기존 양식 드래그 또는 한 줄 지시</h3>
+            <p data-i18n="sec1.s1Desc">작업 폴더에 참고 자료·원본 양식(.hwpx/.docx/.xlsx/.pptx)을 끌어다 놓고 원하는 테마와 핵심 내용만 자연어로 입력합니다.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-no">STEP 02</div>
+            <h3 data-i18n="sec1.s2Title">4대 오피스 스튜디오 &amp; AI 실시간 편집</h3>
+            <p data-i18n="sec1.s2Desc">표지·수식·차트·한글 표 좌표를 정밀 유지한 채 초안을 자동 생성하고, 우측 [문서 내 AI 도우미]로 실시간 수정·100부 일괄 제작합니다.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-no">STEP 03</div>
+            <h3 data-i18n="sec1.s3Title">6계층 품질 게이트 검증 &amp; 즉시 배포</h3>
+            <p data-i18n="sec1.s3Desc">빈 칸·플레이스홀더·오염 텍스트를 자동 검열하고, 백업 스냅샷 보존 상태에서 PDF/원본 오피스 파일로 즉시 저장·출력합니다.</p>
+          </div>
+        </div>
+
+        <!-- Interactive Multi-Theme Document Switcher Tabs -->
+        <div class="office-tabs" role="tablist">
+          <button type="button" class="tab-btn active" data-office="ppt" data-i18n="office.tabPpt">PowerPoint · 블랙 에디토리얼</button>
+          <button type="button" class="tab-btn" data-office="excel" data-i18n="office.tabExcel">Excel Pro · 네이비 ROI 수식표</button>
+          <button type="button" class="tab-btn" data-office="word" data-i18n="office.tabWord">Word Pro · 클린 화이트 제안서</button>
+          <button type="button" class="tab-btn" data-office="hwpx" data-i18n="office.tabHwpx">한/글 HWPX · AI 실시간 도우미</button>
+        </div>
+
+        <div class="office-stage" id="officeStage">
+          <!-- Populated dynamically by app.js for crisp language + theme sync -->
+        </div>
+
+        <!-- Multi-Theme Sample Slide Gallery Strip -->
+        <div class="slides-block">
+          <div class="slides-head">
+            <h3 data-i18n="office.slidesTitle">테마 그대로 자동 제작된 프레젠테이션 산출물 예시 (Executive Black Editorial)</h3>
+            <span class="badge-mono" data-i18n="office.slidesBadge">클릭하여 고해상도 슬라이드 확인</span>
+          </div>
+          <div class="slides-grid">
+            <figure class="slide-thumb">
+              <img class="zoomable" src="./screenshots/slides/slide_01.jpg" alt="Cover Slide Black Theme" loading="lazy" />
+              <figcaption data-i18n="office.slide1">01 · 건축 표지 &amp; 블랙 프레임 레이아웃</figcaption>
+            </figure>
+            <figure class="slide-thumb">
+              <img class="zoomable" src="./screenshots/slides/slide_04.jpg" alt="Philosophy Slide" loading="lazy" />
+              <figcaption data-i18n="office.slide2">02 · 핵심 가치 &amp; 4-카드 구조화</figcaption>
+            </figure>
+            <figure class="slide-thumb">
+              <img class="zoomable" src="./screenshots/slides/slide_08.jpg" alt="3-Tier AI Routing Slide" loading="lazy" />
+              <figcaption data-i18n="office.slide3">03 · 3계층 AI 지능 분배 비교 표</figcaption>
+            </figure>
+            <figure class="slide-thumb">
+              <img class="zoomable" src="./screenshots/slides/slide_12.jpg" alt="Section Divider Slide" loading="lazy" />
+              <figcaption data-i18n="office.slide4">04 · 에디토리얼 섹션 간지</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · FULL WHITE & BLACK THEME UI GALLERY (LANGUAGE-SYNCED!) -->
+    <section id="themes" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker" data-i18n="sec2.kicker">02 · WHITE &amp; BLACK THEME · 4 LANGUAGES</div>
+          <h2 class="section-title" data-i18n="sec2.title">화이트 테마와 블랙 테마 — 모든 핵심 화면 실사 캡처</h2>
+          <p class="section-sub" data-i18n="sec2.sub">
+            상단에서 언어(KO · EN · ES · RU)를 전환하면 아래 모든 화면 캡처가 해당 언어의 실제 화면으로 즉시 바뀝니다. 밝은 사무실용 화이트 테마와 야간 집중용 블랙 테마를 나란히 비교해 보세요.
+          </p>
+        </div>
+
+        <div class="gallery-toolbar">
+          <div class="view-pills" role="group">
+            <button type="button" class="pill-btn active" data-gmode="both" data-i18n="gallery.both">화이트 · 블랙 동시 비교</button>
+            <button type="button" class="pill-btn" data-gmode="light" data-i18n="gallery.light">☀️ 화이트 테마만 보기</button>
+            <button type="button" class="pill-btn" data-gmode="dark" data-i18n="gallery.dark">🌙 블랙 테마만 보기</button>
+          </div>
+          <div class="lang-indicator">
+            <span data-i18n="gallery.currentLangLabel">현재 캡처 언어:</span>
+            <strong id="galleryLangBadge">한국어 (KO)</strong>
+          </div>
+        </div>
+
+        <div class="gallery-list" id="themeGallery">
+          <!-- Populated dynamically by app.js based on active lang & view mode -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · PRODUCTIVITY & 3-TIER ECONOMICS (UNIVERSALIZED FROM PPT) -->
+    <section id="economics" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker" data-i18n="sec3.kicker">03 · PRODUCTIVITY &amp; 3-TIER INTELLIGENCE ROUTING</div>
+          <h2 class="section-title" data-i18n="sec3.title">단일 유료 챗봇을 넘어 — 보안·비용·속도를 동시에 설계하다</h2>
+          <p class="section-sub" data-i18n="sec3.sub">
+            업무의 보안 등급과 난이도에 따라 사내 무료 로컬 LLM, 초저비용 오픈소스 모델, 프런티어 모델을 3계층으로 자동 분배하여 소요시간 88~93% 단축과 월간 비용 80~90% 절감을 달성합니다.
+          </p>
+        </div>
+
+        <!-- 3-Tier Cards -->
+        <div class="tier-grid">
+          <article class="tier-card">
+            <div class="tier-top">
+              <span class="tier-tag">TIER 01</span>
+              <span class="tier-pct">40%</span>
+            </div>
+            <h3 data-i18n="tier.t1Title">로컬 LLM · 사내 PC 완전 무료</h3>
+            <p class="tier-models">EXAONE 4.0 · HyperCLOVA X · Qwen3.5 · 75+ GGUF</p>
+            <p class="tier-desc" data-i18n="tier.t1Desc">외부 인터넷 전송 0%. 기밀 계약서·회의록 요약, 한글 양식 정리, 오프라인 초안 작성을 $0로 안전하게 처리합니다.</p>
+          </article>
+
+          <article class="tier-card tier-featured">
+            <div class="tier-top">
+              <span class="tier-tag">TIER 02</span>
+              <span class="tier-pct">45%</span>
+            </div>
+            <h3 data-i18n="tier.t2Title">OpenRouter 오픈소스 고속 라우팅</h3>
+            <p class="tier-models">DeepSeek v4.1 Flash · Qwen · Kimi · Llama</p>
+            <p class="tier-desc" data-i18n="tier.t2Desc">최상위 상용 모델 대비 1/5~1/20 단가(Zero-Data-Retention 적용). 대량 문서 변환, 시장 조사, 엑셀·PPT 자동 제작에 최적입니다.</p>
+          </article>
+
+          <article class="tier-card">
+            <div class="tier-top">
+              <span class="tier-tag">TIER 03</span>
+              <span class="tier-pct">15%</span>
+            </div>
+            <h3 data-i18n="tier.t3Title">프런티어 모델 · 고난도 설계</h3>
+            <p class="tier-models">Gemini Pro · Claude · GPT 최상위 추론</p>
+            <p class="tier-desc" data-i18n="tier.t3Desc">고난도 사업계획서 전략 구성, 복잡한 멀티에이전트 코드·CAD 워크플로 최종 검수에만 선별 투입합니다.</p>
+          </article>
+        </div>
+
+        <!-- Monochrome Architectural Charts -->
+        <div class="charts-grid">
+          <figure class="chart-card">
+            <img class="zoomable" src="./screenshots/charts/chart_workflow_time.png" alt="Workflow Time Reduction Chart" loading="lazy" />
+            <figcaption data-i18n="sec3.c1Cap">▲ 기존 수작업·웹 챗봇 복붙 대비 로컬 에이전트 직접 위임 소요시간 비교 (-88% ~ -93%)</figcaption>
+          </figure>
+          <figure class="chart-card">
+            <img class="zoomable" src="./screenshots/charts/chart_token_cost.png" alt="3-Tier Token Cost Structure Chart" loading="lazy" />
+            <figcaption data-i18n="sec3.c2Cap">▲ 3계층 모델 라우팅별 100만 토큰당 참고 단가 구조 (월간 토큰 비용 80~90% 절감)</figcaption>
+          </figure>
+        </div>
+
+        <!-- Verified Live Benchmark Callout (Black Framing Band) -->
+        <div class="proof-banner">
+          <div class="proof-left">
+            <div class="proof-kicker" data-i18n="proof.kicker">VERIFIED LIVE BENCHMARK · DEEPSEEK V4.1 FLASH</div>
+            <h3 data-i18n="proof.title">실제 한아름 실행 검증: 11개 MCP 연속 도구 호출 63.4초 완료 · 총 비용 $0.0302 (약 42원)</h3>
+            <p data-i18n="proof.desc">프로젝트 폴더 자동 생성 → 3D 설비 데이터 산출 → Excel BOM(.xlsx) 작성 → Word 기술 보고서(.docx) 작성 → 5개 앵글 렌더링 시각 검수까지 단 1회의 지시로 100% 무오류 완결했습니다.</p>
+          </div>
+          <div class="proof-stats">
+            <div><strong>11/11</strong><span data-i18n="proof.s1">도구 성공</span></div>
+            <div><strong>63.4s</strong><span data-i18n="proof.s2">총 소요</span></div>
+            <div><strong>$0.03</strong><span data-i18n="proof.s3">실측 비용</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · 94 BUILT-IN MCP TOOLS & BLENDER 3D PHOTOREALISTIC SHOWCASE -->
+    <section id="mcp3d" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker" data-i18n="sec4.kicker">04 · 94 BUILT-IN MCP TOOLS &amp; BLENDER 3D RENDERING</div>
+          <h2 class="section-title" data-i18n="sec4.title">오피스를 넘어 — CAD · PCB · 3D 실사 렌더링 · 스마트폰 원격 제어까지</h2>
+          <p class="section-sub" data-i18n="sec4.sub">
+            오픈소스 Blender 3D MCP를 연동해 실제 현장 사진 기반의 3D 건축물과 3MWh 산업용 ESS 설비를 모델링하고 Cycles GPU로 다각도 실사 렌더링까지 한 번에 수행한 실제 예시입니다.
+          </p>
+        </div>
+
+        <!-- 5-Angle Blender Showcase -->
+        <div class="blender-hero-grid">
+          <figure class="blender-main">
+            <img id="blenderActiveImg" class="zoomable" src="./screenshots/blender/render_01_aerial_hero.jpg" alt="Blender 3D Aerial Render" loading="lazy" />
+            <figcaption id="blenderActiveCap" data-i18n="blender.cap1">① 조감도 (Aerial Hero) — 복합 건축 단지 &amp; 전면 3MWh ESS 구축 전경 (Blender 5.1 Cycles GPU)</figcaption>
+          </figure>
+          <div class="blender-thumbs" id="blenderThumbs">
+            <button type="button" class="b-thumb active" data-bidx="0">
+              <img src="./screenshots/blender/render_01_aerial_hero.jpg" alt="Aerial" loading="lazy" />
+              <span data-i18n="blender.t1">① 조감도</span>
+            </button>
+            <button type="button" class="b-thumb" data-bidx="1">
+              <img src="./screenshots/blender/render_02_streetview_ess.jpg" alt="Street View" loading="lazy" />
+              <span data-i18n="blender.t2">② 보행자 시점</span>
+            </button>
+            <button type="button" class="b-thumb" data-bidx="2">
+              <img src="./screenshots/blender/render_03_ess_closeup.jpg" alt="ESS Close-Up" loading="lazy" />
+              <span data-i18n="blender.t3">③ ESS 클로즈업</span>
+            </button>
+            <button type="button" class="b-thumb" data-bidx="3">
+              <img src="./screenshots/blender/render_04_sunset_dusk.jpg" alt="Twilight" loading="lazy" />
+              <span data-i18n="blender.t4">④ 야간 투시도</span>
+            </button>
+            <button type="button" class="b-thumb" data-bidx="4">
+              <img src="./screenshots/blender/render_05_clay_3d_mesh.jpg" alt="Clay 3D Mesh" loading="lazy" />
+              <span data-i18n="blender.t5">⑤ 3D 클레이 메시</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 6 Engineering & Remote Capability Cards -->
+        <div class="cap-grid">
+          <div class="cap-card">
+            <span class="cap-code">CAD · FEM</span>
+            <h3 data-i18n="cap.c1Title">FreeCAD 1.1 &amp; CalculiX 구조해석</h3>
+            <p data-i18n="cap.c1Desc">파라메트릭 3D 모델링(.FCStd/.step/.stl), 실시간 뷰포트 캡처, Gmsh/CalculiX 응력해석 및 3D 프린팅 견적 자동화.</p>
+          </div>
+          <div class="cap-card">
+            <span class="cap-code">EDA · PCB</span>
+            <h3 data-i18n="cap.c2Title">KiCad 10 회로도 &amp; PCB 검증</h3>
+            <p data-i18n="cap.c2Desc">실제 네트리스트 기반 회로도·2층 기판 설계, kicad-cli ERC/DRC 0에러 자동 검수 및 3D 보드 렌더링.</p>
+          </div>
+          <div class="cap-card">
+            <span class="cap-code">SCIENCE</span>
+            <h3 data-i18n="cap.c3Title">LabPlot · VESTA · ParaView</h3>
+            <p data-i18n="cap.c3Desc">CSV 통계·선형회귀 및 정품 .lml 그래프 뷰어 내장, 6종 결정구조 3D 시각화, VTK 열·유동 필드 생성.</p>
+          </div>
+          <div class="cap-card">
+            <span class="cap-code">REMOTE</span>
+            <h3 data-i18n="cap.c4Title">Tailscale · Telegram · WhatsApp</h3>
+            <p data-i18n="cap.c4Desc">오프라인 QR 스캔만으로 카페·출장지 스마트폰에서 사내 PC의 한아름에 지시하고 완성 문서를 즉시 회신받습니다.</p>
+          </div>
+          <div class="cap-card">
+            <span class="cap-code">SECURITY</span>
+            <h3 data-i18n="cap.c5Title">이중 PII 방패 &amp; 유출 감시</h3>
+            <p data-i18n="cap.c5Desc">주민번호·API 키·기밀어 자동 마스킹, 60초 주기 외부 네트워크 유출 감시, 로컬 보안 특화 LLM 7종 원클릭 지원.</p>
+          </div>
+          <div class="cap-card">
+            <span class="cap-code">STUDIO</span>
+            <h3 data-i18n="cap.c6Title">Excalidraw · PDF · Obsidian</h3>
+            <p data-i18n="cap.c6Desc">정품 MIT Excalidraw v0.18.1, 초고속 PDFium 뷰어(&lt;50ms), 옵시디언 라이브 프리뷰 마크다운 편집기를 모두 내장.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · 60-SECOND DOWNLOAD & DEPLOYMENT -->
+    <section id="download" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker" data-i18n="sec5.kicker">05 · 60-SECOND INSTALLATION · v0.9.4</div>
+          <h2 class="section-title" data-i18n="sec5.title">압축 해제 후 더블클릭 — 60초 만에 바로 시작하세요</h2>
+          <p class="section-sub" data-i18n="sec5.sub">
+            모든 실행파일은 GitHub Actions 클린 환경에서 자동 빌드되며 SHA-256 해시 검증을 제공합니다. 한 번 설치하면 이후 신버전은 앱 내 업데이트 센터에서 1클릭 자동 교체됩니다.
+          </p>
+        </div>
+
+        <div class="dl-grid">
+          <article class="dl-card">
+            <div class="dl-os">WINDOWS 10 / 11 (x64)</div>
+            <h3>TIRIPS Hanareum v0.9.4</h3>
+            <p class="dl-file">TIRIPS-Hanareum-v0.9.4-Windows-x64.zip</p>
+            <ul class="dl-steps">
+              <li data-i18n="dl.win1">Static CRT 단일 실행파일 (DLL 설치 불필요)</li>
+              <li data-i18n="dl.win2">압축 해제 후 hanareum.exe 더블클릭</li>
+              <li data-i18n="dl.win3">브라우저 http://127.0.0.1:1900 자동 연결</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="https://github.com/minho-source/hanareum-releases/releases/download/v0.9.4/TIRIPS-Hanareum-v0.9.4-Windows-x64.zip" data-i18n="dl.btnWin">Windows x64 다운로드</a>
+          </article>
+
+          <article class="dl-card">
+            <div class="dl-os">macOS UNIVERSAL (M1–M4 · INTEL)</div>
+            <h3>TIRIPS Hanareum v0.9.4</h3>
+            <p class="dl-file">TIRIPS-Hanareum-v0.9.4-macOS-Universal.tar.gz</p>
+            <ul class="dl-steps">
+              <li data-i18n="dl.mac1">Apple Silicon + Intel 통합 유니버설 바이너리</li>
+              <li data-i18n="dl.mac2">압축 해제 후 Start_Hanareum_macOS.command 실행</li>
+              <li data-i18n="dl.mac3">앱 내 OS 권한 상승 센터 1클릭 지원</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="https://github.com/minho-source/hanareum-releases/releases/download/v0.9.4/TIRIPS-Hanareum-v0.9.4-macOS-Universal.tar.gz" data-i18n="dl.btnMac">macOS Universal 다운로드</a>
+          </article>
+
+          <article class="dl-card">
+            <div class="dl-os">LINUX (UBUNTU 22.04+ · x64)</div>
+            <h3>TIRIPS Hanareum v0.9.4</h3>
+            <p class="dl-file">TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz</p>
+            <ul class="dl-steps">
+              <li data-i18n="dl.lin1">Ubuntu 22.04+ glibc 호환 네이티브 바이너리</li>
+              <li data-i18n="dl.lin2">tar -xzf 압축 해제 후 ./start_hanareum.sh 실행</li>
+              <li data-i18n="dl.lin3">사내 서버 enterprise-gateway 모드 동일 지원</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="https://github.com/minho-source/hanareum-releases/releases/download/v0.9.4/TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz" data-i18n="dl.btnLin">Linux x64 다운로드</a>
+          </article>
+        </div>
+
+        <div class="dl-links-row">
+          <a class="btn btn-outline" href="https://github.com/minho-source/hanareum-releases/releases/latest" target="_blank" rel="noopener" data-i18n="dl.allReleases">GitHub 공식 릴리즈 노트 &amp; SHA256SUMS.txt 보기 ↗</a>
+          <a class="btn btn-outline" id="readmeLangLink" href="https://github.com/minho-source/hanareum-releases/blob/main/README.md" target="_blank" rel="noopener" data-i18n="dl.githubGuide">GitHub 다국어 상세 가이드 보기 ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">TIRIPS HANAREUM PLATFORM</div>
+        <p class="footer-copy" data-i18n="footer.copy">Copyright © 2026 TIRIPS Inc. (주식회사 티립스). All Rights Reserved. Closed-Source Official Binary Distribution.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/minho-source/hanareum-releases" target="_blank" rel="noopener">GitHub Releases</a>
+        <a href="https://github.com/minho-source/hanareum-releases/blob/main/LICENSE.txt" target="_blank" rel="noopener">License</a>
+        <a href="mailto:luke4399@gmail.com">luke4399@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button type="button" class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    <div class="lb-content">
+      <img id="lbImg" src="" alt="" />
+      <div id="lbCaption" class="lb-caption"></div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,112 +1,156 @@
 <div align="center">
 
-# 🚀 TIRIPS Hanareum Platform (Ханарым)
+# TIRIPS Hanareum Platform (Ханарым)
 
-**Сверхлёгкая ИИ-платформа на чистом Rust для офиса, инженерии (САПР/PCB/FEM/LabPlot) и корпоративного облака**
-*Windows 10/11 · macOS Universal (Apple Silicon и Intel) · Linux — один исполняемый файл без Python, Node.js и VC++*
+**Локальный ИИ-агент на чистом Rust · Автоматизация 4 офисных форматов · 94 встроенных MCP-инструмента для САПР и 3D**
+*Windows · macOS Universal (Apple Silicon и Intel) · Linux — один исполняемый файл без Python и Node.js*
 
-[![한국어](https://img.shields.io/badge/🇰🇷_한국어-README.md-0F623C?style=for-the-badge)](./README.md)
-[![English](https://img.shields.io/badge/🇺🇸_English-README.en.md-1E3A8A?style=for-the-badge)](./README.en.md)
-[![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-7C2D12?style=for-the-badge)](./README.ru.md)
-[![Скачать релиз](https://img.shields.io/badge/📦_Скачать_v0.8.1-Бинарники-0F623C?style=for-the-badge)](https://github.com/minho-source/hanareum-releases/releases/latest)
+[![한국어](https://img.shields.io/badge/🇰🇷_한국어-README.md-44546A?style=for-the-badge)](./README.md)
+[![English](https://img.shields.io/badge/🇺🇸_English-README.en.md-44546A?style=for-the-badge)](./README.en.md)
+[![Español](https://img.shields.io/badge/🇪🇸_Español-README.es.md-44546A?style=for-the-badge)](./README.es.md)
+[![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-111111?style=for-the-badge)](./README.ru.md)
+
+[![Официальный сайт](https://img.shields.io/badge/🌐_Официальный_промо--сайт-Светлая_и_Тёмная_темы-0F623C?style=for-the-badge)](https://minho-source.github.io/hanareum-releases/)
+[![Скачать v0.9.4](https://img.shields.io/badge/📦_Скачать_v0.9.4-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/minho-source/hanareum-releases/releases/latest)
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/ru/home_dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/ru/home_light.png">
+  <img alt="Главная панель TIRIPS Hanareum v0.9.4 на русском языке" src="./docs/screenshots/ru/home_light.png" width="100%">
+</picture>
+
+<sub>▲ Русскоязычный интерфейс автоматически подстраивается под светлую или тёмную тему GitHub. Ниже — полная галерея обеих тем.</sub>
 
 </div>
 
 ---
 
-## 📌 Что такое TIRIPS Hanareum?
+## 📌 Что такое TIRIPS Hanareum (v0.9.4)?
 
-**TIRIPS Hanareum Platform** — это универсальный локальный ИИ-агент и корпоративная платформа автоматизации, разработанная компанией **TIRIPS Inc.** на чистом **Rust**.
+**TIRIPS Hanareum Platform** — сверхлёгкий **локальный ИИ-агент и офисно-инженерная студия на чистом Rust** от компании **TIRIPS Inc.**
 
-Достаточно распаковать архив и запустить **один исполняемый файл** (без установки Python, Node.js или Docker), чтобы открыть веб-студию по адресу `http://127.0.0.1:1900` и выполнять задачи по офисным документам (PowerPoint, Word, Excel, HWP/HWPX), 3D-моделированию и МКЭ-расчётам (FreeCAD, CalculiX, OrcaSlicer), проектированию печатных плат (KiCad 10), научному анализу данных (KDE LabPlot, VESTA, ParaView), браузерной автоматизации, локальным моделям Ollama и защищённому корпоративному облаку с входом через Google SSO.
+Запустите **один портативный файл** (`http://127.0.0.1:1900`), чтобы без установки MS Office, Python или Docker создавать и редактировать **PowerPoint (`.pptx`), Excel (`.xlsx`), Word (`.docx`) и HWPX**, запускать **75 локальных офлайн-моделей GGUF**, управлять **94 встроенными MCP-инструментами** (FreeCAD 1.1, CalculiX FEM, KiCad 10, Blender 3D, LabPlot, VESTA) и контролировать рабочий ПК со смартфона через **Tailscale, Telegram и WhatsApp**.
 
-> 🔒 **Политика распространения**: данный открытый репозиторий предназначен **только для загрузки готовых исполняемых файлов и руководств пользователя**. Исходный код является закрытой собственностью TIRIPS Inc.
+> 🔒 **Официальный репозиторий закрытых бинарных релизов**: здесь публикуются только проверенные по SHA-256 исполняемые файлы, многоязычные руководства и промо-сайт без исходного кода ([`LICENSE.txt`](./LICENSE.txt)).
 
 ---
 
-## 📦 1. Установка и запуск за 60 секунд (v0.8.1 — универсальная защита от вылетов)
+## 📄 1. Лёгкая автоматизация документов — 4 офисных редактора + ИИ-помощник
 
-👉 **[Перейти на страницу загрузки последней версии v0.8.1](https://github.com/minho-source/hanareum-releases/releases/latest)**
+Создавайте презентации, финансовые таблицы с формулами, корпоративные отчёты Word и официальные бланки с полным сохранением верстки. Переключайте **светлую** и **тёмную** темы в 1 клик и редактируйте открытый документ напрямую через боковую панель **ИИ-помощника**.
+
+<table>
+  <tr>
+    <th width="50%">☀️ PowerPoint Studio — Светлая тема (Чёрный редакционный стиль)</th>
+    <th width="50%">🌙 PowerPoint Studio — Тёмная тема (Редактирование слайдов)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/ppt_light.png" alt="PowerPoint Светлая тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/ppt_dark.png" alt="PowerPoint Тёмная тема" width="100%"/></td>
+  </tr>
+  <tr>
+    <th>☀️ Excel Pro — Светлая тема (Таблица ROI с формулами)</th>
+    <th>🌙 Excel Pro — Тёмная тема (450+ функций и графики)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/excel_light.png" alt="Excel Pro Светлая тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/excel_dark.png" alt="Excel Pro Тёмная тема" width="100%"/></td>
+  </tr>
+  <tr>
+    <th>☀️ Word Pro — Светлая тема (Корпоративное предложение)</th>
+    <th>🌙 Word Pro — Тёмная тема (Лента MS 365)</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/word_light.png" alt="Word Pro Светлая тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/word_dark.png" alt="Word Pro Тёмная тема" width="100%"/></td>
+  </tr>
+  <tr>
+    <th>☀️ Редактор HWPX — Светлая тема</th>
+    <th>✨ Встроенный ИИ-помощник редактирования документа</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/office/hwpx_light.png" alt="HWPX Светлая тема" width="100%"/></td>
+    <td><img src="./docs/screenshots/office/ai_copilot.png" alt="ИИ-помощник документа" width="100%"/></td>
+  </tr>
+</table>
+
+---
+
+## 🌗 2. Галерея русскоязычного интерфейса — Светлая и Тёмная темы
+
+<table>
+  <tr>
+    <th width="50%">☀️ Светлая тема (White / Светлая)</th>
+    <th width="50%">🌙 Тёмная тема (Black / Тёмная)</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>① Центр управления (<code>#home</code>) — 94 MCP-инструмента и локальный ИИ в 1 клик</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/ru/home_light.png" alt="Русский Главная Светлая" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/home_dark.png" alt="Русский Главная Тёмная" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>② Мультимодальный чат Главного оркестратора (<code>#chat</code>) — Вложения до 64 МБ и Steer/Followup</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/ru/chat_light.png" alt="Русский Чат Светлая" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/chat_dark.png" alt="Русский Чат Тёмная" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>③ Проводник файлов и сессий (<code>#files</code>) — Загрузка папок и синхронизация с ОС</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/ru/files_light.png" alt="Русский Файлы Светлая" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/files_dark.png" alt="Русский Файлы Тёмная" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>④ Универсальный внешний MCP-хост и центр ПО (<code>#mcp</code>)</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/ru/mcp_light.png" alt="Русский MCP Светлая" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/mcp_dark.png" alt="Русский MCP Тёмная" width="100%"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>⑤ Настройки · 75 локальных моделей GGUF и CPU-переводчик без GPU (<code>#settings</code>)</b></td>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/ru/local_llm_light.png" alt="Русский Лок. LLM Светлая" width="100%"/></td>
+    <td><img src="./docs/screenshots/ru/local_llm_dark.png" alt="Русский Лок. LLM Тёмная" width="100%"/></td>
+  </tr>
+</table>
+
+---
+
+## 📊 3. Измеримая эффективность и 3D-рендеринг Blender MCP
+
+- **Сокращение рабочего времени на 88–93%** при подготовке документов, таблиц, презентаций и 3D-моделей.
+- **Экономия бюджета на токены 80–90%** за счёт трёхуровневой маршрутизации (локальная LLM `$0` → OpenRouter → Frontier).
+- **Реальный замер на DeepSeek v4.1 Flash**: **11/11 вызовов MCP за 63,4 сек** при общей стоимости **`$0.0302`**.
+
+<table>
+  <tr>
+    <th width="50%">① Вид с воздуха — Энергетический комплекс + ESS 3МВт·ч</th>
+    <th width="50%">② Уличная перспектива — Фотореалистичный рендер Cycles GPU</th>
+  </tr>
+  <tr>
+    <td><img src="./docs/screenshots/blender/render_01_aerial_hero.jpg" alt="Blender 3D Вид с воздуха" width="100%"/></td>
+    <td><img src="./docs/screenshots/blender/render_02_streetview_ess.jpg" alt="Blender 3D Уличный вид" width="100%"/></td>
+  </tr>
+</table>
+
+---
+
+## 📦 4. Установка и запуск за 60 секунд
+
+👉 **[Скачать официальные бинарники v0.9.4](https://github.com/minho-source/hanareum-releases/releases/latest)** · **[🌐 Открыть официальный промо-сайт](https://minho-source.github.io/hanareum-releases/)**
 
 | Операционная система | Архив для скачивания | Запуск и подключение |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)**<br>*(Статическая CRT · Без VCRUNTIME140.dll)* | `TIRIPS-Hanareum-v0.8.1-Windows-x64.zip` | 1. **Полностью распакуйте ZIP в обычную папку (например, на Рабочий стол)**<br>2. Дважды кликните `hanareum.exe` (или `한아름_시작하기_자동권한.bat`)<br>3. Подтвердите UAC *(при отказе или отсутствии прав администратора программа автоматически запустится в обычном режиме)*<br>4. Браузер автоматически откроет `http://127.0.0.1:1900` |
-| **macOS Universal (M1–M4 + Intel в одном файле)**<br>*(macOS 10.15 / 11+ · Ad-hoc подпись)* | `TIRIPS-Hanareum-v0.8.1-macOS-Universal.tar.gz` | 1. Распакуйте архив и дважды кликните **`Start_Hanareum_macOS.command`**<br>*(или в терминале: `xattr -dr com.apple.quarantine . && chmod +x hanareum && ./hanareum`)*<br>2. Браузер автоматически откроет `http://127.0.0.1:1900` |
-| **Linux (Ubuntu 22.04+ / Debian / RHEL x64)** | `TIRIPS-Hanareum-v0.8.1-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.8.1-Linux-x64.tar.gz`<br>2. `./start_hanareum.sh` (или `./hanareum`)<br>3. Откройте `http://127.0.0.1:1900` |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.4-Windows-x64.zip` | 1. Распакуйте ZIP<br>2. Запустите `hanareum.exe`<br>3. Откройте `http://127.0.0.1:1900` |
+| **macOS Universal (M1–M4 и Intel)** | `TIRIPS-Hanareum-v0.9.4-macOS-Universal.tar.gz` | 1. Распакуйте архив<br>2. Запустите `Start_Hanareum_macOS.command`<br>3. Откройте `http://127.0.0.1:1900` |
+| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz`<br>2. Выполните `./start_hanareum.sh`<br>3. Откройте `http://127.0.0.1:1900` |
 
-> 🛡️ **Защита от сбоев в v0.8.1**: повторный двойной клик просто открывает текущую вкладку браузера вместо вылета; при занятости порта `1900` сервер автоматически переходит на `1901–1920`; при ошибках создаётся `hanareum-error.log`, а интерфейс защищён экраном автовосстановления React `ErrorBoundary`.
-
-> 💡 **Фоновая работа**: случайное закрытие вкладки браузера **не прерывает** выполняемые задачи ИИ. Для полной остановки сервера нажмите кнопку **`⏻ Остановить сервер`** в левом нижнем углу интерфейса.
-
-> 🛡️ **Настройка прав ОС в 1 клик**: в разделе **`Настройки → Центр прав ОС`** можно за один шаг настроить разрешения macOS (Универсальный доступ / Запись экрана) и правила брандмауэра Windows.
-
----
-
-## 🧭 2. Три способа подключения ИИ-моделей
-
-1. **🏢 Корпоративное облако TIRIPS (Google SSO — B2B)** (`/#enterprise`)
-   - Сотрудники компании входят через корпоративный **Google Workspace** (`OAuth 2.0 PKCE S256`) и получают доступ к 6 защищённым тарифам крупных LLM на **40–75% дешевле** прямых розничных API — **без хранения API-ключей на ПК сотрудников**.
-   - Встроенная **двухуровневая маскировка конфиденциальных данных (PII Shield)** (паспортные/регистрационные номера, телефоны, карты, API-ключи `sk-`/`ghp_`/`AKIA`, внутренние кодовые названия проектов), режим **Zero-Data-Retention** (0% хранения промптов) и журнал аудита с хеш-цепочкой **SHA-256**.
-2. **🔑 Собственные API-ключи** (`/#vault`)
-   - Поддержка **OpenRouter, OpenAI, Google Gemini и Anthropic** с автоматическим определением провайдера и загрузкой полного актуального списка моделей.
-3. **🦙 Полностью локальные и бесплатные модели (Ollama)** (`/#settings`)
-   - Каталог из 42 приоритетных локальных моделей + **7 сверхлёгких моделей только для CPU** (для офисных ноутбуков без видеокарты), установка/удаление в 1 клик и управление контекстным окном (`num_ctx`).
-
----
-
-## 🧠 3. Золотой алгоритм работы для компактных LLM (2B–7B)
-
-Компактные локальные (2B–8B) и бесплатные модели значительно точнее вызывают инструменты (JSON Tool Calling) при получении чётких пошаговых инструкций на английском языке. В разделе **`Примеры и библиотека промптов 2B` (`/#recipes`)** встроены 8 двуязычных шаблонов:
-
-1. **Шаг 1 — Сформулируйте задачу на родном языке**: укажите точные размеры (`мм`), полные пути к папкам, имена выходных файлов и критерии приёмки (`SF ≥ 2.0`, `DRC = 0`, `R² > 0.99`).
-2. **Шаг 2 — Переведите на английский**: используйте встроенный **Zero-GPU переводчик Hanareum** либо браузерный **Gemini (`gemini.google.com`) / ChatGPT (`chatgpt.com`) / DeepL** с просьбой перевести в формат `STEP 1 → 2 → 3` для ИИ-агента.
-3. **Шаг 3 — Запустите на английском в Hanareum**: нажмите **`🚀 Запустить на английском`** — даже модель уровня 2B стабильно выполнит цепочку инструментов и вернёт итоговый отчёт на удобном вам языке.
-
----
-
-## ✨ 4. Подробное руководство по возможностям
-
-### ① Чат класса OpenClaw и вложения до 64 МБ (`/#chat`)
-- **Уточнения на лету (`Steer` и `Followup`)**: отправляйте дополнительные указания прямо во время работы агента — мгновенная корректировка курса (`Steer`) или постановка следующей задачи в очередь (`Followup`) без потери прогресса.
-- **Мультизагрузка до 64 МБ и вставка скриншотов `Ctrl+V`**: автоматическое сжатие 4K-скриншотов через `<canvas>`, предпросмотр миниатюр прямо в пузырьках сообщений с увеличением по клику и автоматический текстовый откат для моделей без поддержки Vision.
-- **Непрерывный автономный режим и глубокое рассуждение**: текстовая директива глубины рассуждений, автоматическое продолжение многошаговых задач и обязательный шлюз самопроверки перед завершением.
-- **Встроенный мини-монитор ПО и 3D**: просмотр живого окна **FreeCAD 3D RPC (`:9875`)**, трансляция окон настольных программ, интерактивный **360° просмотр `.stl`/`.obj`** и живой экран Chrome/Firefox прямо рядом с чатом.
-
-### ② Офисная студия на чистом Rust (`/#files`)
-- **PowerPoint (`.pptx`)**: генерация оформленных презентаций без MS Office — обложка, карточки, нативные таблицы OOXML (`<a:tbl>`), блоки кода, вставка PNG/JPG графиков и защита от пустых слайдов.
-- **Word (`.docx`) · Excel (`.xlsx`) · HWP/HWPX (`rhwp Studio`)**: точечное редактирование существующих корпоративных шаблонов (`office_surgical_edit`, `rhwp_surgical_edit`) с полным сохранением оформления, таблиц и формул Excel.
-
-### ③ 84+ встроенных MCP-инструмента для инженерии и науки (`/#mcp`)
-- **FreeCAD 1.1 и CalculiX FEM**: параметрическое 3D-моделирование (`.FCStd`/`.step`/`.stl`), захват 3D-вида (`freecad_capture_view`), реальный расчёт прочности Gmsh + CalculiX, смета 3D-печати OrcaSlicer.
-- **KiCad 10**: генерация схем и 2-слойных плат с реальными цепями (Nets), проверка `kicad-cli` ERC/DRC (0 ошибок), экспорт 3D STEP и рендеринг платы.
-- **KDE LabPlot 2.10+/3.x**: статистика CSV и линейная регрессия (`x_col`/`y_col`) + генератор подлинных проектов `LabPlotXML` (`.lml`) с двоичными столбцами Base64 IEEE-754 `f64` и графиками `<xyCurve>`.
-- **VESTA · ParaView · Blender · Obsidian · Zotero**: пресеты кристаллических решёток, поля VTK, рендеринг Blender и автоматическое ведение лабораторных заметок.
-- **Точный захват окон HiDPI**: `desktop_list_windows` → `desktop_capture_window` → `image_inspect` (контроль пустых/обрезанных кадров) + бинарные файловые операции `fs_copy_file` / `fs_move_file` / `fs_stat`.
-
-### ④ Защита от утечек (`/#security`) и удалённый доступ через WhatsApp / Telegram / Tailscale (`/#channels`)
-- **💬 Интеграция WhatsApp в 3 режимах (NEW в v0.8.1)**: быстрый вход по **QR в WhatsApp Web** (без API-ключей), официальный двусторонний бот **Meta WhatsApp Cloud API v21.0** (вебхуки + HMAC-SHA256 + команды `/models`, `/agents`, `/schedule` + утренние сводки) и поддержка локальных мостов **WAHA / Evolution API**.
-- **Центр корпоративной безопасности**: 60-секундный мониторинг исходящего трафика, аудит брандмауэра/автозагрузки и 7 локальных ИИ-моделей кибербезопасности (`Cisco Foundation-Sec 8B` и др.).
-- **Удалённое управление через Tailscale**: офлайн QR-код для безопасного доступа к рабочему столу Hanareum со смартфона по HTTPS (`:8447`).
-- **Мультибраузер (`/#browser`)**: Google Chrome (CDP), лёгкий Mozilla Firefox (WebDriver BiDi), Edge и Brave с обязательными кликабельными ссылками на источники.
-
----
-
-## 🏢 5. Развёртывание центрального корпоративного шлюза TIRIPS (для B2B-администраторов)
-
-Тот же единый бинарный файл запускается в режиме центрального многопользовательского шлюза на облачном сервере или собственном GPU-кластере (vLLM/SGLang):
-
-```bash
-./hanareum enterprise-gateway --host 0.0.0.0 --port 8443
-```
-
-- **OpenAI-совместимый защищённый прокси**: `POST /api/v1/enterprise/v1/chat/completions` (`Authorization: Bearer <TIRIPS_JWT>`)
-- **Redirect URI для Google OAuth 2.0**: `https://<your-domain>/api/v1/enterprise/auth/google/callback`
-- **Корпоративное внедрение и лицензирование**: TIRIPS Inc. — `luke4399@gmail.com`
-
----
-
-## ❓ 6. Частые вопросы и проверка контрольных сумм
-
-- **Порт по умолчанию**: **`1900`** (`http://127.0.0.1:1900`). Для другого порта используйте `./hanareum serve --host 127.0.0.1 --port 1910`.
-- **Проверка целостности**: сверяйте скачанные архивы с файлом `SHA256SUMS.txt` из релиза.
-- **Предупреждение Gatekeeper на macOS**: перед запуском выполните `xattr -dr com.apple.quarantine .` в распакованной папке.
+- **Корпоративное внедрение и лицензирование**: TIRIPS Inc. — `luke4399@gmail.com` · [`LICENSE.txt`](./LICENSE.txt)
