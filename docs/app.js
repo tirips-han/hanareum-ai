@@ -1134,7 +1134,7 @@ function applyTranslations() {
 
   // Update GitHub README link to match active language
   const readmeLink = document.getElementById("readmeLangLink");
-  readmeLink.href = `https://github.com/minho-source/hanareum-ai/blob/main/${I18N[state.lang].readme}`;
+  readmeLink.href = `https://github.com/tirips-han/hanareum-ai/blob/main/${I18N[state.lang].readme}`;
 
   // Update Blender caption
   document.getElementById("blenderActiveCap").textContent = t(BLENDER_IMAGES[state.blenderIdx].capKey);
@@ -1368,7 +1368,7 @@ function buildInquiryText() {
       `- Team Size / Hardware: ${size}`,
       `- Requirements:\n${note}`,
       ``,
-      `Sent from: https://minho-source.github.io/hanareum-ai/#enterprise-inquiry`
+      `Sent from: https://tirips-han.github.io/hanareum-ai/#enterprise-inquiry`
     ].join("\n")
   };
 }

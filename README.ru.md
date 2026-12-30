@@ -10,8 +10,8 @@
 [![Español](https://img.shields.io/badge/🇪🇸_Español-README.es.md-44546A?style=for-the-badge)](./README.es.md)
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-111111?style=for-the-badge)](./README.ru.md)
 
-[![Официальный сайт](https://img.shields.io/badge/🌐_Официальный_промо--сайт-Светлая_и_Тёмная_темы-0F623C?style=for-the-badge)](https://minho-source.github.io/hanareum-ai/)
-[![Скачать v0.9.4](https://img.shields.io/badge/📦_Скачать_v0.9.4-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/minho-source/hanareum-ai/releases/latest)
+[![Официальный сайт](https://img.shields.io/badge/🌐_Официальный_промо--сайт-Светлая_и_Тёмная_темы-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/)
+[![Скачать v0.9.4](https://img.shields.io/badge/📦_Скачать_v0.9.4-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
 
 <br/>
 
@@ -151,7 +151,7 @@
 
 ## 📦 4. Установка и запуск за 60 секунд
 
-👉 **[Скачать официальные бинарники v0.9.4](https://github.com/minho-source/hanareum-ai/releases/latest)** · **[🌐 Открыть официальный промо-сайт](https://minho-source.github.io/hanareum-ai/)**
+👉 **[Скачать официальные бинарники v0.9.4](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Открыть официальный промо-сайт](https://tirips-han.github.io/hanareum-ai/)**
 
 | Операционная система | Архив для скачивания | Запуск и подключение |
 | :--- | :--- | :--- |
@@ -161,4 +161,4 @@
 
 - **Индивидуальная настройка и системное построение локальных LLM для бизнеса**:
   - Принимаем отдельные заявки на адаптацию под шаблоны и процессы специалистов/компаний, а также системное развёртывание локальных LLM на корпоративных GPU-серверах (vLLM/SGLang/Ollama).
-  - 👉 **[Оставить заявку на внедрение](https://minho-source.github.io/hanareum-ai/?lang=ru#enterprise-inquiry)** · `luke4399@gmail.com` · [`LICENSE.txt`](./LICENSE.txt)
+  - 👉 **[Оставить заявку на внедрение](https://tirips-han.github.io/hanareum-ai/?lang=ru#enterprise-inquiry)** · `luke4399@gmail.com` · [`LICENSE.txt`](./LICENSE.txt)

@@ -10,8 +10,8 @@
 [![Español](https://img.shields.io/badge/🇪🇸_Español-README.es.md-111111?style=for-the-badge)](./README.es.md)
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
 
-[![Sitio Web Oficial](https://img.shields.io/badge/🌐_Sitio_Web_Promocional-Temas_Claro_y_Oscuro-0F623C?style=for-the-badge)](https://minho-source.github.io/hanareum-ai/)
-[![Descargar v0.9.4](https://img.shields.io/badge/📦_Descargar_v0.9.4-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/minho-source/hanareum-ai/releases/latest)
+[![Sitio Web Oficial](https://img.shields.io/badge/🌐_Sitio_Web_Promocional-Temas_Claro_y_Oscuro-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/)
+[![Descargar v0.9.4](https://img.shields.io/badge/📦_Descargar_v0.9.4-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
 
 <br/>
 
@@ -151,7 +151,7 @@ Crea presentaciones ejecutivas, hojas de cálculo con fórmulas reales, propuest
 
 ## 📦 4. Instalación en 60 Segundos
 
-👉 **[Descargar Binarios Oficiales v0.9.4](https://github.com/minho-source/hanareum-ai/releases/latest)** · **[🌐 Abrir Sitio Web Promocional](https://minho-source.github.io/hanareum-ai/)**
+👉 **[Descargar Binarios Oficiales v0.9.4](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Abrir Sitio Web Promocional](https://tirips-han.github.io/hanareum-ai/)**
 
 | Sistema Operativo | Archivo de Descarga | Inicio Rápido |
 | :--- | :--- | :--- |
@@ -161,4 +161,4 @@ Crea presentaciones ejecutivas, hojas de cálculo con fórmulas reales, propuest
 
 - **Implementación a Medida e Infraestructura Sistemática de LLM Local**:
   - Construimos sistemas a medida para profesionales y empresas (plantillas corporativas, MCP dedicado y despliegue sistemático de LLM local on-premise con GPU).
-  - 👉 **[Solicitar Consulta Dedicada](https://minho-source.github.io/hanareum-ai/?lang=es#enterprise-inquiry)** · `luke4399@gmail.com` · [`LICENSE.txt`](./LICENSE.txt)
+  - 👉 **[Solicitar Consulta Dedicada](https://tirips-han.github.io/hanareum-ai/?lang=es#enterprise-inquiry)** · `luke4399@gmail.com` · [`LICENSE.txt`](./LICENSE.txt)
