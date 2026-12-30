@@ -1537,6 +1537,59 @@ a {
   color: #ffffff;
 }
 
+
+.qwen-flow-banner {
+  margin-top: 22px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 6px;
+  background: var(--surface);
+  padding: 20px 22px;
+}
+.qwen-flow-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.qwen-flow-head strong {
+  font-size: 0.96rem;
+  font-weight: 800;
+}
+.qwen-flow-steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+.qwen-flow-step {
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  border-radius: 5px;
+  padding: 12px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.qwen-flow-no {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--slate);
+}
+.qwen-flow-step strong {
+  font-size: 0.84rem;
+  line-height: 1.35;
+}
+.qwen-flow-step span {
+  font-size: 0.77rem;
+  color: var(--ink-2);
+  line-height: 1.45;
+}
+@media (max-width: 1024px) {
+  .qwen-flow-steps { grid-template-columns: 1fr; }
+}
+
 /* Zoomable & Lightbox */
 .zoomable {
   cursor: zoom-in;

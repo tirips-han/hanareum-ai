@@ -11,7 +11,7 @@
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
 
 [![공식 홍보 사이트](https://img.shields.io/badge/🌐_공식_홍보_웹사이트_바로가기-화이트·블랙_테마_체험-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/)
-[![최신 릴리즈 다운로드](https://img.shields.io/badge/📦_v0.9.5_실행파일_다운로드-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
+[![최신 릴리즈 다운로드](https://img.shields.io/badge/📦_v0.9.6_실행파일_다운로드-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
 [![보안 아키텍처](https://img.shields.io/badge/🛡️_8계층_보안_검증-Ed25519_·_DPAPI_·_SECURITY.md-1D4ED8?style=for-the-badge)](./SECURITY.md)
 
 <br/>
@@ -19,7 +19,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/ko/home_dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/ko/home_light.webp">
-  <img alt="TIRIPS 한아름 v0.9.5 한국어 메인 대시보드" src="./docs/screenshots/ko/home_light.webp" width="100%">
+  <img alt="TIRIPS 한아름 v0.9.6 한국어 메인 대시보드" src="./docs/screenshots/ko/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ GitHub 화면 테마(다크/라이트)에 맞춰 한국어 메인 대시보드가 자동 전환됩니다. 아래에서 화이트·블랙 전체 화면을 모두 비교해 보세요.</sub>
@@ -28,7 +28,7 @@
 
 ---
 
-## 📌 한눈에 보는 TIRIPS 한아름 (v0.9.5)
+## 📌 한눈에 보는 TIRIPS 한아름 (v0.9.6)
 
 **TIRIPS Hanareum Platform(한아름)**은 주식회사 티립스(TIRIPS Inc.)가 순수 **Rust**로 개발한 **올인원 로컬 AI 에이전트 · 4대 오피스 스튜디오 · 공학(CAD/PCB/FEM/Blender 3D) · 기업 보안 자동화 플랫폼**입니다.
 
@@ -240,17 +240,17 @@
 
 ## 📦 5. 운영체제별 60초 설치 및 실행 방법
 
-👉 **[공식 최신 v0.9.5 실행파일 다운로드](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 공식 홍보 사이트 열기](https://tirips-han.github.io/hanareum-ai/)**
+👉 **[공식 최신 v0.9.6 실행파일 다운로드](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 공식 홍보 사이트 열기](https://tirips-han.github.io/hanareum-ai/)**
 
 | 운영체제 (OS) | 다운로드 파일명 | 실행 및 접속 방법 |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.5-Windows-x64.zip` | 1. 압축 해제<br>2. `hanareum.exe` (또는 `한아름_시작하기_자동권한.bat`) 더블클릭<br>3. 브라우저에서 `http://127.0.0.1:1900` 자동 열기 |
-| **macOS Universal (M1–M4 · Intel)** | `TIRIPS-Hanareum-v0.9.5-macOS-Universal.tar.gz` | 1. 압축 해제<br>2. `Start_Hanareum_macOS.command` 더블클릭 (또는 `./hanareum`)<br>3. 브라우저에서 `http://127.0.0.1:1900` 열기 |
-| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz`<br>2. `./start_hanareum.sh` 실행<br>3. 브라우저에서 `http://127.0.0.1:1900` 열기 |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.6-Windows-x64.zip` | 1. 압축 해제<br>2. `hanareum.exe` (또는 `한아름_시작하기_자동권한.bat`) 더블클릭<br>3. 브라우저에서 `http://127.0.0.1:1900` 자동 열기 |
+| **macOS Universal (M1–M4 · Intel)** | `TIRIPS-Hanareum-v0.9.6-macOS-Universal.tar.gz` | 1. 압축 해제<br>2. `Start_Hanareum_macOS.command` 더블클릭 (또는 `./hanareum`)<br>3. 브라우저에서 `http://127.0.0.1:1900` 열기 |
+| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.6-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.6-Linux-x64.tar.gz`<br>2. `./start_hanareum.sh` 실행<br>3. 브라우저에서 `http://127.0.0.1:1900` 열기 |
 
 > 💡 **무손실 자동 업데이트 & 8계층 엔터프라이즈 보안 아키텍처 ([`SECURITY.md`](./SECURITY.md))**:
 > - 브라우저 탭을 실수로 닫아도 진행 중인 AI 작업은 멈추지 않습니다. 완전 종료는 좌측 하단 **`⏻ 에이전트 서버 종료`**를 눌러주세요.
-> - **v0.9.5 8계층 보안 강화**: ① AI 자가 권한 상승 원천 차단 & 34종 난독화 쉘 승인 게이트, ② OS 암호화 금고(Windows DPAPI · macOS Keychain · Linux AES-256-GCM), ③ 최소 권한 표준 사용자 실행 & 원격 6자리 PIN / 메신저 6자리 일회용 OTP 페어링, ④ Nonce-CSP 문서 샌드박스 & DNS 피닝 SSRF 방어, ⑤ **SHA-256 + Ed25519 전자서명 Fail-Closed 자동 업데이트** 및 CycloneDX SBOM 공개 검증을 기본 탑재했습니다.
+> - **v0.9.6 8계층 보안 강화**: ① AI 자가 권한 상승 원천 차단 & 34종 난독화 쉘 승인 게이트, ② OS 암호화 금고(Windows DPAPI · macOS Keychain · Linux AES-256-GCM), ③ 최소 권한 표준 사용자 실행 & 원격 6자리 PIN / 메신저 6자리 일회용 OTP 페어링, ④ Nonce-CSP 문서 샌드박스 & DNS 피닝 SSRF 방어, ⑤ **SHA-256 + Ed25519 전자서명 Fail-Closed 자동 업데이트** 및 CycloneDX SBOM 공개 검증을 기본 탑재했습니다.
 
 ---
 

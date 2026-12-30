@@ -11,14 +11,14 @@
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
 
 [![Sitio Web Oficial](https://img.shields.io/badge/🌐_Sitio_Web_Promocional-Temas_Claro_y_Oscuro-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/)
-[![Descargar v0.9.5](https://img.shields.io/badge/📦_Descargar_v0.9.5-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
+[![Descargar v0.9.6](https://img.shields.io/badge/📦_Descargar_v0.9.6-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
 
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/es/home_dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/es/home_light.webp">
-  <img alt="Panel principal en Español de TIRIPS Hanareum v0.9.5" src="./docs/screenshots/es/home_light.webp" width="100%">
+  <img alt="Panel principal en Español de TIRIPS Hanareum v0.9.6" src="./docs/screenshots/es/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ Panel de control en Español: se adapta automáticamente al modo oscuro o claro de GitHub. Explora abajo todas las capturas en tema Claro y Oscuro.</sub>
@@ -27,7 +27,7 @@
 
 ---
 
-## 📌 ¿Qué es TIRIPS Hanareum (v0.9.5)?
+## 📌 ¿Qué es TIRIPS Hanareum (v0.9.6)?
 
 **TIRIPS Hanareum Platform** es una estación de trabajo ultraligera de **agentes de IA locales** desarrollada en **Rust puro** por **TIRIPS Inc.**
 
@@ -154,13 +154,13 @@ Crea presentaciones ejecutivas, hojas de cálculo con fórmulas reales, propuest
 
 ## 📦 4. Instalación en 60 Segundos
 
-👉 **[Descargar Binarios Oficiales v0.9.5](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Abrir Sitio Web Promocional](https://tirips-han.github.io/hanareum-ai/)**
+👉 **[Descargar Binarios Oficiales v0.9.6](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Abrir Sitio Web Promocional](https://tirips-han.github.io/hanareum-ai/)**
 
 | Sistema Operativo | Archivo de Descarga | Inicio Rápido |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.5-Windows-x64.zip` | 1. Descomprimir ZIP<br>2. Doble clic en `hanareum.exe`<br>3. Abrir `http://127.0.0.1:1900` |
-| **macOS Universal (M1–M4 e Intel)** | `TIRIPS-Hanareum-v0.9.5-macOS-Universal.tar.gz` | 1. Descomprimir `.tar.gz`<br>2. Doble clic en `Start_Hanareum_macOS.command`<br>3. Abrir `http://127.0.0.1:1900` |
-| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz`<br>2. Ejecutar `./start_hanareum.sh`<br>3. Abrir `http://127.0.0.1:1900` |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.6-Windows-x64.zip` | 1. Descomprimir ZIP<br>2. Doble clic en `hanareum.exe`<br>3. Abrir `http://127.0.0.1:1900` |
+| **macOS Universal (M1–M4 e Intel)** | `TIRIPS-Hanareum-v0.9.6-macOS-Universal.tar.gz` | 1. Descomprimir `.tar.gz`<br>2. Doble clic en `Start_Hanareum_macOS.command`<br>3. Abrir `http://127.0.0.1:1900` |
+| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.6-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.6-Linux-x64.tar.gz`<br>2. Ejecutar `./start_hanareum.sh`<br>3. Abrir `http://127.0.0.1:1900` |
 
 - **Implementación a Medida e Infraestructura Sistemática de LLM Local**:
   - Construimos sistemas a medida para profesionales y empresas (plantillas corporativas, MCP dedicado y despliegue sistemático de LLM local on-premise con GPU).

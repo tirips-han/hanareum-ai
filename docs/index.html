@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TIRIPS Hanareum — 로컬 AI 에이전트 · 4대 오피스 자동화 · 94 MCP 플랫폼</title>
-  <meta name="description" content="단일 순수 Rust 실행파일로 한/글·Word·Excel·PowerPoint 서류 작업부터 초경량 2B Qwen 인터넷 검색·브라우저·텔레그램 Gmail 제어, 94종 MCP 공학·Blender 3D 렌더링까지 자동화하는 TIRIPS 한아름 플랫폼 v0.9.5" />
+  <meta name="description" content="단일 순수 Rust 실행파일로 한/글·Word·Excel·PowerPoint 서류 작업부터 초경량 2B Qwen 인터넷 검색·브라우저·텔레그램 Gmail 제어, 94종 MCP 공학·Blender 3D 렌더링까지 자동화하는 TIRIPS 한아름 플랫폼 v0.9.6" />
   <link rel="icon" href="./assets/favicon.ico" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="preload" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" /></noscript>
-  <link rel="stylesheet" href="./styles.css?v=20261231d" />
+  <link rel="stylesheet" href="./styles.css?v=20261231e" />
 </head>
 <body>
   <!-- Sticky Editorial Header -->
@@ -20,7 +20,7 @@
         <img class="brand-logo logo-for-dark" src="./assets/tirips-logo-light.png" alt="TIRIPS Logo" />
         <div class="brand-text">
           <span class="brand-name">TIRIPS HANAREUM</span>
-          <span class="brand-sub" data-i18n="brand.sub">LOCAL AI AGENT · v0.9.5</span>
+          <span class="brand-sub" data-i18n="brand.sub">LOCAL AI AGENT · v0.9.6</span>
         </div>
       </a>
 
@@ -45,7 +45,7 @@
           <span class="theme-icon" id="themeIcon">◐</span>
           <span id="themeLabel" data-i18n="theme.toDark">블랙 테마</span>
         </button>
-        <a class="btn btn-primary btn-sm header-dl" href="#download" data-i18n="nav.getApp">v0.9.5 다운로드</a>
+        <a class="btn btn-primary btn-sm header-dl" href="#download" data-i18n="nav.getApp">v0.9.6 다운로드</a>
       </div>
     </div>
   </header>
@@ -62,7 +62,7 @@
               Python·Node.js·Docker 설치 없이 순수 Rust 실행파일 하나로 한/글(.hwpx)·Word·Excel·PowerPoint 양식을 깨뜨리지 않고 자동 작성하고, 75종 로컬 LLM과 94종 MCP 공학 도구를 통합 제어합니다.
             </p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#download" data-i18n="hero.ctaPrimary">v0.9.5 무료 다운로드 (Win · macOS · Linux)</a>
+              <a class="btn btn-primary" href="#download" data-i18n="hero.ctaPrimary">v0.9.6 무료 다운로드 (Win · macOS · Linux)</a>
               <a class="btn btn-outline" href="#qwen2b-browser" data-i18n="hero.ctaSecondary">2B 브라우저 하네스 · AI 차별성 보기</a>
             </div>
             <div class="hero-meta">
@@ -276,8 +276,43 @@
             <div class="arch-num">2B·04</div>
             <h3 data-i18n="q2b.c4Title">스마트폰 텔레그램으로 원격 메일·검색 지시</h3>
             <p class="arch-code">6-Digit OTP Pairing · Telegram Inline Approval · Live Sync</p>
-            <p data-i18n="q2b.c4Desc">6자리 보안 페어링된 텔레그램 봇에 “오늘 온 중요 Gmail 요약해 줘” 또는 “김 팀장님께 회의 자료 회신 메일 보내줘”라고 보내면 사내 PC의 한아름과 크롬이 즉시 실행 후 결과를 텔레그램으로 보고합니다.</p>
+            <p data-i18n="q2b.c4Desc">초기 화면에 봇 토큰만 넣으면 자동 인식 후 ‘권한을 주시겠습니까? [확인]’ 1클릭으로 연결됩니다. 외출 중 텔레그램으로 “오늘 온 중요 Gmail 요약해 줘”, “회신 메일 보내줘”라고 시키면 내 PC 크롬과 2B 모델이 즉시 수행합니다.</p>
           </article>
+        </div>
+
+        <!-- 5-Step End-to-End 2B Qwen Web Search & Telegram-to-Gmail Live Pipeline -->
+        <div class="qwen-flow-banner">
+          <div class="qwen-flow-head">
+            <strong data-i18n="q2b.flowTitle">⚡ 초경량 2B Qwen + 크롬 구글 로그인 + 텔레그램 원격 메일·검색 실제 동작 흐름</strong>
+            <span class="badge-mono" data-i18n="q2b.flowBadge">초기 화면에서 30초 세팅 · 숫자 코드 없는 1클릭 자동 승인</span>
+          </div>
+          <div class="qwen-flow-steps">
+            <div class="qwen-flow-step">
+              <div class="qwen-flow-no">STEP 01</div>
+              <strong data-i18n="q2b.f1t">초기화면 토큰 입력 &amp; 자동 승인</strong>
+              <span data-i18n="q2b.f1d">초기화면에 봇 토큰만 넣고 폰으로 메시지를 보내면 ‘권한을 주시겠습니까?’ 팝업 [확인] 1클릭 연결</span>
+            </div>
+            <div class="qwen-flow-step">
+              <div class="qwen-flow-no">STEP 02</div>
+              <strong data-i18n="q2b.f2t">외출 중 텔레그램 자연어 지시</strong>
+              <span data-i18n="q2b.f2d">“새로 온 거래처 Gmail 확인하고 관련 최신 시장 동향 검색해서 회신 초안 보내줘” 전송</span>
+            </div>
+            <div class="qwen-flow-step">
+              <div class="qwen-flow-no">STEP 03</div>
+              <strong data-i18n="q2b.f3t">순수 Rust 백엔드 &amp; 4대 브라우저 검색</strong>
+              <span data-i18n="q2b.f3d">내장 백엔드 검색(fetch_only) 및 Chrome·Firefox·Edge·Brave 80요소 번호 압축으로 2B 모델이 정확히 탐색</span>
+            </div>
+            <div class="qwen-flow-step">
+              <div class="qwen-flow-no">STEP 04</div>
+              <strong data-i18n="q2b.f4t">구글 로그인 크롬으로 Gmail 제어</strong>
+              <span data-i18n="q2b.f4d">크롬에 로그인해 둔 구글 아이디 세션을 그대로 활용해 비밀번호 노출 없이 받은편지함 요약·답장 작성</span>
+            </div>
+            <div class="qwen-flow-step">
+              <div class="qwen-flow-no">STEP 05</div>
+              <strong data-i18n="q2b.f5t">승인 게이트 확인 후 안전 발송</strong>
+              <span data-i18n="q2b.f5d">최종 [보내기] 직전 텔레그램/화면 승인 확인으로 오발송을 원천 차단하고 처리 결과를 즉시 보고</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -534,7 +569,7 @@
     <section id="download" class="section">
       <div class="container">
         <div class="section-head">
-          <div class="kicker" data-i18n="sec5.kicker">07 · 60-SECOND INSTALLATION · v0.9.5 SECURITY HARDENED</div>
+          <div class="kicker" data-i18n="sec5.kicker">07 · 60-SECOND INSTALLATION · v0.9.6 SECURITY HARDENED</div>
           <h2 class="section-title" data-i18n="sec5.title">압축 해제 후 더블클릭 — 60초 만에 바로 시작하세요</h2>
           <p class="section-sub" data-i18n="sec5.sub">
             모든 실행파일은 GitHub Actions 클린 환경에서 자동 빌드되며 <strong>SHA-256 해시 + Ed25519 공개키 전자서명(SHA256SUMS.txt.sig) + CycloneDX SBOM</strong>으로 무결성이 검증됩니다. 앱 내 업데이트 센터에서 서명 검증 후 1클릭 무손실 교체됩니다.
@@ -544,38 +579,38 @@
         <div class="dl-grid">
           <article class="dl-card">
             <div class="dl-os">WINDOWS 10 / 11 (x64)</div>
-            <h3>TIRIPS Hanareum v0.9.5</h3>
-            <p class="dl-file">TIRIPS-Hanareum-v0.9.5-Windows-x64.zip</p>
+            <h3>TIRIPS Hanareum v0.9.6</h3>
+            <p class="dl-file">TIRIPS-Hanareum-v0.9.6-Windows-x64.zip</p>
             <ul class="dl-steps">
               <li data-i18n="dl.win1">Static CRT 단일 실행파일 · Win32 DPAPI 금고 내장</li>
               <li data-i18n="dl.win2">압축 해제 후 hanareum.exe 더블클릭 (최소권한 안전 실행)</li>
               <li data-i18n="dl.win3">브라우저 http://127.0.0.1:1900 자동 보안 세션 연결</li>
             </ul>
-            <a class="btn btn-primary btn-block" href="https://github.com/tirips-han/hanareum-ai/releases/download/v0.9.5/TIRIPS-Hanareum-v0.9.5-Windows-x64.zip" data-i18n="dl.btnWin">Windows x64 다운로드</a>
+            <a class="btn btn-primary btn-block" href="https://github.com/tirips-han/hanareum-ai/releases/download/v0.9.6/TIRIPS-Hanareum-v0.9.6-Windows-x64.zip" data-i18n="dl.btnWin">Windows x64 다운로드</a>
           </article>
 
           <article class="dl-card">
             <div class="dl-os">macOS UNIVERSAL (M1–M4 · INTEL)</div>
-            <h3>TIRIPS Hanareum v0.9.5</h3>
-            <p class="dl-file">TIRIPS-Hanareum-v0.9.5-macOS-Universal.tar.gz</p>
+            <h3>TIRIPS Hanareum v0.9.6</h3>
+            <p class="dl-file">TIRIPS-Hanareum-v0.9.6-macOS-Universal.tar.gz</p>
             <ul class="dl-steps">
               <li data-i18n="dl.mac1">Apple Silicon + Intel 통합 유니버설 · Keychain 금고 연동</li>
               <li data-i18n="dl.mac2">압축 해제 후 Start_Hanareum_macOS.command 실행</li>
               <li data-i18n="dl.mac3">Ed25519 서명 검증 1클릭 업데이트 지원</li>
             </ul>
-            <a class="btn btn-primary btn-block" href="https://github.com/tirips-han/hanareum-ai/releases/download/v0.9.5/TIRIPS-Hanareum-v0.9.5-macOS-Universal.tar.gz" data-i18n="dl.btnMac">macOS Universal 다운로드</a>
+            <a class="btn btn-primary btn-block" href="https://github.com/tirips-han/hanareum-ai/releases/download/v0.9.6/TIRIPS-Hanareum-v0.9.6-macOS-Universal.tar.gz" data-i18n="dl.btnMac">macOS Universal 다운로드</a>
           </article>
 
           <article class="dl-card">
             <div class="dl-os">LINUX (UBUNTU 22.04+ · x64)</div>
-            <h3>TIRIPS Hanareum v0.9.5</h3>
-            <p class="dl-file">TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz</p>
+            <h3>TIRIPS Hanareum v0.9.6</h3>
+            <p class="dl-file">TIRIPS-Hanareum-v0.9.6-Linux-x64.tar.gz</p>
             <ul class="dl-steps">
               <li data-i18n="dl.lin1">Ubuntu 22.04+ 네이티브 · Secret Service / AES-256-GCM 금고</li>
               <li data-i18n="dl.lin2">tar -xzf 압축 해제 후 ./start_hanareum.sh 실행</li>
               <li data-i18n="dl.lin3">격리형 enterprise-gateway 보안 프록시 모드 내장</li>
             </ul>
-            <a class="btn btn-primary btn-block" href="https://github.com/tirips-han/hanareum-ai/releases/download/v0.9.5/TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz" data-i18n="dl.btnLin">Linux x64 다운로드</a>
+            <a class="btn btn-primary btn-block" href="https://github.com/tirips-han/hanareum-ai/releases/download/v0.9.6/TIRIPS-Hanareum-v0.9.6-Linux-x64.tar.gz" data-i18n="dl.btnLin">Linux x64 다운로드</a>
           </article>
         </div>
 
@@ -734,6 +769,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=20261231d"></script>
+  <script src="./app.js?v=20261231e"></script>
 </body>
 </html>

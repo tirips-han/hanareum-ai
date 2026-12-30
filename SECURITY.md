@@ -1,7 +1,7 @@
 # Security Policy & Architecture — TIRIPS Hanareum Platform
 
 > **Official Security Contact:** `minho@tiripstec.com` (주식회사 티립스 · TIRIPS Inc.)  
-> **Latest Hardened Release:** `v0.9.5`  
+> **Latest Hardened Release:** `v0.9.6`  
 > **Official Ed25519 Release Signing Public Key:** `31e018f823b77a59eb7802fb3557bef8bae7e4a017b23b20faa9477e117132c7`
 
 ---
@@ -19,7 +19,7 @@ If you discover a potential security issue, please report it privately to **[min
 
 ---
 
-## 2. Multi-Layer Security Architecture (`v0.9.5+`)
+## 2. Multi-Layer Security Architecture (`v0.9.6+`)
 
 | Layer | Control Mechanism | Protection Guarantee |
 | :--- | :--- | :--- |

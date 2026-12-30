@@ -11,7 +11,7 @@
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
 
 [![Official Showcase Site](https://img.shields.io/badge/🌐_Interactive_Showcase_Website-Light_&_Dark_Themes-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/)
-[![Download Latest](https://img.shields.io/badge/📦_Download_v0.9.5-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
+[![Download Latest](https://img.shields.io/badge/📦_Download_v0.9.6-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
 [![Security Architecture](https://img.shields.io/badge/🛡️_8--Layer_Hardened-Ed25519_·_DPAPI_·_SECURITY.md-1D4ED8?style=for-the-badge)](./SECURITY.md)
 
 <br/>
@@ -19,7 +19,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/en/home_dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/en/home_light.webp">
-  <img alt="TIRIPS Hanareum v0.9.5 English Dashboard" src="./docs/screenshots/en/home_light.webp" width="100%">
+  <img alt="TIRIPS Hanareum v0.9.6 English Dashboard" src="./docs/screenshots/en/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ Adaptive English hero dashboard — switches automatically with GitHub Dark/Light mode. Explore the full Light & Dark comparison gallery below.</sub>
@@ -28,7 +28,7 @@
 
 ---
 
-## 📌 What is TIRIPS Hanareum (v0.9.5)?
+## 📌 What is TIRIPS Hanareum (v0.9.6)?
 
 **TIRIPS Hanareum Platform** is an ultra-lightweight **pure-Rust local AI agent workbench** developed by **TIRIPS Inc.**
 
@@ -239,15 +239,15 @@ Beyond documents, Hanareum orchestrates **FreeCAD 1.1 + CalculiX FEM**, **KiCad 
 
 ## 📦 5. 60-Second Multi-OS Installation
 
-👉 **[Download Official v0.9.5 Binaries](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Open Official Showcase Website](https://tirips-han.github.io/hanareum-ai/)**
+👉 **[Download Official v0.9.6 Binaries](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Open Official Showcase Website](https://tirips-han.github.io/hanareum-ai/)**
 
 | Operating System | Archive File | Quick Start |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.5-Windows-x64.zip` | 1. Extract ZIP<br>2. Double-click `hanareum.exe`<br>3. Open `http://127.0.0.1:1900` |
-| **macOS Universal (M1–M4 & Intel)** | `TIRIPS-Hanareum-v0.9.5-macOS-Universal.tar.gz` | 1. Extract `.tar.gz` (run `xattr -dr com.apple.quarantine .` if needed)<br>2. Double-click `Start_Hanareum_macOS.command`<br>3. Open `http://127.0.0.1:1900` |
-| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz`<br>2. Run `./start_hanareum.sh`<br>3. Open `http://127.0.0.1:1900` |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.6-Windows-x64.zip` | 1. Extract ZIP<br>2. Double-click `hanareum.exe`<br>3. Open `http://127.0.0.1:1900` |
+| **macOS Universal (M1–M4 & Intel)** | `TIRIPS-Hanareum-v0.9.6-macOS-Universal.tar.gz` | 1. Extract `.tar.gz` (run `xattr -dr com.apple.quarantine .` if needed)<br>2. Double-click `Start_Hanareum_macOS.command`<br>3. Open `http://127.0.0.1:1900` |
+| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.6-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.6-Linux-x64.tar.gz`<br>2. Run `./start_hanareum.sh`<br>3. Open `http://127.0.0.1:1900` |
 
-> 💡 **8-Layer Enterprise Security & Ed25519 Signed Auto-Updater ([`SECURITY.md`](./SECURITY.md))**: Closing your browser tab never interrupts running AI jobs (`⏻ Shut Down Agent Server` exits cleanly). `v0.9.5` enforces AI self-escalation blocking, OS Encrypted Secret Vault (Windows DPAPI / macOS Keychain / Linux AES-256-GCM), least-privilege standard-user startup, 6-digit Remote PIN & Telegram/WhatsApp OTP pairing, Nonce-CSP document sandboxing, DNS-pinned SSRF defense, CycloneDX SBOMs, and Fail-Closed **SHA-256 + Ed25519** release signature verification.
+> 💡 **8-Layer Enterprise Security & Ed25519 Signed Auto-Updater ([`SECURITY.md`](./SECURITY.md))**: Closing your browser tab never interrupts running AI jobs (`⏻ Shut Down Agent Server` exits cleanly). `v0.9.6` enforces AI self-escalation blocking, OS Encrypted Secret Vault (Windows DPAPI / macOS Keychain / Linux AES-256-GCM), least-privilege standard-user startup, 6-digit Remote PIN & Telegram/WhatsApp OTP pairing, Nonce-CSP document sandboxing, DNS-pinned SSRF defense, CycloneDX SBOMs, and Fail-Closed **SHA-256 + Ed25519** release signature verification.
 
 ---
 
