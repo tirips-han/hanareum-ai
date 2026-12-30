@@ -37,6 +37,20 @@ Move beyond copy-pasting into web chatbots. With **one portable binary** (`http:
 
 ---
 
+## 🧠 Why TIRIPS Hanareum? — Beyond Convenience: An AI-Friendly Architecture
+
+Most AI tools merely bolt a chat box onto human software, leading to broken Office layouts, brittle UI clicks, and hallucinated completions. **Hanareum is engineered from the ground up as an AI-friendly execution substrate** so agents can reliably read, surgically modify, and visually verify real Office files and external engineering systems.
+
+| Core Design Layer | Conventional AI Tools / Web Chatbots | **TIRIPS Hanareum (AI-Friendly Architecture)** |
+| :--- | :--- | :--- |
+| **Office Document Control** | Regenerates files from scratch or outputs raw text, breaking templates | **Table coordinate maps (`compact_table_map`) + surgical editing + 1-line `Before→After` diffs + `dry_run` + auto-rollback** |
+| **External SW & 3D Control** | Fragile screen clicking or ad-hoc scripts prone to path/OS failures | **94 typed Rust MCP tools + HiDPI window capture → `image_inspect` closed-loop visual self-verification** |
+| **Quality & Hallucinations** | Claims “Done” with 0 tool calls; leaves blank charts or `TODO`s | **6-layer runtime gates (L0–L5) + G1–G5 document audits** block & self-repair defects before completion |
+| **Long Runs & Small LLMs** | Context overflow on long jobs; tiny local LLMs fail JSON tool schemas | **3-case harness scoping + sliding compaction (-60–75% tokens) + Zero-GPU translation bridge (3×+ accuracy for 2B–8B)** |
+| **Mid-Run Control & Trust** | Cancel-and-restart only; opaque behind-the-scenes model routing | **Non-blocking `Steer`/`Followup` steering + `strict_model_lock` + live `[MODEL:]` & tool receipts** |
+
+---
+
 ## 📄 1. Effortless Document Automation — Built-in 4-Office Studio + Live AI Copilot
 
 Create executive presentations, formula-backed Excel workbooks, corporate Word reports, and form-preserving HWPX paperwork — **without even installing MS Office**. Switch seamlessly between **Light (White)** and **Dark (Black)** studio themes, or open the side **Live AI Document Copilot** to modify tables, charts, and slides in plain language.

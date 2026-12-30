@@ -37,6 +37,12 @@ Con un **único archivo ejecutable** (`http://127.0.0.1:1900`), automatiza la cr
 
 ---
 
+## 🧠 ¿Por qué TIRIPS Hanareum? — Arquitectura Diseñada para la IA (No Solo un Chat)
+
+La mayoría de herramientas de IA solo añaden un chat sobre programas hechos para humanos, rompiendo plantillas y fallando al controlar aplicaciones. **Hanareum está construido desde cero como un entorno amigable con la IA**: mapas de coordenadas de tablas (`compact_table_map`), edición quirúrgica con `Before→After` Diff y copias automáticas, **94 herramientas Rust MCP tipadas con verificación visual en bucle cerrado (`image_inspect`)**, compresión de contexto del **60–75%** y **6 capas de compuertas anti-alucinación (L0–L5 + G1–G5)**.
+
+---
+
 ## 📄 1. Automatización de Documentos sin Esfuerzo — Estudio 4-Office + Copiloto IA
 
 Crea presentaciones ejecutivas, hojas de cálculo con fórmulas reales, propuestas en Word y formularios oficiales **sin necesidad de instalar MS Office**, alternando entre **tema Claro (Blanco)** y **tema Oscuro (Negro)** con edición en tiempo real asistida por IA.
