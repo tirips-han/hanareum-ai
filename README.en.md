@@ -10,8 +10,8 @@
 [![Español](https://img.shields.io/badge/🇪🇸_Español-README.es.md-44546A?style=for-the-badge)](./README.es.md)
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
 
-[![Official Showcase Site](https://img.shields.io/badge/🌐_Interactive_Showcase_Website-Light_&_Dark_Themes-0F623C?style=for-the-badge)](https://minho-source.github.io/hanareum-releases/)
-[![Download Latest](https://img.shields.io/badge/📦_Download_v0.9.4-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/minho-source/hanareum-releases/releases/latest)
+[![Official Showcase Site](https://img.shields.io/badge/🌐_Interactive_Showcase_Website-Light_&_Dark_Themes-0F623C?style=for-the-badge)](https://minho-source.github.io/hanareum-ai/)
+[![Download Latest](https://img.shields.io/badge/📦_Download_v0.9.4-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/minho-source/hanareum-ai/releases/latest)
 
 <br/>
 
@@ -228,7 +228,7 @@ Beyond documents, Hanareum orchestrates **FreeCAD 1.1 + CalculiX FEM**, **KiCad 
 
 ## 📦 5. 60-Second Multi-OS Installation
 
-👉 **[Download Official v0.9.4 Binaries](https://github.com/minho-source/hanareum-releases/releases/latest)** · **[🌐 Open Official Showcase Website](https://minho-source.github.io/hanareum-releases/)**
+👉 **[Download Official v0.9.4 Binaries](https://github.com/minho-source/hanareum-ai/releases/latest)** · **[🌐 Open Official Showcase Website](https://minho-source.github.io/hanareum-ai/)**
 
 | Operating System | Archive File | Quick Start |
 | :--- | :--- | :--- |
@@ -248,5 +248,7 @@ Deploy the exact same binary as a centralized Google-SSO, Zero-Data-Retention, P
 ./hanareum enterprise-gateway --host 0.0.0.0 --port 8443
 ```
 
-- **Enterprise Licensing & Dedicated GPU Deployment**: TIRIPS Inc. — `luke4399@gmail.com`
+- **Custom Personal/Enterprise Deployment & Systematic On-Premise Local LLM Consulting**:
+  - Need a tailored AI workbench matched to your templates/MCP stack or a systematic zero-egress Local LLM infrastructure (vLLM/SGLang/Ollama GPU cluster + staff training)? Contact our dedicated engineering team:
+  - 👉 **[Request Custom Build / Local LLM Consultation](https://minho-source.github.io/hanareum-ai/?lang=en#enterprise-inquiry)** · Direct Email: `luke4399@gmail.com` (TIRIPS Inc.)
 - **License**: Copyright © 2026 TIRIPS Inc. All Rights Reserved. ([`LICENSE.txt`](./LICENSE.txt))

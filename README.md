@@ -10,8 +10,8 @@
 [![Español](https://img.shields.io/badge/🇪🇸_Español-README.es.md-44546A?style=for-the-badge)](./README.es.md)
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
 
-[![공식 홍보 사이트](https://img.shields.io/badge/🌐_공식_홍보_웹사이트_바로가기-화이트·블랙_테마_체험-0F623C?style=for-the-badge)](https://minho-source.github.io/hanareum-releases/)
-[![최신 릴리즈 다운로드](https://img.shields.io/badge/📦_v0.9.4_실행파일_다운로드-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/minho-source/hanareum-releases/releases/latest)
+[![공식 홍보 사이트](https://img.shields.io/badge/🌐_공식_홍보_웹사이트_바로가기-화이트·블랙_테마_체험-0F623C?style=for-the-badge)](https://minho-source.github.io/hanareum-ai/)
+[![최신 릴리즈 다운로드](https://img.shields.io/badge/📦_v0.9.4_실행파일_다운로드-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/minho-source/hanareum-ai/releases/latest)
 
 <br/>
 
@@ -229,7 +229,7 @@
 
 ## 📦 5. 운영체제별 60초 설치 및 실행 방법
 
-👉 **[공식 최신 v0.9.4 실행파일 다운로드](https://github.com/minho-source/hanareum-releases/releases/latest)** · **[🌐 공식 홍보 사이트 열기](https://minho-source.github.io/hanareum-releases/)**
+👉 **[공식 최신 v0.9.4 실행파일 다운로드](https://github.com/minho-source/hanareum-ai/releases/latest)** · **[🌐 공식 홍보 사이트 열기](https://minho-source.github.io/hanareum-ai/)**
 
 | 운영체제 (OS) | 다운로드 파일명 | 실행 및 접속 방법 |
 | :--- | :--- | :--- |
@@ -251,6 +251,8 @@
 ./hanareum enterprise-gateway --host 0.0.0.0 --port 8443
 ```
 
-- **기업 도입 · 전용 GPU 구축 · 단체 교육 · 라이선스 문의**: 주식회사 티립스 (TIRIPS Inc.) · `luke4399@gmail.com`
+- **개인·기업 맞춤형 시스템 구축 & 사내 로컬 LLM 체계적 도입 별도 문의**:
+  - 개인 실무자 맞춤 양식/하네스 세팅, 기업 표준 오피스·CAD·MCP 통합 구축, 폐쇄망·GPU 서버(vLLM/SGLang/Ollama) 기반 사내 로컬 LLM 체계적 인프라 설계 및 임직원 실무 교육은 별도 전담 상담을 진행합니다.
+  - 👉 **[웹사이트 맞춤 구축·로컬 LLM 도입 문의 섹션 바로가기](https://minho-source.github.io/hanareum-ai/#enterprise-inquiry)** · 직접 이메일: `luke4399@gmail.com` (주식회사 티립스 · TIRIPS Inc.)
 - **파일 무결성 검증**: 각 릴리즈에 포함된 `SHA256SUMS.txt`로 실행파일 해시를 검증할 수 있습니다.
 - **라이선스**: Copyright © 2026 TIRIPS Inc. All Rights Reserved. ([`LICENSE.txt`](./LICENSE.txt))

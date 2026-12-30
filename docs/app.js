@@ -11,6 +11,7 @@ const I18N = {
     "nav.economics": "효율·비용",
     "nav.mcp3d": "MCP·3D",
     "nav.download": "다운로드",
+    "nav.inquiry": "구축 문의",
     "nav.getApp": "v0.9.4 다운로드",
     "theme.toDark": "블랙 테마",
     "theme.toLight": "화이트 테마",
@@ -145,6 +146,54 @@ const I18N = {
     "dl.btnLin": "Linux x64 다운로드",
     "dl.allReleases": "GitHub 공식 릴리즈 노트 & SHA256SUMS.txt 보기 ↗",
     "dl.githubGuide": "GitHub 한국어 상세 가이드 보기 ↗",
+    "sec7.kicker": "07 · CUSTOM SYSTEM & ENTERPRISE LOCAL LLM",
+    "sec7.title": "개인·기업 맞춤형 시스템 구축 & 사내 로컬 LLM 체계화 도입 문의",
+    "sec7.sub": "기본 패키지 설치를 넘어, 개인 실무자와 기업의 실제 서류 양식·사내 보안 규정·보유 GPU/PC 인프라에 맞춘 <strong>맞춤형 AI 자동화 시스템 구축</strong> 및 <strong>체계적인 사내 로컬 LLM 인프라 설계·도입</strong>은 별도 전담 문의를 통해 진행합니다.",
+    "inq.t1Title": "개인 · 전문가 맞춤형 AI 워크벤치",
+    "inq.t1Desc": "연구자·1인 기업·자문위원·전문직을 위해 자주 쓰는 한글/Word/Excel/PPT 마스터 양식 연동, 전용 지식 하네스 설계, Tailscale·Telegram 원격 제어 환경을 1:1로 세팅합니다.",
+    "inq.t1b1": "개인 PC/노트북 사양 맞춤 로컬 LLM(GGUF) 최적화",
+    "inq.t1b2": "반복 서류·보고서 양식 1방 배치 자동화 세팅",
+    "inq.t1b3": "외근·출장 스마트폰 원격 업무 파이프라인 구축",
+    "inq.t2Title": "기업 맞춤형 오피스 · MCP 업무 통합",
+    "inq.t2Desc": "기업·기관의 기존 표준 결재 양식, CAD/PCB/3D/과학 소프트웨어, 사내 저장소와 한아름을 연결해 조직 전체의 업무 자동화 표준을 구축합니다.",
+    "inq.t2b1": "사내 표준 HWPX·Word·Excel·PPT 양식 전용 하네스 제작",
+    "inq.t2b2": "CAD · Blender 3D · 사내 DB 전용 MCP 브리지 커스터마이징",
+    "inq.t2b3": "Google SSO 중앙 게이트웨이 · 이중 PII 방패 · 감사 로그 구축",
+    "inq.t3Title": "기업 사내 로컬 LLM 체계적 인프라 구축",
+    "inq.t3Desc": "외부 데이터 유출 0%가 필수인 보안 민감·폐쇄망 기업을 위해 하드웨어 산정부터 모델 선정·클러스터 배포·임직원 실무 교육까지 체계적으로 구축합니다.",
+    "inq.t3b1": "부서별 보안 등급·업무량 진단 및 GPU 서버(vLLM/SGLang/Ollama) 설계",
+    "inq.t3b2": "EXAONE · HyperCLOVA X · Qwen · DeepSeek 양자화·컨텍스트 최적화",
+    "inq.t3b3": "전 임직원 대상 1-Day/정규 로컬 AI 에이전트 실무 정착 교육",
+    "inq.p1": "현황 진단 & 문의 접수",
+    "inq.p1s": "업무 양식 · 보안 등급 · PC/GPU 환경 파악",
+    "inq.p2": "아키텍처 · 모델 설계",
+    "inq.p2s": "3계층 라우팅 · 로컬 LLM 사양·견적 제안",
+    "inq.p3": "맞춤 구축 & PoC 검증",
+    "inq.p3s": "전용 하네스·MCP 연동 및 실무 파일 검증",
+    "inq.p4": "실무 교육 & 운영 지원",
+    "inq.p4s": "임직원 핸즈온 교육 및 무손실 업데이트 관리",
+    "inq.boxKicker": "DEDICATED CONSULTATION · TIRIPS INC.",
+    "inq.boxTitle": "맞춤형 구축 · 사내 로컬 LLM 도입 별도 문의",
+    "inq.boxDesc": "아래 항목을 간단히 선택·입력하신 뒤 <strong>이메일로 바로 보내기</strong> 또는 <strong>문의 양식 복사</strong> 버튼을 눌러 전달해 주시면, 주식회사 티립스 전담 엔지니어가 검토 후 회신드립니다.",
+    "inq.orgLabel": "전담 운영",
+    "inq.mailLabel": "직접 문의 이메일",
+    "inq.scopeLabel": "지원 범위",
+    "inq.scopeVal": "개인 맞춤 세팅 · 기업 전용 구축 · 사내 로컬 LLM · 임직원 교육",
+    "inq.fType": "문의 유형",
+    "inq.opt3": "기업 사내 로컬 LLM 체계적 구축 (GPU/폐쇄망)",
+    "inq.opt2": "기업 맞춤형 오피스 · MCP 업무 시스템 구축",
+    "inq.opt1": "개인 · 전문가 맞춤형 AI 워크벤치 세팅",
+    "inq.opt4": "기관 · 기업 임직원 로컬 AI 실무 교육",
+    "inq.fOrg": "성함 / 소속 기업·기관명",
+    "inq.phOrg": "예: 홍길동 / (주)OO테크 R&D팀",
+    "inq.fSize": "예상 사용자 수 / 보유 PC·GPU 환경",
+    "inq.phSize": "예: 30명 · 사내 GPU 서버 1대 도입 검토",
+    "inq.fNote": "구축 희망 업무 · 서류 양식 · 보안 요구사항",
+    "inq.phNote": "예: 한글/엑셀 보고서 자동화 및 외부 유출 없는 사내 로컬 LLM 구축 상담을 요청합니다.",
+    "inq.btnEmail": "✉️ 이메일로 바로 문의 보내기",
+    "inq.btnCopy": "📋 문의 양식 복사하기",
+    "inq.copied": "✓ 문의 양식이 클립보드에 복사되었습니다! 이메일(luke4399@gmail.com)에 바로 붙여넣어 보내세요.",
+    "inq.opened": "✓ 메일 앱이 열렸습니다. 웹메일을 쓰시는 경우 [문의 양식 복사하기]를 눌러 luke4399@gmail.com 으로 보내주세요.",
     "footer.copy": "Copyright © 2026 TIRIPS Inc. (주식회사 티립스). All Rights Reserved. Closed-Source Official Binary Distribution."
   },
   en: {
@@ -157,6 +206,7 @@ const I18N = {
     "nav.economics": "ROI",
     "nav.mcp3d": "MCP & 3D",
     "nav.download": "Download",
+    "nav.inquiry": "Enterprise",
     "nav.getApp": "v0.9.4",
     "theme.toDark": "Dark Theme",
     "theme.toLight": "White Theme",
@@ -291,6 +341,54 @@ const I18N = {
     "dl.btnLin": "Download Linux x64",
     "dl.allReleases": "View Official GitHub Releases & SHA256SUMS.txt ↗",
     "dl.githubGuide": "View English GitHub Guide ↗",
+    "sec7.kicker": "07 · CUSTOM SYSTEM & ENTERPRISE LOCAL LLM",
+    "sec7.title": "Custom Deployment & Systematic On-Premise Local LLM Consulting",
+    "sec7.sub": "Beyond our ready-to-run binary, we offer dedicated consulting to build <strong>tailored AI workbenches for individuals and enterprises</strong> and design <strong>systematic on-premise Local LLM infrastructure</strong> matched to your security policies, document templates, and GPU hardware.",
+    "inq.t1Title": "Personal & Expert Custom Workbench",
+    "inq.t1Desc": "1-on-1 setup for researchers, consultants, and solo founders — integrating your recurring Word/Excel/PPT/HWPX templates, custom harnesses, and secure mobile remote access.",
+    "inq.t1b1": "Hardware-tuned local GGUF model optimization for laptops & workstations",
+    "inq.t1b2": "1-shot batch automation tailored to your personal document templates",
+    "inq.t1b3": "End-to-end Tailscale & Telegram mobile workflow configuration",
+    "inq.t2Title": "Enterprise Office & MCP Integration",
+    "inq.t2Desc": "Integrate Hanareum with your organization's official approval templates, CAD/PCB/3D/scientific tools, and internal repositories with centralized security governance.",
+    "inq.t2b1": "Custom harnesses preserving 100% of corporate PPTX/XLSX/DOCX/HWPX forms",
+    "inq.t2b2": "Dedicated MCP bridges for CAD, Blender 3D, and internal databases",
+    "inq.t2b3": "Google SSO Enterprise Gateway, double PII Shield & SHA-256 audit logs",
+    "inq.t3Title": "Systematic Enterprise Local LLM Infrastructure",
+    "inq.t3Desc": "Built for air-gapped and security-first organizations demanding 0% external data egress — from GPU server sizing to model quantization and hands-on team rollout.",
+    "inq.t3b1": "Workload/security tier assessment & GPU server architecture (vLLM/SGLang/Ollama)",
+    "inq.t3b2": "Model selection, quantization & context tuning (EXAONE, Qwen, DeepSeek, Llama)",
+    "inq.t3b3": "Hands-on 1-Day or enterprise-wide Local AI Agent adoption workshops",
+    "inq.p1": "Discovery & Intake",
+    "inq.p1s": "Audit templates, security tiers & PC/GPU specs",
+    "inq.p2": "Architecture Design",
+    "inq.p2s": "3-tier routing, Local LLM cluster & proposal",
+    "inq.p3": "Custom Build & PoC",
+    "inq.p3s": "Dedicated harnesses, MCP bridges & file QA",
+    "inq.p4": "Training & Operations",
+    "inq.p4s": "Hands-on staff training & lossless updates",
+    "inq.boxKicker": "DEDICATED CONSULTATION · TIRIPS INC.",
+    "inq.boxTitle": "Request Custom Build or Enterprise Local LLM Consultation",
+    "inq.boxDesc": "Select your track and briefly describe your environment below, then click <strong>Send Inquiry via Email</strong> or <strong>Copy Structured Brief</strong> — our TIRIPS engineering team will respond directly.",
+    "inq.orgLabel": "Engineering Team",
+    "inq.mailLabel": "Direct Contact Email",
+    "inq.scopeLabel": "Engagement Scope",
+    "inq.scopeVal": "Personal Custom Setup · Enterprise Integration · On-Prem Local LLM · Team Training",
+    "inq.fType": "Inquiry Track",
+    "inq.opt3": "Systematic Enterprise Local LLM Infrastructure (GPU / Air-Gapped)",
+    "inq.opt2": "Enterprise Custom Office & MCP Workflow Integration",
+    "inq.opt1": "Personal / Expert Custom AI Workbench Setup",
+    "inq.opt4": "Corporate Hands-On Local AI Agent Training",
+    "inq.fOrg": "Your Name / Organization",
+    "inq.phOrg": "e.g. Jane Doe / Acme R&D Engineering",
+    "inq.fSize": "Estimated Users / PC & GPU Environment",
+    "inq.phSize": "e.g. 30 staff · Planning 1 on-prem GPU server",
+    "inq.fNote": "Target Workflows, Document Templates & Security Requirements",
+    "inq.phNote": "e.g. Looking for automated Excel/Word reporting and a systematic zero-egress Local LLM deployment.",
+    "inq.btnEmail": "✉️ Send Inquiry via Email",
+    "inq.btnCopy": "📋 Copy Structured Brief",
+    "inq.copied": "✓ Inquiry brief copied! Paste directly into your email to luke4399@gmail.com.",
+    "inq.opened": "✓ Email client opened. If using webmail, click [Copy Structured Brief] and email luke4399@gmail.com.",
     "footer.copy": "Copyright © 2026 TIRIPS Inc. All Rights Reserved. Closed-Source Official Binary Distribution."
   },
   es: {
@@ -303,6 +401,7 @@ const I18N = {
     "nav.economics": "ROI",
     "nav.mcp3d": "MCP y 3D",
     "nav.download": "Descargar",
+    "nav.inquiry": "Empresas",
     "nav.getApp": "v0.9.4",
     "theme.toDark": "Tema Oscuro",
     "theme.toLight": "Tema Claro",
@@ -437,6 +536,54 @@ const I18N = {
     "dl.btnLin": "Descargar Linux x64",
     "dl.allReleases": "Ver Notas de Versión y SHA256SUMS.txt ↗",
     "dl.githubGuide": "Ver Guía en Español en GitHub ↗",
+    "sec7.kicker": "07 · SISTEMA A MEDIDA Y LLM LOCAL EMPRESARIAL",
+    "sec7.title": "Implementación a Medida e Infraestructura Sistemática de LLM Local",
+    "sec7.sub": "Además del binario estándar, ofrecemos consultoría dedicada para construir <strong>entornos de IA a medida para profesionales y empresas</strong> y desplegar <strong>infraestructuras sistemáticas de LLM local</strong> adaptadas a tu seguridad y hardware.",
+    "inq.t1Title": "Estación Personalizada para Profesionales",
+    "inq.t1Desc": "Configuración 1 a 1 con tus plantillas Office habituales, arneses de conocimiento propios y acceso móvil remoto vía Tailscale y Telegram.",
+    "inq.t1b1": "Optimización de modelos GGUF locales según tu PC/portátil",
+    "inq.t1b2": "Automatización por lotes para tus formularios e informes frecuentes",
+    "inq.t1b3": "Flujo remoto seguro desde smartphone con Tailscale y Telegram",
+    "inq.t2Title": "Integración Empresarial de Oficina y MCP",
+    "inq.t2Desc": "Conecta Hanareum con tus plantillas corporativas, herramientas CAD/3D/científicas y servidores internos con gobernanza centralizada.",
+    "inq.t2b1": "Arneses a medida que conservan el 100% de tus plantillas corporativas",
+    "inq.t2b2": "Puentes MCP dedicados para CAD, Blender 3D y bases de datos internas",
+    "inq.t2b3": "Pasarela Google SSO, doble escudo PII y auditoría SHA-256",
+    "inq.t3Title": "Despliegue Sistemático de LLM Local On-Premise",
+    "inq.t3Desc": "Para empresas que exigen 0% de fuga de datos: diseño de servidores GPU, selección y cuantización de modelos y capacitación del equipo.",
+    "inq.t3b1": "Diseño de clúster GPU interno (vLLM / SGLang / Ollama) por niveles de seguridad",
+    "inq.t3b2": "Selección y ajuste de EXAONE, Qwen, DeepSeek y Llama sin nube",
+    "inq.t3b3": "Talleres prácticos de adopción de IA local para todo el personal",
+    "inq.p1": "Diagnóstico Inicial",
+    "inq.p1s": "Plantillas, seguridad y hardware PC/GPU",
+    "inq.p2": "Diseño de Arquitectura",
+    "inq.p2s": "Enrutamiento en 3 niveles y propuesta LLM local",
+    "inq.p3": "Construcción y PoC",
+    "inq.p3s": "Arneses dedicados, MCP y validación real",
+    "inq.p4": "Capacitación y Soporte",
+    "inq.p4s": "Formación práctica y operación continua",
+    "inq.boxKicker": "CONSULTA DEDICADA · TIRIPS INC.",
+    "inq.boxTitle": "Solicitar Proyecto a Medida o Infraestructura LLM Local",
+    "inq.boxDesc": "Completa los datos abajo y pulsa <strong>Enviar Consulta por Correo</strong> o <strong>Copiar Resumen</strong> para enviarlo a nuestro equipo de ingeniería de TIRIPS.",
+    "inq.orgLabel": "Equipo Dedicado",
+    "inq.mailLabel": "Correo Directo",
+    "inq.scopeLabel": "Alcance",
+    "inq.scopeVal": "Configuración Personal · Integración Corporativa · LLM Local · Formación",
+    "inq.fType": "Tipo de Consulta",
+    "inq.opt3": "Infraestructura Sistemática de LLM Local Empresarial (GPU / Red Aislada)",
+    "inq.opt2": "Integración Empresarial de Oficina y MCP a Medida",
+    "inq.opt1": "Configuración Personalizada para Profesionales",
+    "inq.opt4": "Formación Práctica de IA Local para Equipos",
+    "inq.fOrg": "Nombre / Empresa u Organización",
+    "inq.phOrg": "Ej.: Carlos Ruiz / Ingeniería Tech",
+    "inq.fSize": "Usuarios Estimados / Entorno PC y GPU",
+    "inq.phSize": "Ej.: 30 usuarios · Evaluando servidor GPU interno",
+    "inq.fNote": "Flujos de Trabajo, Plantillas y Requisitos de Seguridad",
+    "inq.phNote": "Ej.: Buscamos automatizar informes y desplegar LLM local sin salida a la nube.",
+    "inq.btnEmail": "✉️ Enviar Consulta por Correo",
+    "inq.btnCopy": "📋 Copiar Resumen de Consulta",
+    "inq.copied": "✓ Resumen copiado. Pégalo en tu correo dirigido a luke4399@gmail.com.",
+    "inq.opened": "✓ Cliente de correo abierto. Si usas webmail, copia el resumen y envíalo a luke4399@gmail.com.",
     "footer.copy": "Copyright © 2026 TIRIPS Inc. Todos los derechos reservados. Distribución oficial de binarios cerrados."
   },
   ru: {
@@ -449,6 +596,7 @@ const I18N = {
     "nav.economics": "ROI",
     "nav.mcp3d": "MCP и 3D",
     "nav.download": "Скачать",
+    "nav.inquiry": "Внедрение",
     "nav.getApp": "v0.9.4",
     "theme.toDark": "Тёмная тема",
     "theme.toLight": "Светлая тема",
@@ -583,6 +731,54 @@ const I18N = {
     "dl.btnLin": "Скачать Linux x64",
     "dl.allReleases": "Открыть релизы GitHub и SHA256SUMS.txt ↗",
     "dl.githubGuide": "Открыть русское руководство на GitHub ↗",
+    "sec7.kicker": "07 · ИНДИВИДУАЛЬНОЕ ВНЕДРЕНИЕ И ЛОКАЛЬНЫЕ LLM",
+    "sec7.title": "Индивидуальная настройка и системное развёртывание локальных LLM",
+    "sec7.sub": "Помимо готового дистрибутива, мы принимаем отдельные заявки на <strong>создание систем под задачи частных специалистов и компаний</strong>, а также на <strong>системное построение корпоративной инфраструктуры локальных LLM</strong>.",
+    "inq.t1Title": "Персональная ИИ-станция под специалиста",
+    "inq.t1Desc": "Индивидуальная настройка под ваши шаблоны Office, отраслевые харнесы и удалённое управление со смартфона через Tailscale и Telegram.",
+    "inq.t1b1": "Подбор и оптимизация локальных GGUF-моделей под ваш ПК/ноутбук",
+    "inq.t1b2": "Пакетная автоматизация регулярных отчётов и бланков",
+    "inq.t1b3": "Безопасный удалённый доступ со смартфона в поездках",
+    "inq.t2Title": "Корпоративная интеграция офиса и MCP",
+    "inq.t2Desc": "Интеграция Hanareum с корпоративными бланками, САПР/PCB/3D-ПО и внутренними базами данных с единым контролем доступа.",
+    "inq.t2b1": "Специализированные харнесы для 100% сохранности корпоративных форм",
+    "inq.t2b2": "Кастомные MCP-мосты для САПР, Blender 3D и внутренних систем",
+    "inq.t2b3": "Шлюз Google SSO, двойная маскировка PII и журнал аудита SHA-256",
+    "inq.t3Title": "Системная инфраструктура локальных LLM в компании",
+    "inq.t3Desc": "Для организаций с требованием 0% утечки данных: от подбора GPU-серверов и кластера до квантизации моделей и обучения сотрудников.",
+    "inq.t3b1": "Аудит задач и проектирование GPU-сервера (vLLM / SGLang / Ollama)",
+    "inq.t3b2": "Подбор, квантизация и настройка контекста EXAONE, Qwen, DeepSeek",
+    "inq.t3b3": "Практическое обучение сотрудников работе с локальным ИИ-агентом",
+    "inq.p1": "Аудит и заявка",
+    "inq.p1s": "Анализ форм, безопасности и ПК/GPU",
+    "inq.p2": "Архитектура и расчёт",
+    "inq.p2s": "3-уровневая схема и спецификация LLM",
+    "inq.p3": "Внедрение и PoC",
+    "inq.p3s": "Харнесы, MCP и проверка на реальных файлах",
+    "inq.p4": "Обучение и поддержка",
+    "inq.p4s": "Практикум команды и обновления без потерь",
+    "inq.boxKicker": "ИНДИВИДУАЛЬНАЯ КОНСУЛЬТАЦИЯ · TIRIPS INC.",
+    "inq.boxTitle": "Отдельная заявка на внедрение и локальные LLM",
+    "inq.boxDesc": "Укажите параметры ниже и нажмите <strong>Отправить по Email</strong> или <strong>Скопировать заявку</strong> — инженеры TIRIPS свяжутся с вами напрямую.",
+    "inq.orgLabel": "Команда внедрения",
+    "inq.mailLabel": "Прямой Email",
+    "inq.scopeLabel": "Направления",
+    "inq.scopeVal": "Персональная настройка · Корп. внедрение · Локальные LLM · Обучение",
+    "inq.fType": "Тип запроса",
+    "inq.opt3": "Системное построение локальных LLM в компании (GPU / Закрытый контур)",
+    "inq.opt2": "Корпоративная интеграция офиса и MCP под ключ",
+    "inq.opt1": "Персональная настройка ИИ-станции под специалиста",
+    "inq.opt4": "Корпоративное практическое обучение работе с ИИ",
+    "inq.fOrg": "Имя / Компания или организация",
+    "inq.phOrg": "Напр.: Иван Петров / ООО Техно R&D",
+    "inq.fSize": "Количество пользователей / Парк ПК и GPU",
+    "inq.phSize": "Напр.: 30 сотрудников · Планируем локальный GPU-сервер",
+    "inq.fNote": "Целевые процессы, шаблоны документов и требования безопасности",
+    "inq.phNote": "Напр.: Нужна автоматизация отчётов и закрытый контур локальных LLM.",
+    "inq.btnEmail": "✉️ Отправить заявку по Email",
+    "inq.btnCopy": "📋 Скопировать текст заявки",
+    "inq.copied": "✓ Текст заявки скопирован! Отправьте его на luke4399@gmail.com.",
+    "inq.opened": "✓ Почтовый клиент открыт. Для веб-почты скопируйте текст и отправьте на luke4399@gmail.com.",
     "footer.copy": "Copyright © 2026 TIRIPS Inc. Все права защищены. Официальное распространение закрытых бинарных сборок."
   }
 };
@@ -918,13 +1114,16 @@ function applyTranslations() {
   document.documentElement.lang = state.lang;
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
-    if (key === "hero.title" || key === "sec0.title" || key === "sec0.sub") {
+    if (key === "hero.title" || key === "sec0.title" || key === "sec0.sub" || key === "sec7.sub" || key === "inq.boxDesc") {
       el.innerHTML = t(key);
     } else if (key === "theme.toDark" || key === "theme.toLight") {
       el.textContent = state.siteTheme === "light" ? t("theme.toDark") : t("theme.toLight");
     } else {
       el.textContent = t(key);
     }
+  });
+  document.querySelectorAll("[data-i18n-ph]").forEach((el) => {
+    el.setAttribute("placeholder", t(el.getAttribute("data-i18n-ph")));
   });
 
   // Update Hero Screenshot to active language & mode
@@ -935,7 +1134,7 @@ function applyTranslations() {
 
   // Update GitHub README link to match active language
   const readmeLink = document.getElementById("readmeLangLink");
-  readmeLink.href = `https://github.com/minho-source/hanareum-releases/blob/main/${I18N[state.lang].readme}`;
+  readmeLink.href = `https://github.com/minho-source/hanareum-ai/blob/main/${I18N[state.lang].readme}`;
 
   // Update Blender caption
   document.getElementById("blenderActiveCap").textContent = t(BLENDER_IMAGES[state.blenderIdx].capKey);
@@ -1152,6 +1351,59 @@ lightbox.addEventListener("click", (e) => {
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeLightbox();
 });
+
+// Enterprise & Local LLM Inquiry Form Helpers
+function buildInquiryText() {
+  const typeSel = document.getElementById("inqType");
+  const trackText = typeSel && typeSel.selectedIndex >= 0 ? typeSel.options[typeSel.selectedIndex].text : "";
+  const org = (document.getElementById("inqOrg")?.value || "").trim() || "-";
+  const size = (document.getElementById("inqSize")?.value || "").trim() || "-";
+  const note = (document.getElementById("inqNote")?.value || "").trim() || "-";
+  return {
+    subject: `[TIRIPS Hanareum Inquiry] ${trackText}`,
+    body: [
+      `[TIRIPS Hanareum Custom / Local LLM Inquiry]`,
+      `- Track: ${trackText}`,
+      `- Name / Organization: ${org}`,
+      `- Team Size / Hardware: ${size}`,
+      `- Requirements:\n${note}`,
+      ``,
+      `Sent from: https://minho-source.github.io/hanareum-ai/#enterprise-inquiry`
+    ].join("\n")
+  };
+}
+
+const inquiryForm = document.getElementById("inquiryForm");
+if (inquiryForm) {
+  inquiryForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const { subject, body } = buildInquiryText();
+    const mailto = `mailto:luke4399@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = mailto;
+    const st = document.getElementById("inquiryStatus");
+    if (st) st.textContent = t("inq.opened");
+  });
+}
+
+const copyInquiryBtn = document.getElementById("copyInquiryBtn");
+if (copyInquiryBtn) {
+  copyInquiryBtn.addEventListener("click", async () => {
+    const { subject, body } = buildInquiryText();
+    const fullText = `To: luke4399@gmail.com\nSubject: ${subject}\n\n${body}`;
+    try {
+      await navigator.clipboard.writeText(fullText);
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = fullText;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+    }
+    const st = document.getElementById("inquiryStatus");
+    if (st) st.textContent = t("inq.copied");
+  });
+}
 
 // Init from URL query (?lang=en&theme=dark) if present
 (function init() {
