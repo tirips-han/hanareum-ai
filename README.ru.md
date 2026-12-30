@@ -11,14 +11,14 @@
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-111111?style=for-the-badge)](./README.ru.md)
 
 [![Официальный сайт](https://img.shields.io/badge/🌐_Официальный_промо--сайт-Светлая_и_Тёмная_темы-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/)
-[![Скачать v0.9.4](https://img.shields.io/badge/📦_Скачать_v0.9.4-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
+[![Скачать v0.9.5](https://img.shields.io/badge/📦_Скачать_v0.9.5-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
 
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/ru/home_dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/ru/home_light.webp">
-  <img alt="Главная панель TIRIPS Hanareum v0.9.4 на русском языке" src="./docs/screenshots/ru/home_light.webp" width="100%">
+  <img alt="Главная панель TIRIPS Hanareum v0.9.5 на русском языке" src="./docs/screenshots/ru/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ Русскоязычный интерфейс автоматически подстраивается под светлую или тёмную тему GitHub. Ниже — полная галерея обеих тем.</sub>
@@ -27,7 +27,7 @@
 
 ---
 
-## 📌 Что такое TIRIPS Hanareum (v0.9.4)?
+## 📌 Что такое TIRIPS Hanareum (v0.9.5)?
 
 **TIRIPS Hanareum Platform** — сверхлёгкий **локальный ИИ-агент и офисно-инженерная студия на чистом Rust** от компании **TIRIPS Inc.**
 
@@ -40,6 +40,9 @@
 ## 🧠 Почему TIRIPS Hanareum? — ИИ-дружественная архитектура управления
 
 Обычные ИИ-инструменты лишь прикрепляют чат поверх программ для людей, ломая корпоративные шаблоны и срывая клики. **Hanareum изначально спроектирован как среда, максимально удобная для точной работы ИИ-агента**: карты координат таблиц (`compact_table_map`), точечное редактирование с однострочным `Before→After` Diff и автооткатом, **94 типизированных Rust MCP-инструмента с визуальной самопроверкой (`image_inspect`)**, сжатие контекста на **60–75%** и **6 уровней защиты от галлюцинаций (L0–L5 + G1–G5)**.
+
+- 🌐 **Веб-поиск на локальной модели Qwen 2B · 4 браузера · Gmail через Telegram**: Обычные 2B-модели не справляются с огромным HTML и JSON-вызовами браузера, но внутренний Rust-харнесс Hanareum обеспечивает серверный поиск без браузера (`fetch_only`), нативное управление **Chrome, Firefox (BiDi), Edge и Brave** (сжатие DOM до 80 нумерованных элементов) и проверку/отправку **Gmail через авторизованный профиль Chrome по команде из Telegram** (с 6-значным OTP-спариванием и шлюзом подтверждения).
+- 🛡️ **8-уровневая корпоративная защита ([`SECURITY.md`](./SECURITY.md))**: Блокировка самоповышения прав ИИ, системное криптохранилище (DPAPI / Keychain / AES-256-GCM), 6-значный удалённый PIN, Nonce-CSP песочница, защита от SSRF с привязкой DNS и проверка обновлений по **SHA-256 + Ed25519**.
 
 ---
 
@@ -151,13 +154,13 @@
 
 ## 📦 4. Установка и запуск за 60 секунд
 
-👉 **[Скачать официальные бинарники v0.9.4](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Открыть официальный промо-сайт](https://tirips-han.github.io/hanareum-ai/)**
+👉 **[Скачать официальные бинарники v0.9.5](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Открыть официальный промо-сайт](https://tirips-han.github.io/hanareum-ai/)**
 
 | Операционная система | Архив для скачивания | Запуск и подключение |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.4-Windows-x64.zip` | 1. Распакуйте ZIP<br>2. Запустите `hanareum.exe`<br>3. Откройте `http://127.0.0.1:1900` |
-| **macOS Universal (M1–M4 и Intel)** | `TIRIPS-Hanareum-v0.9.4-macOS-Universal.tar.gz` | 1. Распакуйте архив<br>2. Запустите `Start_Hanareum_macOS.command`<br>3. Откройте `http://127.0.0.1:1900` |
-| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz`<br>2. Выполните `./start_hanareum.sh`<br>3. Откройте `http://127.0.0.1:1900` |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.5-Windows-x64.zip` | 1. Распакуйте ZIP<br>2. Запустите `hanareum.exe`<br>3. Откройте `http://127.0.0.1:1900` |
+| **macOS Universal (M1–M4 и Intel)** | `TIRIPS-Hanareum-v0.9.5-macOS-Universal.tar.gz` | 1. Распакуйте архив<br>2. Запустите `Start_Hanareum_macOS.command`<br>3. Откройте `http://127.0.0.1:1900` |
+| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz`<br>2. Выполните `./start_hanareum.sh`<br>3. Откройте `http://127.0.0.1:1900` |
 
 - **Индивидуальная настройка и системное построение локальных LLM для бизнеса**:
   - Принимаем отдельные заявки на адаптацию под шаблоны и процессы специалистов/компаний, а также системное развёртывание локальных LLM на корпоративных GPU-серверах (vLLM/SGLang/Ollama).

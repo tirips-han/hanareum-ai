@@ -11,14 +11,15 @@
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
 
 [![공식 홍보 사이트](https://img.shields.io/badge/🌐_공식_홍보_웹사이트_바로가기-화이트·블랙_테마_체험-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/)
-[![최신 릴리즈 다운로드](https://img.shields.io/badge/📦_v0.9.4_실행파일_다운로드-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
+[![최신 릴리즈 다운로드](https://img.shields.io/badge/📦_v0.9.5_실행파일_다운로드-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
+[![보안 아키텍처](https://img.shields.io/badge/🛡️_8계층_보안_검증-Ed25519_·_DPAPI_·_SECURITY.md-1D4ED8?style=for-the-badge)](./SECURITY.md)
 
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/ko/home_dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/ko/home_light.webp">
-  <img alt="TIRIPS 한아름 v0.9.4 한국어 메인 대시보드" src="./docs/screenshots/ko/home_light.webp" width="100%">
+  <img alt="TIRIPS 한아름 v0.9.5 한국어 메인 대시보드" src="./docs/screenshots/ko/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ GitHub 화면 테마(다크/라이트)에 맞춰 한국어 메인 대시보드가 자동 전환됩니다. 아래에서 화이트·블랙 전체 화면을 모두 비교해 보세요.</sub>
@@ -27,7 +28,7 @@
 
 ---
 
-## 📌 한눈에 보는 TIRIPS 한아름 (v0.9.4)
+## 📌 한눈에 보는 TIRIPS 한아름 (v0.9.5)
 
 **TIRIPS Hanareum Platform(한아름)**은 주식회사 티립스(TIRIPS Inc.)가 순수 **Rust**로 개발한 **올인원 로컬 AI 에이전트 · 4대 오피스 스튜디오 · 공학(CAD/PCB/FEM/Blender 3D) · 기업 보안 자동화 플랫폼**입니다.
 
@@ -48,6 +49,16 @@
 | **환각·오염 차단** | 0회 실행 허위 완료, 빈 차트·`TODO`/`0000` 잔존 | **6계층 런타임 게이트(L0~L5) + G1~G5 문서 검열**이 완료 직전 자동 차단·자가 수리 |
 | **장기 작업·소형 LLM** | 스텝 누적 시 컨텍스트 초과, 2B~8B JSON 도구 오류 | **3-케이스 하네스 스코핑 + 슬라이딩 압축(토큰 60~75%↓) + 제로-GPU 번역 브리지(성공률 3배↑)** |
 | **개입 & 실행 투명성** | 중단·재시작만 가능, 실제 실행 모델 불투명 | **중단 없는 `Steer`/`Followup` 실시간 개입 + `strict_model_lock` + `[MODEL:]`·도구 영수증 상시 표기** |
+
+---
+
+## 🌐 초경량 로컬 2B Qwen 인터넷 검색 · 4대 브라우저 · 텔레그램→Gmail 원격 하네스
+
+일반적인 **2B(20억 파라미터) 초경량 로컬 LLM**은 수만 줄의 웹페이지 HTML/DOM을 읽는 순간 컨텍스트가 폭발하거나 복잡한 JSON 브라우저 도구 호출에 실패해 실시간 웹 검색·브라우저 제어가 사실상 불가능했습니다. **한아름은 모델 크기에 의존하는 대신, 순수 Rust 내부 하네스가 무거운 웹 파싱과 브라우저 프로토콜을 대신 처리해 노트북 2B Qwen 모델로도 실시간 인터넷 검색과 로그인 브라우저 업무를 완수**합니다.
+
+- **① 순수 Rust 백엔드 무브라우저 검색 브라우징 (`fetch_only`)**: 브라우저 창을 띄우지 않고도 Rust 엔진이 검색·본문 추출·광고/스크립트 제거 후 핵심 마크다운만 요약 전달하며, DNS 피닝 SSRF 방어(`net_guard`)로 내부망 접근을 원천 차단합니다.
+- **② 4대 브라우저 네이티브 양방향 연동**: **Google Chrome · Mozilla Firefox(WebDriver BiDi) · Microsoft Edge · Brave**를 네이티브 CDP/BiDi 프로토콜로 제어하고, 방대한 웹 DOM을 **상위 80개 번호 매김 클릭/입력 요소 지도**로 초압축 + **제로-GPU 번역·JSON 자동 복구 브리지**로 2B 모델의 조작 정확도를 극대화합니다.
+- **③ 로그인된 Chrome Google 계정 연동 · 텔레그램 원격 Gmail 확인 & 발송**: 내 PC의 **Chrome 전용 프로필에 Google(Gmail) 계정을 로그인해 두면** 별도 API 발급이나 비밀번호 노출 없이 세션을 재사용합니다. 외부에서 **6자리 일회용 보안 코드로 페어링된 텔레그램**으로 *"새로 온 거래처 메일 요약해 줘"*, *"김 팀장님께 견적 회신 메일 초안 보내 줘"*라고 지시하면 메일 조회부터 발송 직전 **외부 전송 승인 게이트** 확인까지 안전하게 수행합니다.
 
 ---
 
@@ -229,17 +240,17 @@
 
 ## 📦 5. 운영체제별 60초 설치 및 실행 방법
 
-👉 **[공식 최신 v0.9.4 실행파일 다운로드](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 공식 홍보 사이트 열기](https://tirips-han.github.io/hanareum-ai/)**
+👉 **[공식 최신 v0.9.5 실행파일 다운로드](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 공식 홍보 사이트 열기](https://tirips-han.github.io/hanareum-ai/)**
 
 | 운영체제 (OS) | 다운로드 파일명 | 실행 및 접속 방법 |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.4-Windows-x64.zip` | 1. 압축 해제<br>2. `hanareum.exe` (또는 `한아름_시작하기_자동권한.bat`) 더블클릭<br>3. 브라우저에서 `http://127.0.0.1:1900` 자동 열기 |
-| **macOS Universal (M1–M4 · Intel)** | `TIRIPS-Hanareum-v0.9.4-macOS-Universal.tar.gz` | 1. 압축 해제<br>2. `Start_Hanareum_macOS.command` 더블클릭 (또는 `./hanareum`)<br>3. 브라우저에서 `http://127.0.0.1:1900` 열기 |
-| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz`<br>2. `./start_hanareum.sh` 실행<br>3. 브라우저에서 `http://127.0.0.1:1900` 열기 |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.5-Windows-x64.zip` | 1. 압축 해제<br>2. `hanareum.exe` (또는 `한아름_시작하기_자동권한.bat`) 더블클릭<br>3. 브라우저에서 `http://127.0.0.1:1900` 자동 열기 |
+| **macOS Universal (M1–M4 · Intel)** | `TIRIPS-Hanareum-v0.9.5-macOS-Universal.tar.gz` | 1. 압축 해제<br>2. `Start_Hanareum_macOS.command` 더블클릭 (또는 `./hanareum`)<br>3. 브라우저에서 `http://127.0.0.1:1900` 열기 |
+| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz`<br>2. `./start_hanareum.sh` 실행<br>3. 브라우저에서 `http://127.0.0.1:1900` 열기 |
 
-> 💡 **무손실 자동 업데이트 & 백그라운드 안전성**:
+> 💡 **무손실 자동 업데이트 & 8계층 엔터프라이즈 보안 아키텍처 ([`SECURITY.md`](./SECURITY.md))**:
 > - 브라우저 탭을 실수로 닫아도 진행 중인 AI 작업은 멈추지 않습니다. 완전 종료는 좌측 하단 **`⏻ 에이전트 서버 종료`**를 눌러주세요.
-> - 신버전이 나오면 기존 설정·API 키·작업 폴더를 100% 유지한 채 앱 내 **`업데이트 센터`**에서 SHA-256 검증 후 1클릭 자동 교체됩니다.
+> - **v0.9.5 8계층 보안 강화**: ① AI 자가 권한 상승 원천 차단 & 34종 난독화 쉘 승인 게이트, ② OS 암호화 금고(Windows DPAPI · macOS Keychain · Linux AES-256-GCM), ③ 최소 권한 표준 사용자 실행 & 원격 6자리 PIN / 메신저 6자리 일회용 OTP 페어링, ④ Nonce-CSP 문서 샌드박스 & DNS 피닝 SSRF 방어, ⑤ **SHA-256 + Ed25519 전자서명 Fail-Closed 자동 업데이트** 및 CycloneDX SBOM 공개 검증을 기본 탑재했습니다.
 
 ---
 

@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TIRIPS Hanareum — 로컬 AI 에이전트 · 4대 오피스 자동화 · 94 MCP 플랫폼</title>
-  <meta name="description" content="단일 순수 Rust 실행파일로 한/글·Word·Excel·PowerPoint 서류 작업부터 로컬 LLM, 94종 MCP 공학·Blender 3D 렌더링, 스마트폰 원격 제어까지 자동화하는 TIRIPS 한아름 플랫폼 v0.9.4" />
+  <meta name="description" content="단일 순수 Rust 실행파일로 한/글·Word·Excel·PowerPoint 서류 작업부터 초경량 2B Qwen 인터넷 검색·브라우저·텔레그램 Gmail 제어, 94종 MCP 공학·Blender 3D 렌더링까지 자동화하는 TIRIPS 한아름 플랫폼 v0.9.5" />
   <link rel="icon" href="./assets/favicon.ico" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="preload" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" /></noscript>
-  <link rel="stylesheet" href="./styles.css?v=20261231b" />
+  <link rel="stylesheet" href="./styles.css?v=20261231c" />
 </head>
 <body>
   <!-- Sticky Editorial Header -->
@@ -20,12 +20,13 @@
         <img class="brand-logo logo-for-dark" src="./assets/tirips-logo-light.png" alt="TIRIPS Logo" />
         <div class="brand-text">
           <span class="brand-name">TIRIPS HANAREUM</span>
-          <span class="brand-sub" data-i18n="brand.sub">LOCAL AI AGENT · v0.9.4</span>
+          <span class="brand-sub" data-i18n="brand.sub">LOCAL AI AGENT · v0.9.5</span>
         </div>
       </a>
 
       <nav class="main-nav" aria-label="Primary">
         <a href="#ai-native" data-i18n="nav.ainative">AI 친화 구조</a>
+        <a href="#qwen2b-browser" data-i18n="nav.qwen2b">2B 검색·브라우저</a>
         <a href="#office" data-i18n="nav.office">서류 자동화</a>
         <a href="#themes" data-i18n="nav.themes">화이트·블랙 UI</a>
         <a href="#mcp3d" data-i18n="nav.mcp3d">MCP·3D</a>
@@ -44,7 +45,7 @@
           <span class="theme-icon" id="themeIcon">◐</span>
           <span id="themeLabel" data-i18n="theme.toDark">블랙 테마</span>
         </button>
-        <a class="btn btn-primary btn-sm header-dl" href="#download" data-i18n="nav.getApp">v0.9.4 다운로드</a>
+        <a class="btn btn-primary btn-sm header-dl" href="#download" data-i18n="nav.getApp">v0.9.5 다운로드</a>
       </div>
     </div>
   </header>
@@ -61,8 +62,8 @@
               Python·Node.js·Docker 설치 없이 순수 Rust 실행파일 하나로 한/글(.hwpx)·Word·Excel·PowerPoint 양식을 깨뜨리지 않고 자동 작성하고, 75종 로컬 LLM과 94종 MCP 공학 도구를 통합 제어합니다.
             </p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#download" data-i18n="hero.ctaPrimary">v0.9.4 무료 다운로드 (Win · macOS · Linux)</a>
-              <a class="btn btn-outline" href="#ai-native" data-i18n="hero.ctaSecondary">AI 친화적 차별성 보기</a>
+              <a class="btn btn-primary" href="#download" data-i18n="hero.ctaPrimary">v0.9.5 무료 다운로드 (Win · macOS · Linux)</a>
+              <a class="btn btn-outline" href="#qwen2b-browser" data-i18n="hero.ctaSecondary">2B 브라우저 하네스 · AI 차별성 보기</a>
             </div>
             <div class="hero-meta">
               <span data-i18n="hero.meta1">단일 실행파일 · 60초 실행</span>
@@ -206,8 +207,83 @@
       </div>
     </section>
 
+    <!-- 01.5 · LOCAL 2B QWEN WEB SEARCH · 4-BROWSER ENGINE & TELEGRAM-TO-GMAIL HARNESS -->
+    <section id="qwen2b-browser" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker" data-i18n="q2b.kicker">02 · LOCAL 2B QWEN · WEB SEARCH, 4-BROWSER &amp; TELEGRAM GMAIL HARNESS</div>
+          <h2 class="section-title" data-i18n="q2b.title">기존 2B 초경량 모델로는 불가능했던 브라우저 검색과 메일 제어 —<br/>한아름 전용 하네스가 가능하게 만들었습니다</h2>
+          <p class="section-sub" data-i18n="q2b.sub">
+            일반적인 로컬 2B 모델(Qwen 2B 등)은 수만 토큰짜리 웹페이지 DOM이 들어오면 즉시 컨텍스트가 폭발하고 JSON 도구 호출이 깨져 웹 브라우징이 사실상 불가능합니다. 한아름은 <strong>순수 Rust 백엔드 검색 엔진, 4대 브라우저 프로토콜 브리지, 80요소 번호 압축 스냅샷, 로그인된 크롬 Gmail-텔레그램 연동 하네스</strong>를 내부에 구축해 일반 노트북의 무료 2B 로컬 모델로도 실시간 인터넷 조사와 메일 수·발신을 완수합니다.
+          </p>
+        </div>
+
+        <!-- Before vs Hanareum 2B Breakthrough Split -->
+        <div class="qwen-contrast">
+          <div class="qwen-panel">
+            <span class="badge-mono" data-i18n="q2b.oldBadge">기존 일반 로컬 2B 모델의 한계</span>
+            <h3 data-i18n="q2b.oldTitle">왜 기존 환경에서는 2B 모델로 브라우저 검색이 불가능했나?</h3>
+            <ul class="qwen-list">
+              <li data-i18n="q2b.old1">원본 HTML/DOM(30,000~100,000 토큰) 유입 즉시 컨텍스트 초과 및 무한 반복 폭주</li>
+              <li data-i18n="q2b.old2">복잡한 중첩 JSON 브라우저 제어 스키마 및 한국어 지시에서 도구 호출(Tool Call) 연속 실패</li>
+              <li data-i18n="q2b.old3">매번 로그인·캡차에 막히거나 무거운 헤드리스 브라우저가 저사양 PC RAM을 잠식</li>
+            </ul>
+          </div>
+
+          <div class="qwen-panel qwen-panel-strong">
+            <span class="badge-mono" data-i18n="q2b.newBadge">TIRIPS HANAREUM · 2B BROWSER HARNESS</span>
+            <h3 data-i18n="q2b.newTitle">한아름이 초경량 2B Qwen으로 실시간 검색·메일 자동화를 구현한 비결</h3>
+            <ul class="qwen-list">
+              <li data-i18n="q2b.new1"><strong>내장 백엔드 제로-브라우저 검색 (RAM 0%):</strong> API 키나 브라우저 기동 없이 Rust 엔진이 Naver·Yahoo·Bing·DuckDuckGo를 직접 검색·정제해 핵심 본문과 실제 링크만 2B 모델에 공급</li>
+              <li data-i18n="q2b.new2"><strong>80개 번호 매김 DOM 압축 + 제로-GPU 번역 브리지:</strong> 복잡한 웹 화면을 <code>#1 ~ #80</code> 번호표 요소로 초경량 압축해 2B 모델이 번호 하나만 지정해 오차 없이 클릭·입력</li>
+              <li data-i18n="q2b.new3"><strong>크롬 구글 로그인 유지 + 텔레그램 원격 Gmail 확인·발송:</strong> 한아름 전용 크롬에 구글 아이디를 1회 로그인해 두면 외출 중 텔레그램 지시만으로 받은편지함 요약부터 답장 작성·승인 발송까지 즉시 수행</li>
+            </ul>
+            <div class="browser-pill-strip">
+              <span class="browser-chip">Google Chrome (CDP)</span>
+              <span class="browser-chip">Mozilla Firefox (WebDriver BiDi · 초경량)</span>
+              <span class="browser-chip">Microsoft Edge (CDP)</span>
+              <span class="browser-chip">Brave Browser (CDP)</span>
+              <span class="browser-chip" data-i18n="q2b.chipRust">Rust Backend Search (fetch_only · 0 MB)</span>
+              <span class="browser-chip" data-i18n="q2b.chipTg">Telegram → Gmail / Naver Mail</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Technical Pillars of the 2B Web & Mail Harness -->
+        <div class="arch-grid">
+          <article class="arch-card">
+            <div class="arch-num">2B·01</div>
+            <h3 data-i18n="q2b.c1Title">순수 Rust 내부 백엔드 검색 브라우징</h3>
+            <p class="arch-code">fetch_only · Naver / Yahoo / Bing / DDG · DNS-Pinned SSRF Guard</p>
+            <p data-i18n="q2b.c1Desc">유료 검색 API 키가 없어도 한아름 Rust 백엔드가 직접 다중 검색엔진과 웹 문서를 초고속 수집·노이즈 제거하여 2B 모델의 짧은 컨텍스트 안에서도 정확한 최신 정보 요약과 출처 링크 표기를 보장합니다.</p>
+          </article>
+
+          <article class="arch-card">
+            <div class="arch-num">2B·02</div>
+            <h3 data-i18n="q2b.c2Title">Chrome · Firefox · Edge · Brave 4대 브라우저 지원</h3>
+            <p class="arch-code">CDP + W3C WebDriver BiDi · Isolated Profile · ≥0.1s Human Pacing</p>
+            <p data-i18n="q2b.c2Desc">기본 Chrome·Edge·Brave(CDP)는 물론 저사양 노트북을 위한 초경량 Firefox(WebDriver BiDi)까지 엔진별 독립 프로필로 제어하며, 최소 0.1초 이상의 자연스러운 사람 속도 페이싱으로 봇 차단을 예방합니다.</p>
+          </article>
+
+          <article class="arch-card">
+            <div class="arch-num">2B·03</div>
+            <h3 data-i18n="q2b.c3Title">구글 로그인 크롬 연동 Gmail 확인 &amp; 발송</h3>
+            <p class="arch-code">Persistent Chrome Profile · OS DPAPI Vault · Send Approval Gate</p>
+            <p data-i18n="q2b.c3Desc">전용 크롬 창에 구글이나 네이버 계정을 한 번 로그인해 두면 AI에 비밀번호를 절대 노출하지 않은 채 메일함을 직접 열어 중요 메일을 분류·요약하고, 최종 [보내기] 직전 사용자 승인 게이트로 안전하게 발송합니다.</p>
+          </article>
+
+          <article class="arch-card">
+            <div class="arch-num">2B·04</div>
+            <h3 data-i18n="q2b.c4Title">스마트폰 텔레그램으로 원격 메일·검색 지시</h3>
+            <p class="arch-code">6-Digit OTP Pairing · Telegram Inline Approval · Live Sync</p>
+            <p data-i18n="q2b.c4Desc">6자리 보안 페어링된 텔레그램 봇에 “오늘 온 중요 Gmail 요약해 줘” 또는 “김 팀장님께 회의 자료 회신 메일 보내줘”라고 보내면 사내 PC의 한아름과 크롬이 즉시 실행 후 결과를 텔레그램으로 보고합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- 02 · EFFORTLESS DOCUMENT AUTOMATION (MULTI-THEME OFFICE SHOWCASE) -->
-    <section id="office" class="section">
+    <section id="office" class="section section-alt">
       <div class="container">
         <div class="section-head">
           <div class="kicker" data-i18n="sec1.kicker">01 · EFFORTLESS DOCUMENT AUTOMATION</div>
@@ -458,53 +534,54 @@
     <section id="download" class="section">
       <div class="container">
         <div class="section-head">
-          <div class="kicker" data-i18n="sec5.kicker">05 · 60-SECOND INSTALLATION · v0.9.4</div>
+          <div class="kicker" data-i18n="sec5.kicker">06 · 60-SECOND INSTALLATION · v0.9.5 SECURITY HARDENED</div>
           <h2 class="section-title" data-i18n="sec5.title">압축 해제 후 더블클릭 — 60초 만에 바로 시작하세요</h2>
           <p class="section-sub" data-i18n="sec5.sub">
-            모든 실행파일은 GitHub Actions 클린 환경에서 자동 빌드되며 SHA-256 해시 검증을 제공합니다. 한 번 설치하면 이후 신버전은 앱 내 업데이트 센터에서 1클릭 자동 교체됩니다.
+            모든 실행파일은 GitHub Actions 클린 환경에서 자동 빌드되며 <strong>SHA-256 해시 + Ed25519 공개키 전자서명(SHA256SUMS.txt.sig) + CycloneDX SBOM</strong>으로 무결성이 검증됩니다. 앱 내 업데이트 센터에서 서명 검증 후 1클릭 무손실 교체됩니다.
           </p>
         </div>
 
         <div class="dl-grid">
           <article class="dl-card">
             <div class="dl-os">WINDOWS 10 / 11 (x64)</div>
-            <h3>TIRIPS Hanareum v0.9.4</h3>
-            <p class="dl-file">TIRIPS-Hanareum-v0.9.4-Windows-x64.zip</p>
+            <h3>TIRIPS Hanareum v0.9.5</h3>
+            <p class="dl-file">TIRIPS-Hanareum-v0.9.5-Windows-x64.zip</p>
             <ul class="dl-steps">
-              <li data-i18n="dl.win1">Static CRT 단일 실행파일 (DLL 설치 불필요)</li>
-              <li data-i18n="dl.win2">압축 해제 후 hanareum.exe 더블클릭</li>
-              <li data-i18n="dl.win3">브라우저 http://127.0.0.1:1900 자동 연결</li>
+              <li data-i18n="dl.win1">Static CRT 단일 실행파일 · Win32 DPAPI 금고 내장</li>
+              <li data-i18n="dl.win2">압축 해제 후 hanareum.exe 더블클릭 (최소권한 안전 실행)</li>
+              <li data-i18n="dl.win3">브라우저 http://127.0.0.1:1900 자동 보안 세션 연결</li>
             </ul>
-            <a class="btn btn-primary btn-block" href="https://github.com/tirips-han/hanareum-ai/releases/download/v0.9.4/TIRIPS-Hanareum-v0.9.4-Windows-x64.zip" data-i18n="dl.btnWin">Windows x64 다운로드</a>
+            <a class="btn btn-primary btn-block" href="https://github.com/tirips-han/hanareum-ai/releases/download/v0.9.5/TIRIPS-Hanareum-v0.9.5-Windows-x64.zip" data-i18n="dl.btnWin">Windows x64 다운로드</a>
           </article>
 
           <article class="dl-card">
             <div class="dl-os">macOS UNIVERSAL (M1–M4 · INTEL)</div>
-            <h3>TIRIPS Hanareum v0.9.4</h3>
-            <p class="dl-file">TIRIPS-Hanareum-v0.9.4-macOS-Universal.tar.gz</p>
+            <h3>TIRIPS Hanareum v0.9.5</h3>
+            <p class="dl-file">TIRIPS-Hanareum-v0.9.5-macOS-Universal.tar.gz</p>
             <ul class="dl-steps">
-              <li data-i18n="dl.mac1">Apple Silicon + Intel 통합 유니버설 바이너리</li>
+              <li data-i18n="dl.mac1">Apple Silicon + Intel 통합 유니버설 · Keychain 금고 연동</li>
               <li data-i18n="dl.mac2">압축 해제 후 Start_Hanareum_macOS.command 실행</li>
-              <li data-i18n="dl.mac3">앱 내 OS 권한 상승 센터 1클릭 지원</li>
+              <li data-i18n="dl.mac3">Ed25519 서명 검증 1클릭 업데이트 지원</li>
             </ul>
-            <a class="btn btn-primary btn-block" href="https://github.com/tirips-han/hanareum-ai/releases/download/v0.9.4/TIRIPS-Hanareum-v0.9.4-macOS-Universal.tar.gz" data-i18n="dl.btnMac">macOS Universal 다운로드</a>
+            <a class="btn btn-primary btn-block" href="https://github.com/tirips-han/hanareum-ai/releases/download/v0.9.5/TIRIPS-Hanareum-v0.9.5-macOS-Universal.tar.gz" data-i18n="dl.btnMac">macOS Universal 다운로드</a>
           </article>
 
           <article class="dl-card">
             <div class="dl-os">LINUX (UBUNTU 22.04+ · x64)</div>
-            <h3>TIRIPS Hanareum v0.9.4</h3>
-            <p class="dl-file">TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz</p>
+            <h3>TIRIPS Hanareum v0.9.5</h3>
+            <p class="dl-file">TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz</p>
             <ul class="dl-steps">
-              <li data-i18n="dl.lin1">Ubuntu 22.04+ glibc 호환 네이티브 바이너리</li>
+              <li data-i18n="dl.lin1">Ubuntu 22.04+ 네이티브 · Secret Service / AES-256-GCM 금고</li>
               <li data-i18n="dl.lin2">tar -xzf 압축 해제 후 ./start_hanareum.sh 실행</li>
-              <li data-i18n="dl.lin3">사내 서버 enterprise-gateway 모드 동일 지원</li>
+              <li data-i18n="dl.lin3">격리형 enterprise-gateway 보안 프록시 모드 내장</li>
             </ul>
-            <a class="btn btn-primary btn-block" href="https://github.com/tirips-han/hanareum-ai/releases/download/v0.9.4/TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz" data-i18n="dl.btnLin">Linux x64 다운로드</a>
+            <a class="btn btn-primary btn-block" href="https://github.com/tirips-han/hanareum-ai/releases/download/v0.9.5/TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz" data-i18n="dl.btnLin">Linux x64 다운로드</a>
           </article>
         </div>
 
         <div class="dl-links-row">
-          <a class="btn btn-outline" href="https://github.com/tirips-han/hanareum-ai/releases/latest" target="_blank" rel="noopener" data-i18n="dl.allReleases">GitHub 공식 릴리즈 노트 &amp; SHA256SUMS.txt 보기 ↗</a>
+          <a class="btn btn-outline" href="https://github.com/tirips-han/hanareum-ai/releases/latest" target="_blank" rel="noopener" data-i18n="dl.allReleases">GitHub 공식 릴리즈 · Ed25519 서명 &amp; SBOM 보기 ↗</a>
+          <a class="btn btn-outline" href="https://github.com/tirips-han/hanareum-ai/blob/main/SECURITY.md" target="_blank" rel="noopener" data-i18n="dl.secPolicy">8계층 보안 아키텍처 (SECURITY.md) ↗</a>
           <a class="btn btn-outline" id="readmeLangLink" href="https://github.com/tirips-han/hanareum-ai/blob/main/README.md" target="_blank" rel="noopener" data-i18n="dl.githubGuide">GitHub 다국어 상세 가이드 보기 ↗</a>
         </div>
       </div>
@@ -640,6 +717,7 @@
       </div>
       <div class="footer-links">
         <a href="https://github.com/tirips-han/hanareum-ai" target="_blank" rel="noopener">GitHub (hanareum-ai)</a>
+        <a href="https://github.com/tirips-han/hanareum-ai/blob/main/SECURITY.md" target="_blank" rel="noopener">Security</a>
         <a href="https://github.com/tirips-han/hanareum-ai/blob/main/LICENSE.txt" target="_blank" rel="noopener">License</a>
         <a href="#enterprise-inquiry" data-i18n="nav.inquiry">구축 문의</a>
         <a href="mailto:minho@tiripstec.com">minho@tiripstec.com</a>
@@ -656,6 +734,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=20261231b"></script>
+  <script src="./app.js?v=20261231c"></script>
 </body>
 </html>

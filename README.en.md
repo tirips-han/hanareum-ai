@@ -11,14 +11,15 @@
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
 
 [![Official Showcase Site](https://img.shields.io/badge/🌐_Interactive_Showcase_Website-Light_&_Dark_Themes-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/)
-[![Download Latest](https://img.shields.io/badge/📦_Download_v0.9.4-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
+[![Download Latest](https://img.shields.io/badge/📦_Download_v0.9.5-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
+[![Security Architecture](https://img.shields.io/badge/🛡️_8--Layer_Hardened-Ed25519_·_DPAPI_·_SECURITY.md-1D4ED8?style=for-the-badge)](./SECURITY.md)
 
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/en/home_dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/en/home_light.webp">
-  <img alt="TIRIPS Hanareum v0.9.4 English Dashboard" src="./docs/screenshots/en/home_light.webp" width="100%">
+  <img alt="TIRIPS Hanareum v0.9.5 English Dashboard" src="./docs/screenshots/en/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ Adaptive English hero dashboard — switches automatically with GitHub Dark/Light mode. Explore the full Light & Dark comparison gallery below.</sub>
@@ -27,7 +28,7 @@
 
 ---
 
-## 📌 What is TIRIPS Hanareum (v0.9.4)?
+## 📌 What is TIRIPS Hanareum (v0.9.5)?
 
 **TIRIPS Hanareum Platform** is an ultra-lightweight **pure-Rust local AI agent workbench** developed by **TIRIPS Inc.**
 
@@ -48,6 +49,16 @@ Most AI tools merely bolt a chat box onto human software, leading to broken Offi
 | **Quality & Hallucinations** | Claims “Done” with 0 tool calls; leaves blank charts or `TODO`s | **6-layer runtime gates (L0–L5) + G1–G5 document audits** block & self-repair defects before completion |
 | **Long Runs & Small LLMs** | Context overflow on long jobs; tiny local LLMs fail JSON tool schemas | **3-case harness scoping + sliding compaction (-60–75% tokens) + Zero-GPU translation bridge (3×+ accuracy for 2B–8B)** |
 | **Mid-Run Control & Trust** | Cancel-and-restart only; opaque behind-the-scenes model routing | **Non-blocking `Steer`/`Followup` steering + `strict_model_lock` + live `[MODEL:]` & tool receipts** |
+
+---
+
+## 🌐 Local 2B Qwen Web Search · 4-Browser Engine · Telegram-to-Gmail Harness
+
+Ordinary **2B-parameter local LLMs** immediately collapse on live web tasks — raw HTML floods their tiny context window and complex browser JSON tool calls break down. **Hanareum solves this at the systems layer**: our pure-Rust internal harness handles heavy web parsing, DOM distillation, and JSON tool coercion so even a lightweight **2B Qwen model** running offline on a standard laptop can browse the live web and drive authenticated browser workflows.
+
+- **① Pure-Rust Zero-Browser Backend Search (`fetch_only`)**: Searches the live web, strips ads/scripts, and distills clean Markdown in milliseconds without opening a browser window — guarded by DNS-pinned SSRF protection (`net_guard`).
+- **② Native 4-Browser Control (Chrome · Firefox · Edge · Brave)**: Drives **Google Chrome, Mozilla Firefox (WebDriver BiDi), Microsoft Edge, and Brave**, compacting sprawling pages into an **80-element numbered interactive map** paired with our **Zero-GPU Translation & JSON Coercion Bridge**.
+- **③ Logged-In Chrome Gmail via 6-Digit Paired Telegram**: Stay signed in to your Google account in Chrome's dedicated profile — no fragile OAuth setup or exposed passwords. Message your **6-digit OTP-paired Telegram bot** from anywhere to check unread Gmail threads, summarize attachments, and draft/send replies protected by an explicit **Outward-Action Approval Gate**.
 
 ---
 
@@ -228,15 +239,15 @@ Beyond documents, Hanareum orchestrates **FreeCAD 1.1 + CalculiX FEM**, **KiCad 
 
 ## 📦 5. 60-Second Multi-OS Installation
 
-👉 **[Download Official v0.9.4 Binaries](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Open Official Showcase Website](https://tirips-han.github.io/hanareum-ai/)**
+👉 **[Download Official v0.9.5 Binaries](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Open Official Showcase Website](https://tirips-han.github.io/hanareum-ai/)**
 
 | Operating System | Archive File | Quick Start |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.4-Windows-x64.zip` | 1. Extract ZIP<br>2. Double-click `hanareum.exe`<br>3. Open `http://127.0.0.1:1900` |
-| **macOS Universal (M1–M4 & Intel)** | `TIRIPS-Hanareum-v0.9.4-macOS-Universal.tar.gz` | 1. Extract `.tar.gz` (run `xattr -dr com.apple.quarantine .` if needed)<br>2. Double-click `Start_Hanareum_macOS.command`<br>3. Open `http://127.0.0.1:1900` |
-| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.4-Linux-x64.tar.gz`<br>2. Run `./start_hanareum.sh`<br>3. Open `http://127.0.0.1:1900` |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.5-Windows-x64.zip` | 1. Extract ZIP<br>2. Double-click `hanareum.exe`<br>3. Open `http://127.0.0.1:1900` |
+| **macOS Universal (M1–M4 & Intel)** | `TIRIPS-Hanareum-v0.9.5-macOS-Universal.tar.gz` | 1. Extract `.tar.gz` (run `xattr -dr com.apple.quarantine .` if needed)<br>2. Double-click `Start_Hanareum_macOS.command`<br>3. Open `http://127.0.0.1:1900` |
+| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.5-Linux-x64.tar.gz`<br>2. Run `./start_hanareum.sh`<br>3. Open `http://127.0.0.1:1900` |
 
-> 💡 **Lossless 1-Click Auto-Updater & Background Safety**: Closing your browser tab never interrupts running AI jobs. Use **`⏻ Shut Down Agent Server`** at the bottom-left to exit cleanly, and verify binary hashes against `SHA256SUMS.txt`.
+> 💡 **8-Layer Enterprise Security & Ed25519 Signed Auto-Updater ([`SECURITY.md`](./SECURITY.md))**: Closing your browser tab never interrupts running AI jobs (`⏻ Shut Down Agent Server` exits cleanly). `v0.9.5` enforces AI self-escalation blocking, OS Encrypted Secret Vault (Windows DPAPI / macOS Keychain / Linux AES-256-GCM), least-privilege standard-user startup, 6-digit Remote PIN & Telegram/WhatsApp OTP pairing, Nonce-CSP document sandboxing, DNS-pinned SSRF defense, CycloneDX SBOMs, and Fail-Closed **SHA-256 + Ed25519** release signature verification.
 
 ---
 
