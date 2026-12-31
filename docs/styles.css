@@ -351,14 +351,14 @@ a {
    00 · Dopamine Hero Copy + Immediate Blender 3D Photorealistic Cinema Stage
    ========================================================================== */
 .hero-section {
-  padding-top: 44px;
+  padding-top: 34px;
   border-bottom: 1px solid var(--border);
   background: radial-gradient(1100px 420px at 50% 0%, color-mix(in srgb, var(--surface-2) 78%, transparent), transparent 72%);
 }
 
 .hero-copy-center {
-  max-width: 960px;
-  margin: 0 auto 30px;
+  max-width: 1080px;
+  margin: 0 auto 24px;
   text-align: center;
 }
 
@@ -406,10 +406,10 @@ a {
 }
 
 .hero-title {
-  margin: 0 0 16px;
-  font-size: clamp(1.85rem, 3.8vw, 3.15rem);
+  margin: 0 0 14px;
+  font-size: clamp(1.8rem, 3.35vw, 2.75rem);
   font-weight: 900;
-  line-height: 1.18;
+  line-height: 1.2;
   letter-spacing: -0.032em;
   word-break: keep-all;
 }
@@ -477,6 +477,8 @@ a {
 /* Hero Cinema Blender 3D Stage (Directly Underneath Opening Text Copy!) */
 .hero-cinema-stage {
   margin: 0 auto 48px;
+  min-width: 0;
+  max-width: 100%;
   border: 1.5px solid var(--border-strong);
   border-radius: 8px;
   overflow: hidden;
@@ -628,6 +630,9 @@ a {
 
 .hero-dual-cinema .hero-cinema-stage {
   margin-bottom: 0;
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
   display: flex;
   flex-direction: column;
 }
@@ -665,6 +670,9 @@ a {
   padding: 10px 12px;
   background: #0b0d12;
   margin-top: auto;
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
 }
 
 .cinema-live-tag-office {
@@ -703,6 +711,10 @@ a {
   gap: 18px;
   align-items: center;
   box-shadow: var(--shadow);
+}
+
+.local-llm-1click-banner > * {
+  min-width: 0;
 }
 
 .local-llm-1click-left h3 {
@@ -2441,7 +2453,7 @@ a {
   .qwen-flow-steps,
   .hero-ui-preview-row,
   .pipeline-trio {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .process-strip,
   .slides-grid {
@@ -2449,6 +2461,9 @@ a {
   }
   .cinema-filmstrip {
     display: flex;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
@@ -2457,7 +2472,7 @@ a {
     display: none;
   }
   .b-thumb {
-    flex: 0 0 136px;
+    flex: 0 0 112px;
   }
 }
 
@@ -2520,6 +2535,14 @@ a {
   .hero-actions .btn {
     width: 100%;
   }
+  .btn-hero-main {
+    padding: 13px 14px;
+    font-size: clamp(0.83rem, 3.6vw, 0.94rem);
+  }
+  .btn-hero-sub {
+    padding: 12px 14px;
+    font-size: clamp(0.82rem, 3.5vw, 0.92rem);
+  }
   .speed-ticker {
     padding: 8px 12px;
     font-size: 0.76rem;
@@ -2528,8 +2551,22 @@ a {
   .cinema-topbar {
     padding: 10px 12px;
   }
-  .cinema-prompt {
-    font-size: 0.76rem;
+  .cinema-badge-group {
+    width: 100%;
+  }
+  .cinema-live-tag {
+    white-space: normal;
+    line-height: 1.3;
+  }
+  .hero-dual-cinema .cinema-prompt {
+    flex-basis: 100%;
+    font-size: 0.75rem;
+    -webkit-line-clamp: 2;
+  }
+  .hero-dual-cinema .cinema-caption-bar {
+    min-height: auto;
+    font-size: 0.77rem;
+    line-height: 1.45;
   }
   .cinema-hud-overlay {
     top: 8px;
@@ -2563,7 +2600,7 @@ a {
   .slides-grid,
   .os-ram-strip,
   .kpi-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .kpi-item {
     border-right: 0;
