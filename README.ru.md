@@ -2,23 +2,23 @@
 
 # TIRIPS Hanareum Platform (Ханарым)
 
-**Локальный ИИ-агент на чистом Rust · Автоматизация 4 офисных форматов · 94 встроенных MCP-инструмента для САПР и 3D**
-*Windows · macOS Universal (Apple Silicon и Intel) · Linux — один исполняемый файл без Python и Node.js*
+**Сверхлёгкий нативный локальный ИИ-агент · Офлайн 4-Office студия · 94 встроенных MCP-инструмента для САПР и 3D**
+*Windows · macOS Universal (Apple Silicon и Intel) · Linux x64 · Raspberry Pi (ARM64) — без Python, Node.js и Docker*
 
 [![한국어](https://img.shields.io/badge/🇰🇷_한국어-README.md-44546A?style=for-the-badge)](./README.md)
 [![English](https://img.shields.io/badge/🇺🇸_English-README.en.md-44546A?style=for-the-badge)](./README.en.md)
 [![Español](https://img.shields.io/badge/🇪🇸_Español-README.es.md-44546A?style=for-the-badge)](./README.es.md)
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-111111?style=for-the-badge)](./README.ru.md)
 
-[![Официальный сайт](https://img.shields.io/badge/🌐_Официальный_промо--сайт-Светлая_и_Тёмная_темы-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/)
-[![Скачать v0.9.6](https://img.shields.io/badge/📦_Скачать_v0.9.6-Win_·_macOS_·_Linux-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
+[![Официальный сайт](https://img.shields.io/badge/🌐_Официальный_промо--сайт-Светлая_и_Тёмная_темы-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/?lang=ru)
+[![Скачать v0.9.8](https://img.shields.io/badge/📦_Скачать_v0.9.8-Win_·_macOS_·_Linux_·_RPi-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
 
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/ru/home_dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/ru/home_light.webp">
-  <img alt="Главная панель TIRIPS Hanareum v0.9.6 на русском языке" src="./docs/screenshots/ru/home_light.webp" width="100%">
+  <img alt="Главная панель TIRIPS Hanareum v0.9.8 на русском языке" src="./docs/screenshots/ru/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ Русскоязычный интерфейс автоматически подстраивается под светлую или тёмную тему GitHub. Ниже — полная галерея обеих тем.</sub>
@@ -27,28 +27,30 @@
 
 ---
 
-## 📌 Что такое TIRIPS Hanareum (v0.9.6)?
+## 📌 Что такое TIRIPS Hanareum (v0.9.8)?
 
-**TIRIPS Hanareum Platform** — сверхлёгкий **локальный ИИ-агент и офисно-инженерная студия на чистом Rust** от компании **TIRIPS Inc.**
+**TIRIPS Hanareum Platform** — сверхлёгкий **локальный ИИ-агент и офисно-инженерная студия** с минимальным потреблением ОЗУ, разработанная компанией **TIRIPS Inc.** на базе собственной нативной архитектуры.
 
-Запустите **один портативный файл** (`http://127.0.0.1:1900`), чтобы без установки MS Office, Python или Docker создавать и редактировать **PowerPoint (`.pptx`), Excel (`.xlsx`), Word (`.docx`) и HWPX**, запускать **75 локальных офлайн-моделей GGUF**, управлять **94 встроенными MCP-инструментами** (FreeCAD 1.1, CalculiX FEM, KiCad 10, Blender 3D, LabPlot, VESTA) и контролировать рабочий ПК со смартфона через **Tailscale, Telegram и WhatsApp**.
+- **🍓 Настолько лёгкий, что работает даже на Raspberry Pi**: Занимает всего **~35–40 МБ ОЗУ в простое**, не требует Python, Node.js или Docker и нативно запускается на **Windows**, **macOS (Apple Silicon M1–M4 и Intel)**, **Linux x64** и **Raspberry Pi (ARM64)** в качестве круглосуточного ИИ- и Telegram-сервера.
+- **📄 100% офлайн 4-Office студия и векторный PDF**: Создавайте, точечно редактируйте и экспортируйте **PowerPoint (`.pptx`)**, **Excel (`.xlsx`)**, **Word (`.docx`)** и **HWP/HWPX** (включая многоколоночные статьи и формулы) прямо в векторный PDF без MS Office и интернета.
+- **🤖 Всё в одном исполняемом файле (`http://127.0.0.1:1900`)**: **75 локальных офлайн-моделей GGUF**, **94 встроенных MCP-инструмента** (FreeCAD 1.1, CalculiX FEM, KiCad 10, Blender 3D, LabPlot, VESTA) и удалённое управление со смартфона через **Tailscale, Telegram и WhatsApp**.
 
-> 🔒 **Официальный репозиторий закрытых бинарных релизов**: здесь публикуются только проверенные по SHA-256 исполняемые файлы, многоязычные руководства и промо-сайт без исходного кода ([`LICENSE.txt`](./LICENSE.txt)).
+> 🔒 **Официальный репозиторий закрытых бинарных релизов**: здесь публикуются только проверенные и подписанные **SHA-256 + Ed25519** исполняемые файлы, руководства и промо-сайт ([`LICENSE.txt`](./LICENSE.txt)).
 
 ---
 
 ## 🧠 Почему TIRIPS Hanareum? — ИИ-дружественная архитектура управления
 
-Обычные ИИ-инструменты лишь прикрепляют чат поверх программ для людей, ломая корпоративные шаблоны и срывая клики. **Hanareum изначально спроектирован как среда, максимально удобная для точной работы ИИ-агента**: карты координат таблиц (`compact_table_map`), точечное редактирование с однострочным `Before→After` Diff и автооткатом, **94 типизированных Rust MCP-инструмента с визуальной самопроверкой (`image_inspect`)**, сжатие контекста на **60–75%** и **6 уровней защиты от галлюцинаций (L0–L5 + G1–G5)**.
+Обычные ИИ-инструменты лишь прикрепляют чат поверх программ для людей, ломая корпоративные шаблоны и срывая клики. **Hanareum изначально спроектирован как среда, максимально удобная для точной работы ИИ-агента**: карты координат таблиц (`compact_table_map`), точечное редактирование с однострочным `Before→After` Diff и автооткатом, **94 типизированных встроенных MCP-инструмента с визуальной самопроверкой (`image_inspect`)**, сжатие контекста на **60–75%** и **6 уровней защиты от галлюцинаций (L0–L5 + G1–G5)**.
 
-- 🌐 **Веб-поиск на локальной модели Qwen 2B · 4 браузера · Gmail через Telegram**: Обычные 2B-модели не справляются с огромным HTML и JSON-вызовами браузера, но внутренний Rust-харнесс Hanareum обеспечивает серверный поиск без браузера (`fetch_only`), нативное управление **Chrome, Firefox (BiDi), Edge и Brave** (сжатие DOM до 80 нумерованных элементов) и проверку/отправку **Gmail через авторизованный профиль Chrome по команде из Telegram** (с 6-значным OTP-спариванием и шлюзом подтверждения).
-- 🛡️ **8-уровневая корпоративная защита ([`SECURITY.md`](./SECURITY.md))**: Блокировка самоповышения прав ИИ, системное криптохранилище (DPAPI / Keychain / AES-256-GCM), 6-значный удалённый PIN, Nonce-CSP песочница, защита от SSRF с привязкой DNS и проверка обновлений по **SHA-256 + Ed25519**.
+- 🌐 **Веб-поиск на локальной модели Qwen 2B · 4 браузера · Gmail через Telegram**: Обычные 2B-модели не справляются с огромным HTML и JSON-вызовами браузера, но внутренний нативный харнесс Hanareum обеспечивает серверный поиск без браузера (`fetch_only`), нативное управление **Chrome, Firefox (BiDi), Edge и Brave** (сжатие DOM до 80 нумерованных элементов) и проверку/отправку **Gmail через авторизованный профиль Chrome по команде из Telegram**.
+- 🛡️ **8-уровневая корпоративная защита ([`SECURITY.md`](./SECURITY.md))**: Блокировка самоповышения прав ИИ, системное криптохранилище (DPAPI / AES-256-GCM), 6-значный удалённый PIN, Nonce-CSP песочница, защита от SSRF с привязкой DNS и проверка обновлений по **SHA-256 + Ed25519**.
 
 ---
 
 ## 📄 1. Лёгкая автоматизация документов — 4 офисных редактора + ИИ-помощник
 
-Создавайте презентации, финансовые таблицы с формулами, корпоративные отчёты Word и официальные бланки с полным сохранением верстки. Переключайте **светлую** и **тёмную** темы в 1 клик и редактируйте открытый документ напрямую через боковую панель **ИИ-помощника**.
+Создавайте презентации, финансовые таблицы с формулами, корпоративные отчёты Word и официальные бланки с полным сохранением верстки — **100% офлайн без MS Office**. Переключайте **светлую** и **тёмную** темы в 1 клик и редактируйте открытый документ напрямую через боковую панель **ИИ-помощника**.
 
 <table>
   <tr>
@@ -76,7 +78,7 @@
     <td><img src="./docs/screenshots/office/en_word_dark.webp" alt="Word Pro Тёмная тема" width="100%"/></td>
   </tr>
   <tr>
-    <th>☀️ Редактор HWPX — Светлая тема</th>
+    <th>☀️ Офлайн-редактор HWP/HWPX — Светлая тема</th>
     <th>✨ Встроенный ИИ-помощник редактирования документа</th>
   </tr>
   <tr>
@@ -152,16 +154,17 @@
 
 ---
 
-## 📦 4. Установка и запуск за 60 секунд
+## 📦 4. Установка за 3 секунды — Windows · macOS · Linux · Raspberry Pi
 
-👉 **[Скачать официальные бинарники v0.9.6](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Открыть официальный промо-сайт](https://tirips-han.github.io/hanareum-ai/)**
+👉 **[Скачать официальные бинарники v0.9.8](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Открыть официальный промо-сайт](https://tirips-han.github.io/hanareum-ai/?lang=ru)**
 
 | Операционная система | Архив для скачивания | Запуск и подключение |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.6-Windows-x64.zip` | 1. Распакуйте ZIP<br>2. Запустите `hanareum.exe`<br>3. Откройте `http://127.0.0.1:1900` |
-| **macOS Universal (M1–M4 и Intel)** | `TIRIPS-Hanareum-v0.9.6-macOS-Universal.tar.gz` | 1. Распакуйте архив<br>2. Запустите `Start_Hanareum_macOS.command`<br>3. Откройте `http://127.0.0.1:1900` |
-| **Linux (Ubuntu 22.04+ / x64)** | `TIRIPS-Hanareum-v0.9.6-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.6-Linux-x64.tar.gz`<br>2. Выполните `./start_hanareum.sh`<br>3. Откройте `http://127.0.0.1:1900` |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.8-Windows-x64.zip` | 1. Распакуйте ZIP<br>2. Запустите `hanareum.exe`<br>3. Откройте `http://127.0.0.1:1900` |
+| **macOS Universal (M1–M4 и Intel)** | `TIRIPS-Hanareum-v0.9.8-macOS-Universal.tar.gz` | 1. Распакуйте архив<br>2. Запустите `Start_Hanareum_macOS.command`<br>3. Откройте `http://127.0.0.1:1900` |
+| **Linux (Ubuntu / Debian · x64)** | `TIRIPS-Hanareum-v0.9.8-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.8-Linux-x64.tar.gz`<br>2. Выполните `./start_hanareum.sh`<br>3. Откройте `http://127.0.0.1:1900` |
+| **🍓 Raspberry Pi / Edge SBC (Linux ARM64)** | `TIRIPS-Hanareum-v0.9.8-Linux-ARM64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.8-Linux-ARM64.tar.gz`<br>2. `./start_hanareum.sh --host 0.0.0.0 --port 1900`<br>3. ~35–40 МБ ОЗУ в простое · Круглосуточный узел Pi 3/4/5 |
 
 - **Индивидуальная настройка и системное построение локальных LLM для бизнеса**:
-  - Принимаем отдельные заявки на адаптацию под шаблоны и процессы специалистов/компаний, а также системное развёртывание локальных LLM на корпоративных GPU-серверах (vLLM/SGLang/Ollama).
+  - Принимаем отдельные заявки на адаптацию под шаблоны и процессы специалистов/компаний, развёртывание узлов Raspberry Pi и системное построение локальных LLM на корпоративных GPU-серверах (vLLM/SGLang/Ollama).
   - 👉 **[Оставить заявку на внедрение](https://tirips-han.github.io/hanareum-ai/?lang=ru#enterprise-inquiry)** · `minho@tiripstec.com` · [`LICENSE.txt`](./LICENSE.txt)
