@@ -79,6 +79,7 @@ body {
 
 img {
   max-width: 100%;
+  height: auto;
   display: block;
 }
 
@@ -561,6 +562,7 @@ a {
 
 .cinema-viewport img {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 9;
   max-height: 620px;
   object-fit: cover;
@@ -2241,7 +2243,10 @@ a {
     display: flex;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
-    scrollbar-width: thin;
+    scrollbar-width: none;
+  }
+  .cinema-filmstrip::-webkit-scrollbar {
+    display: none;
   }
   .b-thumb {
     flex: 0 0 136px;
@@ -2250,43 +2255,43 @@ a {
 
 @media (max-width: 720px) {
   .container {
-    padding: 0 14px;
+    padding: 0 12px;
   }
   .header-inner {
-    min-height: 54px;
+    min-height: 52px;
     padding: 6px 0;
-    gap: 6px;
+    gap: 5px;
   }
   .header-dl {
     display: none;
   }
   .brand {
-    gap: 7px;
+    gap: 6px;
   }
   .brand-logo {
-    height: 21px;
+    height: 19px;
   }
   .brand-name {
-    font-size: 0.78rem;
-    letter-spacing: 0.03em;
+    font-size: 0.68rem;
+    letter-spacing: 0.02em;
   }
   .brand-sub {
     display: none;
   }
   .header-controls {
-    gap: 5px;
+    gap: 4px;
   }
   .lang-btn {
-    padding: 5px 6.5px;
-    font-size: 0.68rem;
+    padding: 5px 5.5px;
+    font-size: 0.66rem;
   }
   .theme-label-text {
     display: none;
   }
   .theme-btn {
-    padding: 5px 8px;
-    min-width: 32px;
-    height: 30px;
+    padding: 4px 7px;
+    min-width: 29px;
+    height: 28px;
   }
   .mobile-quick-nav {
     padding: 6px 12px;
