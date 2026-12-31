@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TIRIPS Hanareum — 라즈베리파이도 OK · 초저RAM 로컬 AI 에이전트 플랫폼</title>
-  <meta name="description" content="라즈베리파이(ARM64)·macOS·Linux·Windows 어디서나 유휴 RAM ~38MB로 가볍게 구동! 3초 무설치 원클릭으로 100% 오프라인 한/글·PDF·Word·Excel·PPT 자동화, 길거리뷰 Blender 3D 실사 렌더링, 초경량 2B 웹 검색·텔레그램 Gmail 제어까지 끝내는 TIRIPS 한아름" />
+  <title>TIRIPS Hanareum — 38.6MB 초경량 · 원클릭 실행 AI 워크스페이스 (3D 모델링·렌더링 · 한컴 HWP/HWPX · 4대 오피스)</title>
+  <meta name="description" content="단 38.6MB 초경량 올인원, 3초 무설치 압축해제, 더블클릭 0.3초 원클릭 실행! 3D 모델링→실사 렌더링부터 오프라인 한컴오피스(HWP·HWPX)·Word·Excel·PPT 편집, 원클릭 로컬 LLM 서류·웹검색·텔레그램 Gmail 자동화까지 완결하는 TIRIPS 한아름" />
   <link rel="icon" href="./assets/favicon.ico" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="preload" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" /></noscript>
   <link rel="preload" as="image" href="./screenshots/blender/render_01_aerial_hero.webp" type="image/webp" fetchpriority="high" />
-  <link rel="stylesheet" href="./styles.css?v=20261231j" />
+  <link rel="preload" as="image" href="./screenshots/office/hwp_v098_table_light.webp" type="image/webp" fetchpriority="high" />
+  <link rel="stylesheet" href="./styles.css?v=20261231k" />
 </head>
 <body>
   <!-- Sticky Responsive Editorial Header (Zero Mobile Overflow Guaranteed) -->
@@ -26,8 +27,8 @@
       </a>
 
       <nav class="main-nav" aria-label="Primary">
-        <a href="#ultralight" data-i18n="nav.ultralight">초경량·전OS</a>
-        <a href="#qwen2b-browser" data-i18n="nav.qwen2b">2B 검색·메일</a>
+        <a href="#ultralight" data-i18n="nav.ultralight">38MB·전OS</a>
+        <a href="#qwen2b-browser" data-i18n="nav.qwen2b">1클릭 로컬LLM</a>
         <a href="#office" data-i18n="nav.office">서류 자동화</a>
         <a href="#ai-native" data-i18n="nav.ainative">AI 친화 구조</a>
         <a href="#themes" data-i18n="nav.themes">화이트·블랙 UI</a>
@@ -52,9 +53,9 @@
 
     <!-- Mobile Quick-Jump Strip (Contained 100% Width, Touch-Swipeable, Zero Right Overflow) -->
     <div class="mobile-quick-nav" aria-label="Mobile quick navigation">
-      <a href="#ultralight" data-i18n="nav.ultralight">초경량·전OS</a>
-      <a href="#hero-blender-stage" data-i18n="nav.blender">Blender 3D</a>
-      <a href="#qwen2b-browser" data-i18n="nav.qwen2b">2B 검색·메일</a>
+      <a href="#ultralight" data-i18n="nav.ultralight">38MB·전OS</a>
+      <a href="#hero-blender-stage" data-i18n="nav.blender">3D·오피스</a>
+      <a href="#qwen2b-browser" data-i18n="nav.qwen2b">1클릭 로컬LLM</a>
       <a href="#office" data-i18n="nav.office">서류 자동화</a>
       <a href="#themes" data-i18n="nav.themes">화이트·블랙 UI</a>
       <a href="#download" data-i18n="nav.download">다운로드</a>
@@ -63,108 +64,161 @@
   </header>
 
   <main id="top">
-    <!-- 00 · DOPAMINE HERO SECTION: Opening Copy -> Immediate Blender 3D Photorealistic Stage Right Below -->
+    <!-- 00 · HERO SECTION: Ultra-Light 38.6MB & 1-Click Launch -> Dual Auto-Cycling 3D Modeling/Render + 4-Office (HWP/HWPX·Word·PPT·Excel) Showcase -->
     <section class="hero-section">
       <div class="container">
         <!-- Top Hero Copy Block -->
         <div class="hero-copy-center">
           <div class="hero-flash-pills">
-            <span class="flash-pill flash-pill-accent"><span class="pulse-dot"></span><span data-i18n="hero.pill1">🍓 라즈베리파이도 OK · Linux 유휴 RAM 25 MB</span></span>
-            <span class="flash-pill" data-i18n="hero.pill2">⚡ 3초 무설치 · 오프라인 한/글·PDF 내장</span>
-            <span class="flash-pill" data-i18n="hero.pill3">🖱️ 원클릭 0.3초 기동 · Win·macOS·Linux·RPi</span>
+            <span class="flash-pill flash-pill-accent"><span class="pulse-dot"></span><span data-i18n="hero.pill1">⚡ 단 38.6 MB 초경량 올인원 (기존 대비 99% 경량)</span></span>
+            <span class="flash-pill" data-i18n="hero.pill2">🖱️ 3초 무설치 압축해제 · 원클릭 0.3초 즉시 실행</span>
+            <span class="flash-pill" data-i18n="hero.pill3">📄 한컴 HWP/HWPX·4대 오피스 + 3D 실사 렌더링</span>
           </div>
 
-          <h1 class="hero-title" data-i18n="hero.title">라즈베리파이에서도 가볍게 돌아가는 초경량 로컬 AI —<br/>원클릭으로 서류·웹검색부터 3D 실사 렌더링까지</h1>
+          <h1 class="hero-title" data-i18n="hero.title">단 38.6 MB 초경량 · 원클릭 즉시 실행 —<br/>3D 모델링·렌더링부터 한컴오피스 HWP·HWPX 편집까지</h1>
 
           <p class="hero-desc" data-i18n="hero.desc">
-            수 기가바이트 설치도, Python·Node.js·Docker 세팅도 필요 없습니다. 유휴 RAM 약 38MB의 초저메모리 설계로 Windows·macOS·Linux는 물론 라즈베리파이(ARM64)까지 3초 만에 실행되며, 100% 오프라인 한/글·PDF·Word·Excel·PPT 편집부터 길거리뷰 Blender 3D 렌더링·초경량 2B 웹 검색·텔레그램 메일 제어까지 즉시 완수합니다.
+            수 기가바이트 설치도, Python·Node.js·Docker 세팅도 필요 없습니다. 가볍게 내려받아 더블클릭 한 번이면 0.3초 만에 실행되어 100% 오프라인 한컴오피스(HWP·HWPX)·Word·Excel·PPT 양식을 1픽셀도 깨지 않고 편집하고, 고성능 AI 연동으로 길거리뷰 기반 Blender 3D 모델링→실사 렌더링까지 내 PC에서 즉시 완수합니다.
           </p>
 
           <div class="hero-actions hero-actions-center">
             <a class="btn btn-primary btn-hero-main" href="#download">
-              <span data-i18n="hero.ctaPrimary">⚡ 초경량 무료 다운로드 (Win · macOS · Linux · Raspberry Pi)</span>
+              <span data-i18n="hero.ctaPrimary">⚡ 38.6 MB 초경량 무료 다운로드 (원클릭 실행)</span>
             </a>
-            <a class="btn btn-outline btn-hero-sub" href="#ultralight" data-i18n="hero.ctaSecondary">어떻게 라즈베리파이에서도 쾌적한가? ↓</a>
+            <a class="btn btn-outline btn-hero-sub" href="#ultralight" data-i18n="hero.ctaSecondary">왜 38.6 MB·원클릭이 가능한가? ↓</a>
           </div>
 
-          <!-- Measured Real-Time Speed Receipts -->
+          <!-- Measured Real-Time Speed Receipts (No Local-LLM + 3D conflation) -->
           <div class="speed-ticker" aria-label="Measured execution speeds">
             <span class="ticker-item"><strong data-i18n="hero.t1v">0.3초</strong> <span data-i18n="hero.t1l">원클릭 앱 기동</span></span>
             <span class="ticker-sep">·</span>
             <span class="ticker-item"><strong data-i18n="hero.t2v">0.047초</strong> <span data-i18n="hero.t2l">기존 엑셀·한글 외과적 수정</span></span>
             <span class="ticker-sep">·</span>
-            <span class="ticker-item"><strong data-i18n="hero.t3v">3.93초</strong> <span data-i18n="hero.t3l">무료 2B 로컬 모델 PBR 3D 렌더</span></span>
+            <span class="ticker-item"><strong data-i18n="hero.t3v">0.32초</strong> <span data-i18n="hero.t3l">6쪽 논문 HWP 오프라인 렌더링</span></span>
             <span class="ticker-sep">·</span>
-            <span class="ticker-item"><strong data-i18n="hero.t4v">63.4초</strong> <span data-i18n="hero.t4l">3D 단지 + BOM 엑셀 + 보고서 일괄 완성</span></span>
+            <span class="ticker-item"><strong data-i18n="hero.t4v">63.4초</strong> <span data-i18n="hero.t4l">클라우드 AI 3D 단지 + 보고서 일괄 완성</span></span>
           </div>
         </div>
 
-        <!-- IMMEDIATELY BELOW HERO TEXT: Cinematic Blender 3D Live Showcase & Before/After Stage -->
-        <div id="hero-blender-stage" class="hero-cinema-stage">
-          <div class="cinema-topbar">
-            <div class="cinema-badge-group">
-              <span class="cinema-live-tag"><span class="pulse-dot"></span><span data-i18n="cinema.liveTag">BLENDER 3D MCP · 실제 생성 결과물</span></span>
-              <span class="cinema-prompt" data-i18n="cinema.prompt">“길거리뷰 현장 사진을 3D 단지로 변환하고 전면 3MWh ESS 설비를 추가해 다각도 실사로 렌더링해 줘”</span>
+        <!-- DUAL AUTO-CYCLING HERO SHOWCASE: LEFT = 3D Modeling->Rendering | RIGHT = HWP/HWPX · Word · PPT · Excel Live Editing -->
+        <div class="hero-dual-cinema">
+          <!-- LEFT STAGE: Blender 3D Modeling -> Photorealistic Rendering (High-Performance API/Cloud AI) -->
+          <div id="hero-blender-stage" class="hero-cinema-stage">
+            <div class="cinema-topbar">
+              <div class="cinema-badge-group">
+                <span class="cinema-live-tag"><span class="pulse-dot"></span><span data-i18n="cinema.liveTag">3D 모델링 → 실사 렌더링 · 고성능 API 연동</span></span>
+                <span class="cinema-prompt" data-i18n="cinema.prompt">“길거리뷰 현장 사진을 3D 단지로 변환하고 전면 3MWh ESS 설비를 추가해 다각도 실사로 렌더링해 줘”</span>
+              </div>
+              <div class="cinema-actions">
+                <button type="button" id="cinemaBeforeAfterBtn" class="cinema-ctrl-btn" data-i18n="cinema.compareBtn">⇄ 원본 비교</button>
+                <button type="button" id="cinemaAutoBtn" class="cinema-ctrl-btn active" aria-pressed="true" data-i18n="cinema.autoOn">▶ 자동 전환</button>
+              </div>
             </div>
-            <div class="cinema-actions">
-              <button type="button" id="cinemaBeforeAfterBtn" class="cinema-ctrl-btn" data-i18n="cinema.compareBtn">⇄ 원본 길거리뷰 비교</button>
-              <button type="button" id="cinemaAutoBtn" class="cinema-ctrl-btn active" aria-pressed="true" data-i18n="cinema.autoOn">▶ 자동 전환 중</button>
+
+            <figure class="cinema-viewport">
+              <img id="blenderActiveImg" class="zoomable" src="./screenshots/blender/render_01_aerial_hero.webp" alt="Blender 3D Aerial Render" width="1280" height="720" fetchpriority="high" decoding="async" loading="eager" />
+              <div class="cinema-hud-overlay">
+                <span id="cinemaSpecChip" class="cinema-spec-chip" data-i18n="blender.spec1">Blender 5.1 Cycles GPU · 3MWh BESS + 2MW PCS</span>
+                <span class="cinema-zoom-hint" data-i18n="cinema.zoomHint">클릭 시 확대 ↗</span>
+              </div>
+              <div class="cinema-progress-track" aria-hidden="true">
+                <div id="cinemaProgressBar" class="cinema-progress-bar"></div>
+              </div>
+              <figcaption class="cinema-caption-bar">
+                <span id="blenderActiveCap" data-i18n="blender.cap1">① 조감도 실사 (Aerial Hero) — 길거리뷰 기반 3D 복합 건축 단지 &amp; 전면 3MWh ESS 구축 전경 (Blender 5.1 Cycles GPU)</span>
+              </figcaption>
+            </figure>
+
+            <div class="cinema-filmstrip" id="blenderThumbs" role="tablist" aria-label="Blender 3D showcase angles">
+              <button type="button" class="b-thumb active" data-bidx="0">
+                <img src="./screenshots/blender/render_01_aerial_hero.webp" alt="Aerial Render" decoding="async" />
+                <span data-i18n="blender.t1">① 조감도</span>
+              </button>
+              <button type="button" class="b-thumb" data-bidx="1">
+                <img src="./screenshots/blender/render_02_streetview_ess.webp" alt="Street View ESS Render" decoding="async" />
+                <span data-i18n="blender.t2">② 거리뷰+ESS</span>
+              </button>
+              <button type="button" class="b-thumb b-thumb-before" data-bidx="2">
+                <img src="./screenshots/blender/render_00_streetview_ref.webp" alt="Original 2D Street View Photo" loading="lazy" decoding="async" />
+                <span data-i18n="blender.t0">📷 원본사진</span>
+              </button>
+              <button type="button" class="b-thumb" data-bidx="3">
+                <img src="./screenshots/blender/render_03_ess_closeup.webp" alt="ESS Close-Up" loading="lazy" decoding="async" />
+                <span data-i18n="blender.t3">③ ESS확대</span>
+              </button>
+              <button type="button" class="b-thumb" data-bidx="4">
+                <img src="./screenshots/blender/render_04_sunset_dusk.webp" alt="Twilight Render" loading="lazy" decoding="async" />
+                <span data-i18n="blender.t4">④ 야간투시</span>
+              </button>
+              <button type="button" class="b-thumb" data-bidx="5">
+                <img src="./screenshots/blender/render_05_clay_3d_mesh.webp" alt="Clay 3D Mesh" loading="lazy" decoding="async" />
+                <span data-i18n="blender.t5">⑤ 3D메시</span>
+              </button>
             </div>
           </div>
 
-          <!-- Main 16:9 High-Impact Render Viewport -->
-          <figure class="cinema-viewport">
-            <img id="blenderActiveImg" class="zoomable" src="./screenshots/blender/render_01_aerial_hero.webp" alt="Blender 3D Aerial Render" width="1280" height="720" fetchpriority="high" decoding="async" loading="eager" />
-            <div class="cinema-hud-overlay">
-              <span id="cinemaSpecChip" class="cinema-spec-chip" data-i18n="blender.spec1">Blender 5.1 Cycles GPU · 3MWh BESS + 2MW PCS</span>
-              <span class="cinema-zoom-hint" data-i18n="cinema.zoomHint">클릭 시 원본 고해상도 확대 ↗</span>
+          <!-- RIGHT STAGE: Built-in 4-Office Auto-Cycling Showcase (HWP · HWPX · PowerPoint · Excel · Word) -->
+          <div id="hero-office-stage" class="hero-cinema-stage">
+            <div class="cinema-topbar">
+              <div class="cinema-badge-group">
+                <span class="cinema-live-tag cinema-live-tag-office"><span class="pulse-dot"></span><span data-i18n="ocinema.liveTag">한컴 HWP/HWPX · Word · PPT · Excel 실시간 편집</span></span>
+                <span class="cinema-prompt" data-i18n="ocinema.prompt">“한컴오피스(HWP·HWPX) 다단·수식부터 워드·PPT·엑셀까지 별도 오피스 없이 100% 오프라인 편집”</span>
+              </div>
+              <div class="cinema-actions">
+                <button type="button" id="officeAutoBtn" class="cinema-ctrl-btn active" aria-pressed="true" data-i18n="cinema.autoOn">▶ 자동 전환</button>
+              </div>
             </div>
-            <div class="cinema-progress-track" aria-hidden="true">
-              <div id="cinemaProgressBar" class="cinema-progress-bar"></div>
-            </div>
-            <figcaption class="cinema-caption-bar">
-              <span id="blenderActiveCap" data-i18n="blender.cap1">① 조감도 실사 (Aerial Hero) — 길거리뷰 기반 3D 복합 건축 단지 &amp; 전면 3MWh ESS 구축 전경 (Blender 5.1 Cycles GPU)</span>
-            </figcaption>
-          </figure>
 
-          <!-- 7-Cut Interactive Filmstrip (Includes Before Street-View, 5 Angles, 2B 3.93s PBR, and Live App UI!) -->
-          <div class="cinema-filmstrip" id="blenderThumbs" role="tablist" aria-label="Blender 3D showcase angles">
-            <button type="button" class="b-thumb active" data-bidx="0">
-              <img src="./screenshots/blender/render_01_aerial_hero.webp" alt="Aerial Render" decoding="async" />
-              <span data-i18n="blender.t1">① 조감도 실사</span>
-            </button>
-            <button type="button" class="b-thumb" data-bidx="1">
-              <img src="./screenshots/blender/render_02_streetview_ess.webp" alt="Street View ESS Render" decoding="async" />
-              <span data-i18n="blender.t2">② 길거리뷰+ESS</span>
-            </button>
-            <button type="button" class="b-thumb b-thumb-before" data-bidx="2">
-              <img src="./screenshots/blender/render_00_streetview_ref.webp" alt="Original 2D Street View Photo" loading="lazy" decoding="async" />
-              <span data-i18n="blender.t0">📷 원본 길거리뷰</span>
-            </button>
-            <button type="button" class="b-thumb" data-bidx="3">
-              <img src="./screenshots/blender/render_03_ess_closeup.webp" alt="ESS Close-Up" loading="lazy" decoding="async" />
-              <span data-i18n="blender.t3">③ ESS 클로즈업</span>
-            </button>
-            <button type="button" class="b-thumb" data-bidx="4">
-              <img src="./screenshots/blender/render_04_sunset_dusk.webp" alt="Twilight Render" loading="lazy" decoding="async" />
-              <span data-i18n="blender.t4">④ 야간 투시도</span>
-            </button>
-            <button type="button" class="b-thumb" data-bidx="5">
-              <img src="./screenshots/blender/render_05_clay_3d_mesh.webp" alt="Clay 3D Mesh" loading="lazy" decoding="async" />
-              <span data-i18n="blender.t5">⑤ 3D 클레이 메시</span>
-            </button>
-            <button type="button" class="b-thumb" data-bidx="6">
-              <img src="./screenshots/blender/render_06_qwen2b_pbr.webp" alt="Local 2B Model 3.93s PBR Studio Render" loading="lazy" decoding="async" />
-              <span data-i18n="blender.t6">⑥ 2B 모델 3.93초</span>
-            </button>
+            <figure class="cinema-viewport">
+              <img id="officeActiveImg" class="zoomable" src="./screenshots/office/hwp_v098_table_light.webp" alt="Hancom HWP Multi-Column & Table Live Editor" width="1024" height="538" fetchpriority="high" decoding="async" loading="eager" />
+              <div class="cinema-hud-overlay">
+                <span id="officeSpecChip" class="cinema-spec-chip" data-i18n="ocinema.spec0">한컴 HWP 오프라인 스튜디오 · 2단·표 겹침 0건</span>
+                <span class="cinema-zoom-hint" data-i18n="cinema.zoomHint">클릭 시 확대 ↗</span>
+              </div>
+              <div class="cinema-progress-track" aria-hidden="true">
+                <div id="officeProgressBar" class="cinema-progress-bar cinema-progress-bar-office"></div>
+              </div>
+              <figcaption class="cinema-caption-bar">
+                <span id="officeActiveCap" data-i18n="ocinema.cap0">① 한컴오피스 .hwp 오프라인 편집 — 2단 학술논문·전폭 표·그림을 1픽셀도 겹치지 않고 즉시 열람·편집·벡터 PDF 내보내기</span>
+              </figcaption>
+            </figure>
+
+            <div class="cinema-filmstrip" id="officeThumbs" role="tablist" aria-label="4-Office live editor showcase">
+              <button type="button" class="b-thumb o-thumb active" data-oidx="0">
+                <img src="./screenshots/office/hwp_v098_table_light.webp" alt="HWP Multi-Column Table" decoding="async" />
+                <span data-i18n="ocinema.t0">① 한/글 HWP</span>
+              </button>
+              <button type="button" class="b-thumb o-thumb" data-oidx="1">
+                <img src="./screenshots/office/hwp_v098_eq_light.webp" alt="HWP Equations & Stats" loading="lazy" decoding="async" />
+                <span data-i18n="ocinema.t1">② HWP 수식</span>
+              </button>
+              <button type="button" class="b-thumb o-thumb" data-oidx="2">
+                <img src="./screenshots/office/ai_copilot.webp" alt="HWPX AI Copilot" loading="lazy" decoding="async" />
+                <span data-i18n="ocinema.t2">③ HWPX·AI</span>
+              </button>
+              <button type="button" class="b-thumb o-thumb" data-oidx="3">
+                <img id="oThumbPpt" src="./screenshots/office/ppt_dark.webp" alt="PowerPoint Studio" loading="lazy" decoding="async" />
+                <span data-i18n="ocinema.t3">④ PPT 편집</span>
+              </button>
+              <button type="button" class="b-thumb o-thumb" data-oidx="4">
+                <img id="oThumbExcel" src="./screenshots/office/excel_light.webp" alt="Excel Pro Formulas" loading="lazy" decoding="async" />
+                <span data-i18n="ocinema.t4">⑤ Excel 수식</span>
+              </button>
+              <button type="button" class="b-thumb o-thumb" data-oidx="5">
+                <img id="oThumbWord" src="./screenshots/office/word_light.webp" alt="Word Pro Editor" loading="lazy" decoding="async" />
+                <span data-i18n="ocinema.t5">⑥ Word 편집</span>
+              </button>
+            </div>
           </div>
+        </div>
 
-          <!-- Compact Dual-Mode Live Hanareum UI Bar right below Cinema Stage -->
+        <!-- Compact Dual-Mode Live Hanareum UI Bar right below Dual Cinema Stage -->
+        <div class="hero-ui-bar-card">
           <div class="hero-ui-preview-row">
             <div class="hero-ui-info">
               <div class="kicker kicker-tight" data-i18n="hero.uiKicker">LIVE WORKBENCH UI · 4 LANGUAGES</div>
-              <h3 data-i18n="hero.uiTitle">이 모든 3D 렌더링·오피스 자동화를 제어하는 초경량 한아름 실행 화면</h3>
-              <p data-i18n="hero.uiDesc">상단 언어(KO/EN/ES/RU)와 화이트·블랙 버튼을 누르면 실제 실행 화면 캡처가 즉시 전환됩니다. 초기 화면에서 API 키와 텔레그램 봇까지 한 번에 연결됩니다.</p>
+              <h3 data-i18n="hero.uiTitle">단 38.6 MB 실행파일 하나로 이 모든 오피스·3D 워크플로를 제어합니다</h3>
+              <p data-i18n="hero.uiDesc">상단 언어(KO/EN/ES/RU)와 화이트·블랙 버튼을 누르면 실제 실행 화면 캡처가 즉시 전환됩니다. 초기 화면에서 원클릭 로컬 LLM·API 키·텔레그램 봇까지 한 번에 연결됩니다.</p>
               <div class="frame-theme-pills hero-ui-pills">
                 <button type="button" class="pill-mini active" data-hero-mode="light" data-i18n="common.white">화이트</button>
                 <button type="button" class="pill-mini" data-hero-mode="dark" data-i18n="common.black">블랙</button>
@@ -179,24 +233,24 @@
         </div>
       </div>
 
-      <!-- Jet-Black 4-Metric Dopamine KPI Band -->
+      <!-- Jet-Black 4-Metric KPI Band (Capacity + 1-Click + 4-Office + 1-Click Local LLM strictly separated from 3D) -->
       <div class="kpi-band">
         <div class="container kpi-grid">
           <div class="kpi-item">
-            <div class="kpi-num" data-i18n="kpi.sizeNum">25 MB RAM</div>
-            <div class="kpi-label" data-i18n="kpi.size">초저메모리 단일 패키지 · 라즈베리파이도 24h 구동</div>
+            <div class="kpi-num" data-i18n="kpi.sizeNum">38.6 MB</div>
+            <div class="kpi-label" data-i18n="kpi.size">초경량 올인원 패키지 · 기존 수 GB 대비 99% 경량</div>
           </div>
           <div class="kpi-item">
-            <div class="kpi-num" data-i18n="kpi.speedNum">4대 OS · 1클릭</div>
-            <div class="kpi-label" data-i18n="kpi.speed">Win · macOS · Linux · Raspberry Pi 0.3초 기동</div>
+            <div class="kpi-num" data-i18n="kpi.speedNum">3초 · 1클릭</div>
+            <div class="kpi-label" data-i18n="kpi.speed">무설치 압축해제 · 더블클릭 0.3초 즉시 기동</div>
           </div>
           <div class="kpi-item">
-            <div class="kpi-num">4-Office + 94 MCP</div>
-            <div class="kpi-label" data-i18n="kpi.office">오프라인 한/글·PDF·Word·Excel·PPT &amp; 3D 제어</div>
+            <div class="kpi-num" data-i18n="kpi.officeNum">HWP · 4-Office</div>
+            <div class="kpi-label" data-i18n="kpi.office">오프라인 한컴 HWP/HWPX·Word·Excel·PPT 편집</div>
           </div>
           <div class="kpi-item">
-            <div class="kpi-num" data-i18n="kpi.localNum">2B 로컬 웹·3D</div>
-            <div class="kpi-label" data-i18n="kpi.ctx">무료 초경량 LLM 실시간 검색·메일·렌더링</div>
+            <div class="kpi-num" data-i18n="kpi.localNum">1클릭 로컬 LLM</div>
+            <div class="kpi-label" data-i18n="kpi.ctx">한아름 내 즉시 실행 · 오피스 서류·웹검색·메일 제어</div>
           </div>
         </div>
       </div>
@@ -317,15 +371,34 @@
       </div>
     </section>
 
-    <!-- 02 · LOCAL 2B QWEN WEB SEARCH · 4-BROWSER ENGINE & TELEGRAM-TO-GMAIL HARNESS -->
+    <!-- 02 · 1-CLICK LOCAL LLM (OFFICE & WEB/GMAIL) — STRICTLY SEPARATED FROM CLOUD 3D RENDERING -->
     <section id="qwen2b-browser" class="section">
       <div class="container">
         <div class="section-head">
-          <div class="kicker" data-i18n="q2b.kicker">02 · LOCAL 2B QWEN · WEB SEARCH, 4-BROWSER &amp; TELEGRAM GMAIL HARNESS</div>
-          <h2 class="section-title" data-i18n="q2b.title">기존 2B 초경량 모델로는 불가능했던 브라우저 검색과 메일 제어 —<br/>한아름 전용 하네스가 가능하게 만들었습니다</h2>
+          <div class="kicker" data-i18n="q2b.kicker">02 · 1-CLICK LOCAL LLM · OFFICE DOCS, WEB SEARCH &amp; TELEGRAM GMAIL</div>
+          <h2 class="section-title" data-i18n="q2b.title">한아름 안에서 원클릭으로 바로 쓰는 로컬 LLM —<br/>서류 자동화부터 2B 실시간 인터넷 검색·텔레그램 메일까지</h2>
           <p class="section-sub" data-i18n="q2b.sub">
-            일반적인 로컬 2B 모델(Qwen 2B 등)은 수만 토큰짜리 웹페이지 DOM이 들어오면 즉시 컨텍스트가 폭발하고 JSON 도구 호출이 깨져 웹 브라우징이 사실상 불가능합니다. 한아름은 <strong>자체 네이티브 백엔드 검색 엔진, 4대 브라우저 프로토콜 브리지, 80요소 번호 압축 스냅샷, 로그인된 크롬 Gmail-텔레그램 연동 하네스</strong>를 내부에 구축해 일반 노트북의 무료 2B 로컬 모델로도 실시간 인터넷 조사와 메일 수·발신을 완수합니다.
+            복잡한 터미널 명령어 없이 한아름 화면에서 <strong>클릭 한 번으로 무료 로컬 LLM(EXAONE·Qwen·75종 GGUF)을 바로 설치·실행</strong>할 수 있습니다. 특히 기존 2B 초경량 모델로는 불가능했던 실시간 웹 검색과 로그인 크롬 Gmail 제어까지 <strong>자체 네이티브 검색 엔진·80요소 DOM 압축·텔레그램 연동 하네스</strong>로 일반 노트북에서 바로 완수합니다.
           </p>
+        </div>
+
+        <!-- 1-Click Local LLM Quick-Start + Honest Capability Boundary Box (Zero Misunderstanding vs 3D!) -->
+        <div class="local-llm-1click-banner">
+          <div class="local-llm-1click-left">
+            <span class="badge-mono" data-i18n="q2b.oneClickBadge">⚡ 1-CLICK LOCAL LLM · NO TERMINAL</span>
+            <h3 data-i18n="q2b.oneClickTitle">별도 환경 구축 없이 한아름 안에서 원클릭 로컬 LLM 즉시 시작</h3>
+            <p data-i18n="q2b.oneClickDesc">내 PC의 RAM/VRAM 용량을 자동 판별해 최적 모델을 추천하고, 버튼 한 번이면 로컬 모델 다운로드·엔진 기동·서류 자동화 연결까지 몇 초 만에 끝납니다. 외부 서버 전송 0%로 기밀 서류를 무료 처리합니다.</p>
+          </div>
+          <div class="scope-clarity-box">
+            <div class="scope-clarity-row">
+              <span class="scope-pill-ok" data-i18n="q2b.scopeOkBadge">✅ 로컬 LLM 최적</span>
+              <span data-i18n="q2b.scopeOkText"><strong>한/글·Word·Excel·PPT 오피스 서류 작성·요약·표 수정</strong>, 실시간 인터넷 검색, 텔레그램 Gmail 확인·발송</span>
+            </div>
+            <div class="scope-clarity-row">
+              <span class="scope-pill-api" data-i18n="q2b.scopeApiBadge">⚡ 고성능 API 권장</span>
+              <span data-i18n="q2b.scopeApiText"><strong>3D 모델링→실사 렌더링(Blender) · CAD/PCB 정밀 설계</strong>는 소형 로컬 모델의 한계를 넘어 DeepSeek·프런티어 API 연동을 권장합니다 (아래 07 섹션).</span>
+            </div>
+          </div>
         </div>
 
         <div class="qwen-contrast">
@@ -673,14 +746,14 @@
       </div>
     </section>
 
-    <!-- 07 · 94 BUILT-IN MCP ENGINEERING, CAD, PCB & REMOTE SUITE -->
+    <!-- 07 · 94 BUILT-IN MCP ENGINEERING, CAD, PCB & 3D RENDERING (HIGH-PERFORMANCE CLOUD/API AI) -->
     <section id="mcp3d" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <div class="kicker" data-i18n="sec4.kicker">07 · 94 BUILT-IN MCP TOOLS · CAD · PCB · 3D · REMOTE</div>
-          <h2 class="section-title" data-i18n="sec4.title">오피스를 넘어 — CAD · PCB · 3D 엔지니어링 · 스마트폰 원격 제어까지</h2>
+          <div class="kicker" data-i18n="sec4.kicker">07 · 3D MODELING, RENDERING &amp; ENGINEERING MCP · HIGH-PERFORMANCE API AI</div>
+          <h2 class="section-title" data-i18n="sec4.title">고성능 AI API 연동 전용 — 3D 모델링·실사 렌더링 · CAD · PCB 정밀 제어</h2>
           <p class="section-sub" data-i18n="sec4.sub">
-            초경량 단일 실행파일 안에 94종 정형 내장 MCP 도구가 기본 탑재되어 있어, 외부 플러그인 세팅 없이도 FreeCAD 3D 설계, Blender 실사 렌더링, KiCad PCB 검증, 스마트폰 원격 업무를 즉시 수행합니다.
+            소형 로컬 모델로 수행하기 어려운 복잡한 3D 모델링·Cycles GPU 실사 렌더링·FreeCAD·KiCad 공학 설계는 한아름에서 <strong>OpenRouter(DeepSeek v4.1 Flash 등)·프런티어 API 모델</strong>을 연결해 94종 정형 내장 MCP로 오차 없이 수행합니다.
           </p>
         </div>
 
@@ -969,6 +1042,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=20261231j"></script>
+  <script src="./app.js?v=20261231k"></script>
 </body>
 </html>

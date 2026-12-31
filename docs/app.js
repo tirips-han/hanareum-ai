@@ -6,7 +6,7 @@ const I18N = {
     readme: "README.md",
     "brand.sub": "ULTRA-LIGHT AI · v0.9.8",
     "nav.ainative": "AI 친화 구조",
-    "nav.qwen2b": "2B 검색·브라우저",
+    "nav.qwen2b": "1클릭 로컬LLM",
     "nav.office": "서류 자동화",
     "nav.themes": "화이트·블랙 UI",
     "nav.economics": "효율·비용",
@@ -19,18 +19,19 @@ const I18N = {
     "common.white": "화이트",
     "common.black": "블랙",
     "hero.kicker": "AI-FRIENDLY ARCHITECTURE · LOCAL AGENT WORKBENCH",
-    "hero.title": "라즈베리파이에서도 가볍게 돌아가는 초경량 로컬 AI —<br/>원클릭으로 서류·웹검색부터 3D 실사 렌더링까지",
-    "hero.desc": "수 기가바이트 설치도, Python·Node.js·Docker 세팅도 필요 없습니다. 유휴 RAM 약 38MB의 초저메모리 설계로 Windows·macOS·Linux는 물론 라즈베리파이(ARM64)까지 3초 만에 실행되며, 100% 오프라인 한/글·PDF·Word·Excel·PPT 편집부터 길거리뷰 Blender 3D 렌더링·초경량 2B 웹 검색·텔레그램 메일 제어까지 즉시 완수합니다.",
-    "hero.ctaPrimary": "⚡ 초경량 무료 다운로드 (Win · macOS · Linux · Raspberry Pi)",
-    "hero.ctaSecondary": "어떻게 라즈베리파이에서도 쾌적한가? ↓",
-    "hero.meta1": "단일 네이티브 바이너리 · 초저RAM",
+    "hero.title": "단 38.6 MB 초경량 · 원클릭 즉시 실행 —<br/>3D 모델링·렌더링부터 한컴오피스 HWP·HWPX 편집까지",
+    "hero.desc": "수 기가바이트 설치도, Python·Node.js·Docker 세팅도 필요 없습니다. 가볍게 내려받아 더블클릭 한 번이면 0.3초 만에 실행되어 100% 오프라인 한컴오피스(HWP·HWPX)·Word·Excel·PPT 양식을 1픽셀도 깨지 않고 편집하고, 고성능 AI 연동으로 길거리뷰 기반 Blender 3D 모델링→실사 렌더링까지 내 PC에서 즉시 완수합니다.",
+    "hero.ctaPrimary": "⚡ 38.6 MB 초경량 무료 다운로드 (원클릭 실행)",
+    "hero.ctaSecondary": "왜 38.6 MB·원클릭이 가능한가? ↓",
+    "hero.meta1": "단일 네이티브 바이너리 · 초경량",
     "hero.meta2": "AI 친화 오피스·MCP 제어 구조",
     "hero.meta3": "화이트·블랙 UI · 4개국어",
     "hero.shotCaption": "▲ 실제 한아름 실행 화면 (클릭 시 확대)",
     "kpi.gate": "AI 환각 차단 · 자가검증 게이트",
-    "kpi.office": "오프라인 한/글·PDF·Word·Excel·PPT & 3D 제어",
+    "kpi.officeNum": "HWP · 4-Office",
+    "kpi.office": "오프라인 한컴 HWP/HWPX·Word·Excel·PPT 편집",
     "kpi.mcp": "정형 SW 제어 · 시각 검증 도구",
-    "kpi.ctx": "무료 초경량 LLM 실시간 검색·메일·렌더링",
+    "kpi.ctx": "한아름 내 즉시 실행 · 오피스 서류·웹검색·메일 제어",
     "sec0.kicker": "04 · WHY HANAREUM · AI-FRIENDLY ARCHITECTURE",
     "sec0.title": "단순한 사용자 편의성을 넘어 —<br/>AI가 가장 정확하게 제어할 수 있도록 설계된 시스템",
     "sec0.sub": "기존 AI 도구들은 사람용 화면 위에 챗봇만 덧붙여 서식 파괴·오클릭·환각이 반복됩니다. 한아름은 처음부터 <strong>AI 에이전트가 외부 소프트웨어와 4대 오피스 문서를 오차 없이 읽고·수정하고·눈으로 검증하도록 설계한 AI 친화적 실행 아키텍처</strong>입니다.",
@@ -105,19 +106,19 @@ const I18N = {
     "proof.s1": "도구 성공",
     "proof.s2": "총 소요",
     "proof.s3": "실측 비용",
-    "sec4.kicker": "07 · 94 BUILT-IN MCP TOOLS · CAD · PCB · 3D · REMOTE",
-    "sec4.title": "오피스를 넘어 — CAD · PCB · 3D 실사 렌더링 · 스마트폰 원격 제어까지",
-    "sec4.sub": "오픈소스 Blender 3D MCP를 연동해 실제 현장 사진 기반의 3D 건축물과 3MWh 산업용 ESS 설비를 모델링하고 Cycles GPU로 다각도 실사 렌더링까지 한 번에 수행한 실제 예시입니다.",
-    "blender.cap1": "① 조감도 실사 (Aerial Hero) — 길거리뷰 기반 3D 복합 건축 단지 & 전면 3MWh ESS 구축 전경 (Blender 5.1 Cycles GPU)",
+    "sec4.kicker": "07 · 3D MODELING, RENDERING & ENGINEERING MCP · HIGH-PERFORMANCE API AI",
+    "sec4.title": "고성능 AI API 연동 전용 — 3D 모델링·실사 렌더링 · CAD · PCB 정밀 제어",
+    "sec4.sub": "소형 로컬 모델로 수행하기 어려운 복잡한 3D 모델링·Cycles GPU 실사 렌더링·FreeCAD·KiCad 공학 설계는 한아름에서 <strong>OpenRouter(DeepSeek v4.1 Flash 등)·프런티어 API 모델</strong>을 연결해 94종 정형 내장 MCP로 오차 없이 수행합니다.",
+    "blender.cap1": "① 조감도 실사 (Aerial Hero) — 길거리뷰 기반 3D 복합 건축 단지 & 전면 3MWh ESS 구축 전경 (고성능 API + Blender Cycles)",
     "blender.cap2": "② 보행자 시점 + ESS 구축 (After) — 원본 길거리뷰와 동일 각도에 3MWh BESS·PCS·변압기 정밀 배치",
     "blender.cap3": "③ 3MWh ESS 설비 클로즈업 — BESS 컨테이너 · 2MW PCS 인버터 · 승압변압기 · 안전 펜스 디테일",
     "blender.cap4": "④ 황혼·야간 경관 투시도 (Twilight) — 커튼월 내부 조명 및 ESS LED 상태등 야간 시뮬레이션",
     "blender.cap5": "⑤ 3D 클레이 메시 (Clay AO) — 합성 이미지가 아닌 실제 Blender 3D 폴리곤 지오메트리 검증 컷",
-    "blender.t1": "① 조감도 실사",
-    "blender.t2": "② 길거리뷰+ESS",
-    "blender.t3": "③ ESS 클로즈업",
-    "blender.t4": "④ 야간 투시도",
-    "blender.t5": "⑤ 3D 클레이 메시",
+    "blender.t1": "① 조감도",
+    "blender.t2": "② 거리뷰+ESS",
+    "blender.t3": "③ ESS확대",
+    "blender.t4": "④ 야간투시",
+    "blender.t5": "⑤ 3D메시",
     "cap.c1Title": "FreeCAD 1.1 & CalculiX 구조해석",
     "cap.c1Desc": "파라메트릭 3D 모델링(.FCStd/.step/.stl), 실시간 뷰포트 캡처, Gmsh/CalculiX 응력해석 및 3D 프린팅 견적 자동화.",
     "cap.c2Title": "KiCad 10 회로도 & PCB 검증",
@@ -151,9 +152,16 @@ const I18N = {
     "dl.btnRpi": "🍓 Raspberry Pi ARM64 다운로드 (v0.9.8)",
     "dl.allReleases": "GitHub 공식 릴리즈 · SHA-256 & Ed25519 서명 보기 ↗",
     "dl.secPolicy": "8계층 보안 아키텍처 (SECURITY.md) ↗",
-    "q2b.kicker": "02 · LOCAL 2B QWEN · WEB SEARCH, 4-BROWSER & TELEGRAM GMAIL HARNESS",
-    "q2b.title": "기존 2B 초경량 모델로는 불가능했던 브라우저 검색과 메일 제어 —<br/>한아름 전용 하네스가 가능하게 만들었습니다",
-    "q2b.sub": "일반적인 로컬 2B 모델(Qwen 2B 등)은 수만 토큰짜리 웹페이지 DOM이 들어오면 즉시 컨텍스트가 폭발하고 JSON 도구 호출이 깨져 웹 브라우징이 사실상 불가능합니다. 한아름은 <strong>자체 네이티브 백엔드 검색 엔진, 4대 브라우저 프로토콜 브리지, 80요소 번호 압축 스냅샷, 로그인된 크롬 Gmail-텔레그램 연동 하네스</strong>를 내부에 구축해 일반 노트북의 무료 2B 로컬 모델로도 실시간 인터넷 조사와 메일 수·발신을 완수합니다.",
+    "q2b.kicker": "02 · 1-CLICK LOCAL LLM · OFFICE DOCS, WEB SEARCH & TELEGRAM GMAIL",
+    "q2b.title": "한아름 안에서 원클릭으로 바로 쓰는 로컬 LLM —<br/>서류 자동화부터 2B 실시간 인터넷 검색·텔레그램 메일까지",
+    "q2b.sub": "복잡한 터미널 명령어 없이 한아름 화면에서 <strong>클릭 한 번으로 무료 로컬 LLM(EXAONE·Qwen·75종 GGUF)을 바로 설치·실행</strong>할 수 있습니다. 특히 기존 2B 초경량 모델로는 불가능했던 실시간 웹 검색과 로그인 크롬 Gmail 제어까지 <strong>자체 네이티브 검색 엔진·80요소 DOM 압축·텔레그램 연동 하네스</strong>로 일반 노트북에서 바로 완수합니다.",
+    "q2b.oneClickBadge": "⚡ 1-CLICK LOCAL LLM · NO TERMINAL",
+    "q2b.oneClickTitle": "별도 환경 구축 없이 한아름 안에서 원클릭 로컬 LLM 즉시 시작",
+    "q2b.oneClickDesc": "내 PC의 RAM/VRAM 용량을 자동 판별해 최적 모델을 추천하고, 버튼 한 번이면 로컬 모델 다운로드·엔진 기동·서류 자동화 연결까지 몇 초 만에 끝납니다. 외부 서버 전송 0%로 기밀 서류를 무료 처리합니다.",
+    "q2b.scopeOkBadge": "✅ 로컬 LLM 최적",
+    "q2b.scopeOkText": "<strong>한/글·Word·Excel·PPT 오피스 서류 작성·요약·표 수정</strong>, 실시간 인터넷 검색, 텔레그램 Gmail 확인·발송",
+    "q2b.scopeApiBadge": "⚡ 고성능 API 권장",
+    "q2b.scopeApiText": "<strong>3D 모델링→실사 렌더링(Blender) · CAD/PCB 정밀 설계</strong>는 소형 로컬 모델의 한계를 넘어 DeepSeek·프런티어 API 연동을 권장합니다 (아래 07 섹션).",
     "q2b.oldBadge": "기존 일반 로컬 2B 모델의 한계",
     "q2b.oldTitle": "왜 기존 환경에서는 2B 모델로 브라우저 검색이 불가능했나?",
     "q2b.old1": "원본 HTML/DOM(30,000~100,000 토큰) 유입 즉시 컨텍스트 초과 및 무한 반복 폭주",
@@ -236,45 +244,62 @@ const I18N = {
     "inq.copied": "✓ 문의 양식이 클립보드에 복사되었습니다! 이메일(minho@tiripstec.com)에 바로 붙여넣어 보내세요.",
     "inq.opened": "✓ 메일 앱이 열렸습니다. 웹메일을 쓰시는 경우 [문의 양식 복사하기]를 눌러 minho@tiripstec.com 으로 보내주세요.",
     "footer.copy": "Copyright © 2026 TIRIPS Inc. (주식회사 티립스). All Rights Reserved. Closed-Source Official Binary Distribution.",
-    "nav.ultralight": "초경량·전OS",
-    "nav.blender": "Blender 3D",
-    "hero.pill1": "🍓 라즈베리파이도 OK · Linux 유휴 RAM 25 MB",
-    "hero.pill2": "⚡ 3초 무설치 · 오프라인 한/글·PDF 내장",
-    "hero.pill3": "🖱️ 원클릭 0.3초 기동 · Win·macOS·Linux·RPi",
+    "nav.ultralight": "38MB·전OS",
+    "nav.blender": "3D·오피스",
+    "hero.pill1": "⚡ 단 38.6 MB 초경량 올인원 (기존 대비 99% 경량)",
+    "hero.pill2": "🖱️ 3초 무설치 압축해제 · 원클릭 0.3초 즉시 실행",
+    "hero.pill3": "📄 한컴 HWP/HWPX·4대 오피스 + 3D 실사 렌더링",
     "hero.t1v": "0.3초",
     "hero.t1l": "원클릭 앱 기동",
     "hero.t2v": "0.047초",
     "hero.t2l": "기존 엑셀·한글 외과적 수정",
-    "hero.t3v": "3.93초",
-    "hero.t3l": "무료 2B 로컬 모델 PBR 3D 렌더",
+    "hero.t3v": "0.32초",
+    "hero.t3l": "6쪽 논문 HWP 오프라인 렌더링",
     "hero.t4v": "63.4초",
-    "hero.t4l": "3D 단지 + BOM 엑셀 + 보고서 일괄 완성",
-    "cinema.liveTag": "BLENDER 3D MCP · 실제 생성 결과물",
+    "hero.t4l": "클라우드 AI 3D 단지 + 보고서 일괄 완성",
+    "cinema.liveTag": "3D 모델링 → 실사 렌더링 · 고성능 API 연동",
     "cinema.prompt": "“길거리뷰 현장 사진을 3D 단지로 변환하고 전면 3MWh ESS 설비를 추가해 다각도 실사로 렌더링해 줘”",
-    "cinema.compareBtn": "⇄ 원본 길거리뷰 비교",
-    "cinema.compareAfterBtn": "⇄ 3D ESS 렌더링 보기",
-    "cinema.autoOn": "▶ 자동 전환 중",
+    "cinema.compareBtn": "⇄ 원본 비교",
+    "cinema.compareAfterBtn": "⇄ 3D 결과 보기",
+    "cinema.autoOn": "▶ 자동 전환",
     "cinema.autoOff": "⏸ 수동 감상",
-    "cinema.zoomHint": "클릭 시 원본 고해상도 확대 ↗",
-    "blender.t0": "📷 원본 길거리뷰",
-    "blender.t6": "⑥ 2B 모델 3.93초",
+    "cinema.zoomHint": "클릭 시 확대 ↗",
+    "blender.t0": "📷 원본사진",
     "blender.cap0": "📷 [입력 원본] 2D 길거리뷰 현장 참조 사진 — ESS 설비 구축 전 빈 전면 녹지 상태",
-    "blender.cap6": "⑥ 초경량 로컬 Qwen 2B (2.7GB) 실측 — 무료 2B 로컬 모델로 단 3.93초 만에 완성한 3점 조명 PBR 스튜디오 렌더링",
     "blender.spec0": "INPUT · 2D 길거리뷰 현장 참조 사진 (구축 전)",
-    "blender.spec1": "Blender 5.1 Cycles GPU · 3MWh BESS + 2MW PCS 조감도",
+    "blender.spec1": "고성능 API + Blender Cycles · 3MWh BESS 조감도",
     "blender.spec2": "AFTER · 동일 도로 시점 3D 디지털 트윈 + ESS 구축 완료",
     "blender.spec3": "CLOSE-UP · BESS 컨테이너 · PCS 2MW · 변압기 정밀 모델링",
     "blender.spec4": "TWILIGHT · 커튼월 실내광 + 도로·ESS 야간 조명 렌더링",
     "blender.spec5": "3D GEOMETRY · Ambient Occlusion 순수 3D 폴리곤 메시 검증",
-    "blender.spec6": "LOCAL QWEN 2B · blender_render_studio 3.93초 PBR 실사 렌더",
+    "ocinema.liveTag": "한컴 HWP/HWPX · Word · PPT · Excel 실시간 편집",
+    "ocinema.prompt": "“한컴오피스(HWP·HWPX) 다단·수식부터 워드·PPT·엑셀까지 별도 오피스 없이 100% 오프라인 편집”",
+    "ocinema.t0": "① 한/글 HWP",
+    "ocinema.t1": "② HWP 수식",
+    "ocinema.t2": "③ HWPX·AI",
+    "ocinema.t3": "④ PPT 편집",
+    "ocinema.t4": "⑤ Excel 수식",
+    "ocinema.t5": "⑥ Word 편집",
+    "ocinema.spec0": "한컴 HWP 오프라인 스튜디오 · 2단·표 겹침 0건",
+    "ocinema.spec1": "한컴 HWP 수식 & 문서 통계 · 6쪽 0.32초 렌더링",
+    "ocinema.spec2": "한컴 HWPX + 문서 내 실시간 AI 편집 도우미",
+    "ocinema.spec3": "PowerPoint Studio · Executive Black 테마 편집",
+    "ocinema.spec4": "Excel Pro · 450+ 실시간 수식·차트 편집",
+    "ocinema.spec5": "Word Pro · MS 365 리본 & 양식 보존 편집",
+    "ocinema.cap0": "① 한컴오피스 .hwp 오프라인 편집 — 2단 학술논문·전폭 표·그림을 겹침 0건으로 즉시 열람·편집·벡터 PDF 내보내기",
+    "ocinema.cap1": "② 한컴오피스 .hwp 수식·통계 — 복잡한 한컴 수식(1)~(8) 깨짐 없이 선명 렌더링 & 실시간 글자·표 통계 집계",
+    "ocinema.cap2": "③ 한컴 HWPX + 실시간 AI 도우미 — 기존 관공서·기업 표 서식을 100% 유지하며 우측 AI 패널로 즉시 수정",
+    "ocinema.cap3": "④ PowerPoint Studio — 표지·KPI 카드·표·벡터 도형이 포함된 발표자료를 화이트/블랙 테마로 직접 편집",
+    "ocinema.cap4": "⑤ Excel Pro (450+ 함수) — 합계·평균 수식, 서식, 실시간 차트를 MS Excel 없이 브라우저에서 즉시 편집",
+    "ocinema.cap5": "⑥ Word Pro — 제안서·보고서·결재 표가 포함된 Word(.docx) 문서를 리본 툴바로 정밀 편집 및 PDF 출력",
     "hero.uiKicker": "LIVE WORKBENCH UI · 4 LANGUAGES",
-    "hero.uiTitle": "이 모든 3D 렌더링·오피스 자동화를 제어하는 초경량 한아름 실행 화면",
-    "hero.uiDesc": "상단 언어(KO/EN/ES/RU)와 화이트·블랙 버튼을 누르면 실제 실행 화면 캡처가 즉시 전환됩니다. 초기 화면에서 API 키와 텔레그램 봇까지 한 번에 연결됩니다.",
-    "kpi.sizeNum": "25 MB RAM",
-    "kpi.size": "초저메모리 단일 패키지 · 라즈베리파이도 24h 구동",
-    "kpi.speedNum": "4대 OS · 1클릭",
-    "kpi.speed": "Win · macOS · Linux · Raspberry Pi 0.3초 기동",
-    "kpi.localNum": "2B 로컬 웹·3D",
+    "hero.uiTitle": "단 38.6 MB 실행파일 하나로 이 모든 오피스·3D 워크플로를 제어합니다",
+    "hero.uiDesc": "상단 언어(KO/EN/ES/RU)와 화이트·블랙 버튼을 누르면 실제 실행 화면 캡처가 즉시 전환됩니다. 초기 화면에서 원클릭 로컬 LLM·API 키·텔레그램 봇까지 한 번에 연결됩니다.",
+    "kpi.sizeNum": "38.6 MB",
+    "kpi.size": "초경량 올인원 패키지 · 기존 수 GB 대비 99% 경량",
+    "kpi.speedNum": "3초 · 1클릭",
+    "kpi.speed": "무설치 압축해제 · 더블클릭 0.3초 즉시 기동",
+    "kpi.localNum": "1클릭 로컬 LLM",
     "ultra.kicker": "01 · ULTRA-LIGHTWEIGHT NATIVE ENGINE · LOW RAM · RASPBERRY PI & MULTI-OS",
     "ultra.title": "라즈베리파이에서도 24시간 쾌적한 초저RAM 설계 —<br/>macOS · Linux · Windows 전 운영체제 3초 원클릭 실행",
     "ultra.sub": "기존 로컬 AI 에이전트는 Python·Node.js·Docker·Electron 등 <strong>2.5GB~4.8GB</strong>를 설치하고 대기 중에만 <strong>RAM 1.5GB 이상</strong>을 잠식해 저사양 노트북이나 라즈베리파이에서는 구동조차 어렵습니다. 한아름은 자체 고성능 네이티브 단일 실행파일에 <strong>오프라인 한/글·PDF 엔진과 94종 MCP</strong>까지 모두 담고도 <strong>유휴 RAM 약 38MB</strong>로 동작합니다.",
@@ -321,31 +346,32 @@ const I18N = {
     readme: "README.en.md",
     "brand.sub": "ULTRA-LIGHT AI · v0.9.8",
     "nav.ainative": "AI-Native",
-    "nav.qwen2b": "2B Web & Mail",
+    "nav.qwen2b": "1-Click LLM",
     "nav.office": "Office",
     "nav.themes": "UI Themes",
     "nav.economics": "ROI",
     "nav.mcp3d": "MCP & 3D",
     "nav.download": "Download",
     "nav.inquiry": "Enterprise",
-    "nav.getApp": "Free Download",
+    "nav.getApp": "Download",
     "theme.toDark": "Dark Theme",
     "theme.toLight": "White Theme",
     "common.white": "White",
     "common.black": "Black",
     "hero.kicker": "AI-FRIENDLY ARCHITECTURE · LOCAL AGENT WORKBENCH",
-    "hero.title": "So Light It Runs on a Raspberry Pi —<br/>One-Click Local AI for 4-Office Docs, Web & 3D",
-    "hero.desc": "Forget multi-gigabyte installers and Python/Node/Docker setup. Engineered to idle at just ~38 MB RAM, Hanareum launches in 0.3s across Windows, macOS, Linux, and Raspberry Pi (ARM64) — packing 100% offline HWP/PDF/Word/Excel/PPT editing, Blender 3D rendering, and 2B local web & Gmail automation.",
-    "hero.ctaPrimary": "⚡ Download Free (Win · macOS · Linux · Raspberry Pi)",
-    "hero.ctaSecondary": "How It Runs on ~38 MB RAM & Raspberry Pi ↓",
-    "hero.meta1": "Single Native Binary · ~38 MB RAM",
+    "hero.title": "Only 38.6 MB All-in-One · 1-Click Instant Launch —<br/>From 3D Modeling & Renders to Offline HWP/HWPX & 4-Office Editing",
+    "hero.desc": "Skip multi-gigabyte installers and Python/Node/Docker setup. Unzip in 3 seconds and double-click once to launch in 0.3s — editing Korean HWP/HWPX, Word, Excel, and PowerPoint 100% offline, and driving high-performance API models for Blender 3D modeling & Cycles rendering.",
+    "hero.ctaPrimary": "⚡ Download Free — 38.6 MB All-in-One (1-Click Launch)",
+    "hero.ctaSecondary": "Why 38.6 MB & 1-Click Launch Matter ↓",
+    "hero.meta1": "38.6 MB Native Binary · 1-Click",
     "hero.meta2": "AI-Friendly Office & MCP Substrate",
     "hero.meta3": "Light & Dark UI · 4 Languages",
     "hero.shotCaption": "▲ Live Hanareum Workbench (click to zoom)",
     "kpi.gate": "Anti-Hallucination & QA Gates",
-    "kpi.office": "Offline HWP/PDF/Word/Excel/PPT & 3D Control",
+    "kpi.officeNum": "HWP · 4-Office",
+    "kpi.office": "Offline HWP/HWPX, Word, Excel & PPT Editing",
     "kpi.mcp": "Typed SW Control & Visual Inspection",
-    "kpi.ctx": "Free Tiny Local LLM Search, Gmail & PBR Renders",
+    "kpi.ctx": "Instant 1-Click Setup · Office Docs, Web Search & Gmail",
     "sec0.kicker": "04 · WHY HANAREUM · AI-FRIENDLY ARCHITECTURE",
     "sec0.title": "Beyond User Convenience —<br/>An Architecture Engineered for AI Control",
     "sec0.sub": "Most AI tools bolt a chat box onto human software, causing broken templates, missed clicks, and hallucinated completions. Hanareum is built from the core as an <strong>AI-friendly system substrate where agents read, surgically modify, and visually verify Office documents and external software with precision</strong>.",
@@ -420,19 +446,19 @@ const I18N = {
     "proof.s1": "Tools Passed",
     "proof.s2": "Elapsed",
     "proof.s3": "Measured Cost",
-    "sec4.kicker": "07 · 94 BUILT-IN MCP TOOLS · CAD · PCB · 3D · REMOTE",
-    "sec4.title": "Beyond Office — CAD, PCB, Photorealistic 3D & Smartphone Remote Control",
-    "sec4.sub": "Connect open-source Blender 3D via MCP to turn street-view and satellite references into a complete 3D industrial energy complex with a 3MWh ESS array rendered in Cycles GPU.",
-    "blender.cap1": "① Aerial Hero — Street-view to 3D Industrial Complex & 3MWh Front ESS Array (Blender 5.1 Cycles GPU)",
+    "sec4.kicker": "07 · 3D MODELING, RENDERING & ENGINEERING MCP · HIGH-PERFORMANCE API AI",
+    "sec4.title": "Powered by High-Performance AI APIs — 3D Modeling, Cycles Renders, CAD & PCB",
+    "sec4.sub": "Complex 3D modeling, Cycles GPU rendering, FreeCAD, and KiCad engineering exceed tiny local models — connect <strong>OpenRouter (DeepSeek v4.1 Flash) or Frontier APIs</strong> inside Hanareum to orchestrate 94 typed MCP tools with visual verification.",
+    "blender.cap1": "① Aerial Hero — Street-view to 3D Industrial Complex & 3MWh Front ESS Array (High-Perf API + Blender Cycles)",
     "blender.cap2": "② Street-Level + ESS (After) — Exact camera match with 3MWh BESS containers, 2MW PCS & transformer",
     "blender.cap3": "③ 3MWh ESS Close-Up — BESS Enclosures, 2MW PCS Inverter, Step-Up Transformer & Perimeter Fencing",
     "blender.cap4": "④ Twilight Architectural Render — Curtain-Wall Interior Illumination & Nighttime ESS Status LEDs",
     "blender.cap5": "⑤ 3D Clay Mesh (Ambient Occlusion) — Verified True 3D Polygon Geometry (Zero Fake 2D Inpainting)",
-    "blender.t1": "① Aerial Cycles",
-    "blender.t2": "② Street + ESS",
-    "blender.t3": "③ ESS Close-Up",
+    "blender.t1": "① Aerial",
+    "blender.t2": "② Street+ESS",
+    "blender.t3": "③ ESS Detail",
     "blender.t4": "④ Twilight",
-    "blender.t5": "⑤ 3D Clay Mesh",
+    "blender.t5": "⑤ 3D Mesh",
     "cap.c1Title": "FreeCAD 1.1 & CalculiX FEA",
     "cap.c1Desc": "Parametric 3D CAD (.FCStd/.step/.stl), live viewport captures, Gmsh/CalculiX stress analysis, and 3D-print cost estimation.",
     "cap.c2Title": "KiCad 10 Schematic & PCB",
@@ -466,9 +492,16 @@ const I18N = {
     "dl.btnRpi": "🍓 Download Raspberry Pi ARM64 (v0.9.8)",
     "dl.allReleases": "View Official Releases & Ed25519 Signatures ↗",
     "dl.secPolicy": "8-Layer Security Policy (SECURITY.md) ↗",
-    "q2b.kicker": "02 · LOCAL 2B QWEN · WEB SEARCH, 4-BROWSER & TELEGRAM GMAIL HARNESS",
-    "q2b.title": "Web Search & Browser Control on a Tiny 2B Model —<br/>Impossible Elsewhere, Engineered into Hanareum",
-    "q2b.sub": "Conventional 2B local models (like raw Qwen 2B) instantly collapse when fed 50,000-token web DOMs or complex multi-step JSON browser schemas. Hanareum solves this internally with a <strong>built-in native zero-browser search engine, a 4-browser dual-protocol bridge, 80-element numbered DOM compaction, and a persistent Chrome Gmail-via-Telegram harness</strong>.",
+    "q2b.kicker": "02 · 1-CLICK LOCAL LLM · OFFICE DOCS, WEB SEARCH & TELEGRAM GMAIL",
+    "q2b.title": "Launch Local LLMs in 1 Click Inside Hanareum —<br/>Office Automation, 2B Web Search & Telegram Gmail",
+    "q2b.sub": "Skip terminal setup: click once inside Hanareum to <strong>download and run free Local LLMs (EXAONE, Qwen, 75 GGUFs) immediately</strong>. Our built-in search engine, 80-element DOM map, and Telegram bridge let even a tiny 2B laptop model automate Office docs, web search, and Gmail.",
+    "q2b.oneClickBadge": "⚡ 1-CLICK LOCAL LLM · NO TERMINAL",
+    "q2b.oneClickTitle": "Start Free Local LLMs Instantly Inside Hanareum in 1 Click",
+    "q2b.oneClickDesc": "Hanareum auto-detects your PC RAM/VRAM, recommends the safest local model, and launches it with one button — zero cloud egress for confidential Office work.",
+    "q2b.scopeOkBadge": "✅ Best for Local LLM",
+    "q2b.scopeOkText": "<strong>HWP/Word/Excel/PPT drafting, summaries &amp; surgical table edits</strong>, live web search, and Telegram-to-Gmail workflows",
+    "q2b.scopeApiBadge": "⚡ Use API for 3D/CAD",
+    "q2b.scopeApiText": "<strong>Blender 3D modeling→rendering &amp; CAD/PCB engineering</strong> exceed small local LLMs — connect DeepSeek or Frontier APIs in Hanareum (Section 07).",
     "q2b.oldBadge": "WHY STANDARD 2B MODELS FAIL",
     "q2b.oldTitle": "Why Ordinary Local 2B Setups Cannot Browse the Web",
     "q2b.old1": "Raw HTML/DOM dumps (30k–100k tokens) immediately overflow 2B context windows and trigger repetition loops",
@@ -551,45 +584,62 @@ const I18N = {
     "inq.copied": "✓ Inquiry brief copied! Paste directly into your email to minho@tiripstec.com.",
     "inq.opened": "✓ Email client opened. If using webmail, click [Copy Structured Brief] and email minho@tiripstec.com.",
     "footer.copy": "Copyright © 2026 TIRIPS Inc. All Rights Reserved. Closed-Source Official Binary Distribution.",
-    "nav.ultralight": "Low-RAM · 4 OS",
-    "nav.blender": "Blender 3D",
-    "hero.pill1": "🍓 Raspberry Pi Ready · 25 MB Idle RAM",
-    "hero.pill2": "⚡ 3-Sec Extract · Offline HWP & PDF Built In",
-    "hero.pill3": "🖱️ 0.3s 1-Click · Win · macOS · Linux · RPi",
+    "nav.ultralight": "38MB · 4 OS",
+    "nav.blender": "3D & Office",
+    "hero.pill1": "⚡ Only 38.6 MB All-in-One (99% Lighter)",
+    "hero.pill2": "🖱️ 3-Sec Extract · 0.3s 1-Click Launch",
+    "hero.pill3": "📄 HWP/HWPX · 4-Office + Blender 3D Renders",
     "hero.t1v": "0.3s",
     "hero.t1l": "1-Click Cold Start",
     "hero.t2v": "0.047s",
-    "hero.t2l": "Surgical Excel/Doc Edit",
-    "hero.t3v": "3.93s",
-    "hero.t3l": "Local 2B Model PBR 3D Render",
+    "hero.t2l": "Surgical Excel/HWP Edit",
+    "hero.t3v": "0.32s",
+    "hero.t3l": "Offline 6-Page HWP Render",
     "hero.t4v": "63.4s",
-    "hero.t4l": "Full 3D Complex + Excel BOM + Report",
-    "cinema.liveTag": "BLENDER 3D MCP · REAL GENERATED OUTPUT",
+    "hero.t4l": "Cloud AI 3D Complex + Report Run",
+    "cinema.liveTag": "3D MODELING → RENDERING · HIGH-PERF API",
     "cinema.prompt": "“Convert street-view site photos into a 3D energy complex, add a 3MWh front ESS array, and render multi-angle Cycles views.”",
-    "cinema.compareBtn": "⇄ Compare Original Street-View",
-    "cinema.compareAfterBtn": "⇄ View 3D ESS Render",
-    "cinema.autoOn": "▶ Auto-Cycling",
-    "cinema.autoOff": "⏸ Manual View",
-    "cinema.zoomHint": "Click image for full-res ↗",
-    "blender.t0": "📷 Before (2D Photo)",
-    "blender.t6": "⑥ 2B Model 3.93s",
+    "cinema.compareBtn": "⇄ Before Photo",
+    "cinema.compareAfterBtn": "⇄ View 3D Render",
+    "cinema.autoOn": "▶ Auto",
+    "cinema.autoOff": "⏸ Paused",
+    "cinema.zoomHint": "Click to zoom ↗",
+    "blender.t0": "📷 Before",
     "blender.cap0": "📷 [Before Input] Real 2D street-view reference photo — empty front lawn prior to 3MWh ESS deployment",
-    "blender.cap6": "⑥ Tiny Local Qwen 2B (2.7GB) Proof — 3-Point-Lit PBR Industrial Flange Rendered Locally in 3.93 Seconds",
     "blender.spec0": "INPUT · Raw 2D Street-View Site Photo (Before ESS)",
-    "blender.spec1": "Blender 5.1 Cycles GPU · 3MWh BESS + 2MW PCS Aerial",
+    "blender.spec1": "High-Perf API + Blender Cycles · 3MWh ESS Aerial",
     "blender.spec2": "AFTER · Matched Street Camera + 3D Digital Twin & ESS",
     "blender.spec3": "CLOSE-UP · BESS Containers · 2MW PCS · Step-Up Transformer",
     "blender.spec4": "TWILIGHT · Interior Curtain-Wall & Exterior LED Simulation",
     "blender.spec5": "3D GEOMETRY · Pure Clay Ambient Occlusion Mesh Proof",
-    "blender.spec6": "LOCAL QWEN 2B · blender_render_studio 3.93s PBR Studio Render",
+    "ocinema.liveTag": "HWP/HWPX · WORD · PPT · EXCEL LIVE STUDIO",
+    "ocinema.prompt": "“Edit multi-column HWP/HWPX with equations plus Word, PowerPoint, and Excel 100% offline with zero Office install”",
+    "ocinema.t0": "① HWP Layout",
+    "ocinema.t1": "② HWP Math",
+    "ocinema.t2": "③ HWPX·AI",
+    "ocinema.t3": "④ PPT Studio",
+    "ocinema.t4": "⑤ Excel Pro",
+    "ocinema.t5": "⑥ Word Pro",
+    "ocinema.spec0": "Offline HWP Studio · 0 Table/Column Overlap",
+    "ocinema.spec1": "Offline HWP Math & Stats · 6 Pages in 0.32s",
+    "ocinema.spec2": "HWPX Studio + Live In-Doc AI Copilot",
+    "ocinema.spec3": "PowerPoint Studio · Executive Black Theme",
+    "ocinema.spec4": "Excel Pro · 450+ Live Formulas & Charts",
+    "ocinema.spec5": "Word Pro · MS 365 Ribbon & Lossless Edits",
+    "ocinema.cap0": "① Offline .hwp Studio — Open, edit, and export multi-column papers & full-width tables directly to vector PDF with 0 overlap",
+    "ocinema.cap1": "② Offline .hwp Equations & Stats — Crisp math equation rendering + real-time character, word & table statistics",
+    "ocinema.cap2": "③ HWPX + Live AI Copilot — Modify official table forms via natural language while preserving 100% of formatting",
+    "ocinema.cap3": "④ PowerPoint Studio — Author & edit Executive Black slides, KPI grids, and native tables in Light or Dark themes",
+    "ocinema.cap4": "⑤ Excel Pro (450+ Functions) — Edit live formulas, styled workbooks, and native charts in-browser without MS Excel",
+    "ocinema.cap5": "⑥ Word Pro — Edit corporate .docx proposals with full ribbon controls and lossless PDF export",
     "hero.uiKicker": "LIVE WORKBENCH UI · 4 LANGUAGES",
-    "hero.uiTitle": "The Ultra-Light Hanareum Workbench Driving All 3D & Office Automation",
-    "hero.uiDesc": "Switch languages (KO/EN/ES/RU) or White/Black themes above to inspect live localized screenshots. Connect local LLMs, API keys, and Telegram right from the Home screen.",
-    "kpi.sizeNum": "25 MB RAM",
-    "kpi.size": "Ultra-Low Memory · Runs 24/7 Even on Raspberry Pi",
-    "kpi.speedNum": "4 OS · 1-Click",
-    "kpi.speed": "Win · macOS · Linux · Raspberry Pi 0.3s Cold Start",
-    "kpi.localNum": "2B Web & 3D",
+    "hero.uiTitle": "One 38.6 MB Executable Controlling All 4-Office & 3D Workflows",
+    "hero.uiDesc": "Switch languages (KO/EN/ES/RU) or White/Black themes above to inspect live localized screenshots. Launch 1-click Local LLMs, API keys, and Telegram right from the Home screen.",
+    "kpi.sizeNum": "38.6 MB",
+    "kpi.size": "All-in-One Binary · 99% Lighter Than Multi-GB Stacks",
+    "kpi.speedNum": "3s · 1-Click",
+    "kpi.speed": "Zero-Install Extract · 0.3s Instant Cold Start",
+    "kpi.localNum": "1-Click Local LLM",
     "ultra.kicker": "01 · ULTRA-LIGHTWEIGHT NATIVE ENGINE · LOW RAM · RASPBERRY PI & MULTI-OS",
     "ultra.title": "Light Enough for a Raspberry Pi 24/7 —<br/>One-Click Across macOS, Linux, Windows & ARM64",
     "ultra.sub": "Traditional local AI agents force users through <strong>2.5 GB–4.8 GB</strong> of Python, Node.js, Docker, and Electron installs and consume <strong>1.5 GB+ idle RAM</strong>. Hanareum packs its entire workbench — including offline HWP/PDF engines and 94 MCP tools — into a single native binary idling at <strong>~38 MB RAM</strong>.",
@@ -636,31 +686,32 @@ const I18N = {
     readme: "README.es.md",
     "brand.sub": "IA ULTRALIGERA · v0.9.8",
     "nav.ainative": "IA-Nativo",
-    "nav.qwen2b": "Web 2B y Gmail",
+    "nav.qwen2b": "LLM 1-Clic",
     "nav.office": "Oficina",
     "nav.themes": "Temas UI",
     "nav.economics": "ROI",
     "nav.mcp3d": "MCP y 3D",
     "nav.download": "Descargar",
     "nav.inquiry": "Empresas",
-    "nav.getApp": "Descargar Gratis",
+    "nav.getApp": "Descargar",
     "theme.toDark": "Tema Oscuro",
     "theme.toLight": "Tema Claro",
     "common.white": "Claro",
     "common.black": "Oscuro",
     "hero.kicker": "ARQUITECTURA AMIGABLE CON LA IA · AGENTE LOCAL",
-    "hero.title": "Tan Ligero que Funciona en Raspberry Pi —<br/>IA Local en 1 Clic para Oficina, Web y 3D",
-    "hero.desc": "Olvida instaladores de varios gigabytes ni Python, Node o Docker. Con un consumo de apenas ~38 MB de RAM en reposo, se ejecuta en Windows, macOS, Linux y Raspberry Pi (ARM64) en 0,3 s con estudio 4-Office y PDF offline, Blender 3D y navegación web 2B.",
-    "hero.ctaPrimary": "⚡ Descarga Gratis (Win · macOS · Linux · Raspberry Pi)",
-    "hero.ctaSecondary": "¿Cómo corre con ~38 MB de RAM en Raspberry Pi? ↓",
-    "hero.meta1": "Binario Nativo · ~38 MB RAM",
+    "hero.title": "Solo 38,6 MB Todo-en-Uno · Arranque en 1 Clic —<br/>De Modelado y Render 3D a Edición HWP/HWPX y 4-Office",
+    "hero.desc": "Olvida instaladores de varios gigabytes y Python/Node/Docker. Descomprime en 3 s y haz doble clic para abrir en 0,3 s: edita HWP/HWPX, Word, Excel y PPT 100% offline y conecta IA de alto rendimiento para modelado y render realista en Blender 3D.",
+    "hero.ctaPrimary": "⚡ Descarga Gratis — 38,6 MB (1 Clic)",
+    "hero.ctaSecondary": "¿Por qué 38,6 MB y 1 clic marcan la diferencia? ↓",
+    "hero.meta1": "38,6 MB Nativo · 1 Clic",
     "hero.meta2": "Control de Oficina y MCP IA-Nativo",
     "hero.meta3": "Temas Claro/Oscuro · 4 Idiomas",
     "hero.shotCaption": "▲ Pantalla real en Español (clic para ampliar)",
     "kpi.gate": "Compuertas Anti-Alucinación (L0–L5)",
-    "kpi.office": "Estudio Offline 4-Office/PDF y control 3D",
+    "kpi.officeNum": "HWP · 4-Office",
+    "kpi.office": "Edición Offline HWP/HWPX, Word, Excel y PPT",
     "kpi.mcp": "Control SW Tipado y Verificación Visual",
-    "kpi.ctx": "Búsqueda web, Gmail y render 3D con LLM local gratuito",
+    "kpi.ctx": "Inicio en 1 clic · Documentos Office, Web y Gmail",
     "sec0.kicker": "04 · POR QUÉ HANAREUM · ARQUITECTURA AMIGABLE CON LA IA",
     "sec0.title": "Más Allá de la Comodidad de Uso —<br/>Un Entorno Diseñado para que la IA No Falle",
     "sec0.sub": "La mayoría de las herramientas de IA solo añaden un chat sobre programas humanos, destruyendo formatos y fallando al hacer clic. Hanareum es una <strong>arquitectura de ejecución nativa para IA donde el agente lee, edita quirúrgicamente y verifica visualmente documentos y software externo</strong>.",
@@ -735,17 +786,17 @@ const I18N = {
     "proof.s1": "Herramientas OK",
     "proof.s2": "Duración",
     "proof.s3": "Costo Real",
-    "sec4.kicker": "07 · 94 HERRAMIENTAS MCP · CAD · PCB · 3D · REMOTO",
-    "sec4.title": "Más Allá de la Oficina — CAD, PCB, Blender 3D y Control desde tu Móvil",
-    "sec4.sub": "Orquesta Blender 3D vía MCP para transformar fotografías reales en un complejo energético 3D con sistema ESS de 3MWh renderizado con Cycles GPU.",
-    "blender.cap1": "① Vista Aérea — Complejo Industrial 3D y Sistema ESS Frontal de 3MWh (Blender 5.1 Cycles GPU)",
+    "sec4.kicker": "07 · MODELADO 3D, RENDERIZADO E INGENIERÍA MCP · IA API DE ALTO RENDIMIENTO",
+    "sec4.title": "Impulsado por APIs de Alto Rendimiento — 3D, Render Cycles, CAD y PCB",
+    "sec4.sub": "El modelado 3D complejo, render Cycles GPU, FreeCAD y KiCad superan a los modelos locales pequeños: conecta <strong>OpenRouter (DeepSeek v4.1 Flash) o APIs Frontier</strong> en Hanareum para controlar 94 herramientas MCP con precisión.",
+    "blender.cap1": "① Vista Aérea — Complejo Industrial 3D y Sistema ESS Frontal de 3MWh (API Alto Rendimiento + Blender Cycles)",
     "blender.cap2": "② Vista de Calle + ESS (Después) — Mismo ángulo con contenedores BESS, inversor PCS y transformador",
     "blender.cap3": "③ Detalle del ESS de 3MWh — Contenedores BESS, Inversor PCS 2MW y Transformador",
     "blender.cap4": "④ Visualización Nocturna — Iluminación interior de fachada y LEDs del sistema ESS",
     "blender.cap5": "⑤ Malla 3D Clay AO — Geometría poligonal 3D real verificada en Blender",
-    "blender.t1": "① Aérea Cycles",
-    "blender.t2": "② Calle + ESS",
-    "blender.t3": "③ Detalle ESS",
+    "blender.t1": "① Aérea",
+    "blender.t2": "② Calle+ESS",
+    "blender.t3": "③ Detalle",
     "blender.t4": "④ Nocturno",
     "blender.t5": "⑤ Malla 3D",
     "cap.c1Title": "FreeCAD 1.1 y CalculiX FEM",
@@ -781,9 +832,16 @@ const I18N = {
     "dl.btnRpi": "🍓 Descargar Raspberry Pi ARM64 (v0.9.8)",
     "dl.allReleases": "Ver Versiones Oficiales y Firmas Ed25519 ↗",
     "dl.secPolicy": "Arquitectura de Seguridad (SECURITY.md) ↗",
-    "q2b.kicker": "02 · QWEN 2B LOCAL · BÚSQUEDA WEB, 4 NAVEGADORES Y GMAIL VÍA TELEGRAM",
-    "q2b.title": "Búsqueda Web y Control de Gmail con un Modelo Local 2B —<br/>Posible Gracias al Arnés Interno de Hanareum",
-    "q2b.sub": "Los modelos locales de 2B convencionales colapsan ante el HTML bruto de las páginas web. Hanareum integra un <strong>buscador backend nativo sin navegador, control para Chrome/Firefox/Edge/Brave, instantáneas DOM numeradas (#1–#80) y automatización de Gmail desde Telegram</strong>.",
+    "q2b.kicker": "02 · LLM LOCAL EN 1 CLIC · OFICINA, BÚSQUEDA WEB Y GMAIL POR TELEGRAM",
+    "q2b.title": "Usa LLM Locales en 1 Clic Dentro de Hanareum —<br/>Documentos Office, Búsqueda Web 2B y Gmail por Telegram",
+    "q2b.sub": "Sin terminal ni comandos: pulsa un botón dentro de Hanareum para <strong>descargar y ejecutar LLM locales gratuitos (EXAONE, Qwen, 75 GGUF) al instante</strong>. Nuestro buscador integrado y mapa DOM de 80 elementos permiten automatizar Office, búsqueda web y Gmail incluso en un portátil 2B.",
+    "q2b.oneClickBadge": "⚡ LLM LOCAL EN 1 CLIC · SIN TERMINAL",
+    "q2b.oneClickTitle": "Inicia Modelos Locales Gratuitos en 1 Clic Dentro de Hanareum",
+    "q2b.oneClickDesc": "Detecta automáticamente tu RAM/VRAM, recomienda el modelo seguro y lo pone en marcha en segundos con 0% envío a la nube para tus documentos.",
+    "q2b.scopeOkBadge": "✅ Óptimo con LLM Local",
+    "q2b.scopeOkText": "<strong>Redacción, resumen y edición de tablas HWP/Word/Excel/PPT</strong>, búsqueda web en vivo y Gmail desde Telegram",
+    "q2b.scopeApiBadge": "⚡ Usa API para 3D/CAD",
+    "q2b.scopeApiText": "<strong>Modelado/renderizado Blender 3D y diseño CAD/PCB</strong> requieren mayor capacidad: conecta DeepSeek o APIs Frontier (Sección 07).",
     "q2b.oldBadge": "LÍMITE DE MODELOS 2B COMUNES",
     "q2b.oldTitle": "¿Por qué fallan los modelos 2B tradicionales al navegar?",
     "q2b.old1": "El HTML/DOM sin filtrar (30k–100k tokens) satura el contexto al instante",
@@ -866,45 +924,62 @@ const I18N = {
     "inq.copied": "✓ Resumen copiado. Pégalo en tu correo dirigido a minho@tiripstec.com.",
     "inq.opened": "✓ Cliente de correo abierto. Si usas webmail, copia el resumen y envíalo a minho@tiripstec.com.",
     "footer.copy": "Copyright © 2026 TIRIPS Inc. Todos los derechos reservados. Distribución oficial de binarios cerrados.",
-    "nav.ultralight": "Bajo RAM · 4 SO",
-    "nav.blender": "Blender 3D",
-    "hero.pill1": "🍓 Listo para Raspberry Pi · 25 MB RAM",
-    "hero.pill2": "⚡ 3 s Sin Instalar · HWP y PDF Offline",
-    "hero.pill3": "🖱️ 0,3 s en 1 Clic · Win·macOS·Linux·RPi",
+    "nav.ultralight": "38MB · 4 SO",
+    "nav.blender": "3D y Oficina",
+    "hero.pill1": "⚡ Solo 38,6 MB Todo-en-Uno (99% Más Ligero)",
+    "hero.pill2": "🖱️ 3 s Extraer · Arranque en 0,3 s en 1 Clic",
+    "hero.pill3": "📄 HWP/HWPX · 4-Office + Render 3D Blender",
     "hero.t1v": "0,3 s",
     "hero.t1l": "Arranque en 1 clic",
     "hero.t2v": "0,047 s",
-    "hero.t2l": "Edición quirúrgica Excel/Doc",
-    "hero.t3v": "3,93 s",
-    "hero.t3l": "Render PBR 3D con Qwen 2B",
+    "hero.t2l": "Edición quirúrgica Excel/HWP",
+    "hero.t3v": "0,32 s",
+    "hero.t3l": "Render HWP 6 págs. offline",
     "hero.t4v": "63,4 s",
-    "hero.t4l": "Complejo 3D + Excel BOM + Informe",
-    "cinema.liveTag": "BLENDER 3D MCP · RESULTADO REAL GENERADO",
+    "hero.t4l": "Complejo 3D + Informe con API Cloud",
+    "cinema.liveTag": "MODELADO 3D → RENDER · API ALTO RENDIMIENTO",
     "cinema.prompt": "“Convierte la foto de calle en un complejo 3D, añade un sistema ESS de 3MWh al frente y renderiza vistas realistas.”",
-    "cinema.compareBtn": "⇄ Comparar Foto Original",
-    "cinema.compareAfterBtn": "⇄ Ver Render 3D ESS",
-    "cinema.autoOn": "▶ Rotación Auto",
-    "cinema.autoOff": "⏸ Vista Manual",
-    "cinema.zoomHint": "Clic para ampliar en HD ↗",
-    "blender.t0": "📷 Foto Original",
-    "blender.t6": "⑥ Modelo 2B 3,93s",
+    "cinema.compareBtn": "⇄ Foto Original",
+    "cinema.compareAfterBtn": "⇄ Ver Render 3D",
+    "cinema.autoOn": "▶ Auto",
+    "cinema.autoOff": "⏸ Pausa",
+    "cinema.zoomHint": "Clic para ampliar ↗",
+    "blender.t0": "📷 Original",
     "blender.cap0": "📷 [Entrada Original] Fotografía real 2D a nivel de calle antes de instalar la planta ESS de 3MWh",
-    "blender.cap6": "⑥ Prueba con Qwen 2B Local (2,7 GB) — Pieza industrial PBR renderizada localmente en solo 3,93 s",
     "blender.spec0": "ENTRADA · Fotografía 2D de Referencia (Antes)",
-    "blender.spec1": "Blender 5.1 Cycles GPU · Vista Aérea 3MWh ESS",
+    "blender.spec1": "API Alto Rendimiento + Blender Cycles · Vista Aérea ESS",
     "blender.spec2": "DESPUÉS · Gemelo Digital 3D + ESS Instalado",
     "blender.spec3": "DETALLE · Contenedores BESS · PCS 2MW · Transformador",
     "blender.spec4": "NOCTURNO · Simulación Lumínica Arquitectónica",
     "blender.spec5": "GEOMETRÍA 3D · Malla Poligonal Clay AO Verificada",
-    "blender.spec6": "QWEN 2B LOCAL · Render PBR de Estudio en 3,93 s",
+    "ocinema.liveTag": "ESTUDIO HWP/HWPX · WORD · PPT · EXCEL",
+    "ocinema.prompt": "“Edita HWP/HWPX con tablas y ecuaciones, Word, PowerPoint y Excel 100% offline sin instalar Office”",
+    "ocinema.t0": "① HWP Tablas",
+    "ocinema.t1": "② HWP Mates",
+    "ocinema.t2": "③ HWPX·IA",
+    "ocinema.t3": "④ PPT Studio",
+    "ocinema.t4": "⑤ Excel Pro",
+    "ocinema.t5": "⑥ Word Pro",
+    "ocinema.spec0": "Estudio HWP Offline · 0 Solapamiento de Tablas",
+    "ocinema.spec1": "Ecuaciones y Estadísticas HWP · 6 págs. en 0,32 s",
+    "ocinema.spec2": "HWPX + Copiloto IA Integrado en Vivo",
+    "ocinema.spec3": "PowerPoint Studio · Tema Editorial Negro",
+    "ocinema.spec4": "Excel Pro · 450+ Fórmulas y Gráficos",
+    "ocinema.spec5": "Word Pro · Cinta MS 365 sin Pérdida de Formato",
+    "ocinema.cap0": "① Estudio .hwp Offline — Abre, edita y exporta artículos multicolumna y tablas a PDF vectorial sin solapamientos",
+    "ocinema.cap1": "② Ecuaciones y Estadísticas .hwp — Renderizado matemático nítido y conteo real de palabras/tablas",
+    "ocinema.cap2": "③ HWPX + Copiloto IA — Edita formularios oficiales con lenguaje natural conservando el 100% del diseño",
+    "ocinema.cap3": "④ PowerPoint Studio — Crea y edita diapositivas ejecutivas y tablas nativas en tema Claro u Oscuro",
+    "ocinema.cap4": "⑤ Excel Pro (450+ Funciones) — Fórmulas en vivo, estilo corporativo y gráficos sin MS Excel",
+    "ocinema.cap5": "⑥ Word Pro — Edita propuestas .docx con cinta profesional y exportación limpia a PDF",
     "hero.uiKicker": "INTERFAZ EN VIVO · 4 IDIOMAS",
-    "hero.uiTitle": "La Estación Ultraligera Hanareum que Controla 3D y Oficina",
-    "hero.uiDesc": "Cambia entre KO/EN/ES/RU o Claro/Oscuro arriba para ver capturas reales traducidas. Conecta LLM locales, claves API y Telegram desde la pantalla inicial.",
-    "kpi.sizeNum": "25 MB RAM",
-    "kpi.size": "Ultraligero · Funciona 24/7 incluso en Raspberry Pi",
-    "kpi.speedNum": "4 SO · 1 Clic",
-    "kpi.speed": "Win · macOS · Linux · Raspberry Pi arranque en 0,3 s",
-    "kpi.localNum": "Web y 3D en 2B",
+    "hero.uiTitle": "Un Solo Ejecutable de 38,6 MB que Controla Oficina y 3D",
+    "hero.uiDesc": "Cambia entre KO/EN/ES/RU o Claro/Oscuro arriba. Inicia LLM locales en 1 clic, claves API y Telegram desde la pantalla inicial.",
+    "kpi.sizeNum": "38,6 MB",
+    "kpi.size": "Paquete Todo-en-Uno · 99% Más Ligero que Multi-GB",
+    "kpi.speedNum": "3 s · 1 Clic",
+    "kpi.speed": "Sin instalador · Arranque instantáneo en 0,3 s",
+    "kpi.localNum": "LLM Local 1-Clic",
     "ultra.kicker": "01 · MOTOR NATIVO ULTRALIGERO · BAJO RAM · RASPBERRY PI Y MULTI-SO",
     "ultra.title": "Tan Ligero para Correr 24/7 en Raspberry Pi —<br/>Un Clic en macOS, Linux, Windows y ARM64",
     "ultra.sub": "Otros agentes locales exigen <strong>2,5 GB–4,8 GB</strong> de Python, Node.js, Docker y Electron y consumen <strong>>1,5 GB de RAM en reposo</strong>. Hanareum concentra todo — incluido motor HWP/PDF offline y 94 MCP — en un binario nativo de apenas <strong>~38 MB de RAM</strong>.",
@@ -951,7 +1026,7 @@ const I18N = {
     readme: "README.ru.md",
     "brand.sub": "СВЕРХЛЁГКИЙ ИИ · v0.9.8",
     "nav.ainative": "ИИ-ядро",
-    "nav.qwen2b": "2B Поиск и Почта",
+    "nav.qwen2b": "1-Клик LLM",
     "nav.office": "Офис",
     "nav.themes": "Темы UI",
     "nav.economics": "ROI",
@@ -964,18 +1039,19 @@ const I18N = {
     "common.white": "Светлая",
     "common.black": "Тёмная",
     "hero.kicker": "ИИ-ДРУЖЕСТВЕННАЯ АРХИТЕКТУРА · ЛОКАЛЬНЫЙ АГЕНТ",
-    "hero.title": "Настолько лёгкий, что работает на Raspberry Pi —<br/>Локальный ИИ в 1 клик для офиса, веба и 3D",
-    "hero.desc": "Никаких гигабайтных установщиков, Python, Node.js или Docker. Всего ~38 МБ ОЗУ в простое — мгновенный запуск за 0,3 с на Windows, macOS, Linux и Raspberry Pi (ARM64) со встроенным офлайн 4-Office/PDF, Blender 3D и веб-поиском 2B.",
-    "hero.ctaPrimary": "⚡ Скачать бесплатно (Win · macOS · Linux · Raspberry Pi)",
-    "hero.ctaSecondary": "Как он работает с ~38 МБ ОЗУ на Raspberry Pi? ↓",
-    "hero.meta1": "Нативный файл · ~38 МБ ОЗУ",
+    "hero.title": "Всего 38,6 МБ Всё-в-одном · Запуск в 1 Клик —<br/>От 3D-моделирования и рендера до офлайн HWP/HWPX и 4-Office",
+    "hero.desc": "Никаких гигабайтных установщиков и Python/Node/Docker. Распакуйте за 3 с и запустите за 0,3 с: редактируйте HWP/HWPX, Word, Excel и PPT 100% офлайн, а через мощные API-модели выполняйте 3D-моделирование и фотореалистичный рендер в Blender.",
+    "hero.ctaPrimary": "⚡ Скачать бесплатно — 38,6 МБ (1 Клик)",
+    "hero.ctaSecondary": "Почему 38,6 МБ и запуск в 1 клик решают всё? ↓",
+    "hero.meta1": "38,6 МБ нативный файл · 1 клик",
     "hero.meta2": "ИИ-нативное управление офисом и MCP",
     "hero.meta3": "Светлая/Тёмная UI · 4 языка",
     "hero.shotCaption": "▲ Живой интерфейс на русском (клик для увеличения)",
     "kpi.gate": "Шлюзы защиты от галлюцинаций (L0–L5)",
-    "kpi.office": "Офлайн 4-Office/PDF и управление 3D/САПР",
+    "kpi.officeNum": "HWP · 4-Office",
+    "kpi.office": "Офлайн-редакторы HWP/HWPX, Word, Excel и PPT",
     "kpi.mcp": "Типизированное управление ПО и зрение",
-    "kpi.ctx": "Поиск, Gmail и 3D-рендер на бесплатной локальной 2B LLM",
+    "kpi.ctx": "Запуск в 1 клик · Офис, веб-поиск и Gmail",
     "sec0.kicker": "04 · ПОЧЕМУ HANAREUM · ИИ-ДРУЖЕСТВЕННАЯ АРХИТЕКТУРА",
     "sec0.title": "Не просто удобство для человека —<br/>Архитектура, в которой ИИ работает безошибочно",
     "sec0.sub": "Обычные ИИ-инструменты лишь прикрепляют чат к программам для людей, из-за чего ломаются шаблоны и срываются клики. Hanareum создан с нуля как <strong>ИИ-дружественная платформа, позволяющая агенту точно читать, точечно править и визуально проверять документы и внешнее ПО</strong>.",
@@ -1050,18 +1126,18 @@ const I18N = {
     "proof.s1": "Инструментов ОК",
     "proof.s2": "Время",
     "proof.s3": "Затраты",
-    "sec4.kicker": "07 · 94 ИНСТРУМЕНТА MCP · САПР · PCB · 3D · ДОСТУП",
-    "sec4.title": "Больше чем офис — САПР, PCB, фотореалистичный 3D и доступ с телефона",
-    "sec4.sub": "Интеграция с открытым Blender 3D через MCP позволяет построить 3D-модель промышленного комплекса с системой накопления энергии ESS 3МВт·ч и выполнить рендер Cycles GPU.",
-    "blender.cap1": "① Вид с воздуха — 3D-комплекс по уличному фото и площадка ESS 3 МВт·ч (Blender 5.1 Cycles GPU)",
+    "sec4.kicker": "07 · 3D-МОДЕЛИРОВАНИЕ, РЕНДЕР И САПР MCP · МОЩНЫЕ API-МОДЕЛИ",
+    "sec4.title": "Через мощные API-модели — 3D-моделирование, рендер Cycles, САПР и PCB",
+    "sec4.sub": "Сложное 3D-моделирование, рендер Cycles GPU, FreeCAD и KiCad выходят за рамки малых локальных моделей — подключите <strong>OpenRouter (DeepSeek v4.1 Flash) или Frontier API</strong> в Hanareum для точного управления 94 MCP-инструментами.",
+    "blender.cap1": "① Вид с воздуха — 3D-комплекс по уличному фото и площадка ESS 3 МВт·ч (API + Blender Cycles)",
     "blender.cap2": "② Вид с улицы + ESS (После) — Тот же ракурс с контейнерами BESS, инвертором PCS и трансформатором",
     "blender.cap3": "③ Крупный план ESS 3 МВт·ч — Контейнеры BESS, инвертор PCS 2 МВт и трансформатор",
     "blender.cap4": "④ Вечерний рендер — Внутренняя подсветка фасада и светодиодная индикация ESS",
     "blender.cap5": "⑤ 3D-сетка (Clay AO) — Подтверждение реальной полигональной 3D-геометрии сцены",
-    "blender.t1": "① Вид сверху",
-    "blender.t2": "② Улица + ESS",
-    "blender.t3": "③ Крупно ESS",
-    "blender.t4": "④ Вечерний вид",
+    "blender.t1": "① Сверху",
+    "blender.t2": "② Улица+ESS",
+    "blender.t3": "③ Крупно",
+    "blender.t4": "④ Вечер",
     "blender.t5": "⑤ 3D-сетка",
     "cap.c1Title": "FreeCAD 1.1 и расчёты CalculiX FEM",
     "cap.c1Desc": "Параметрическое 3D-моделирование (.FCStd/.step/.stl), захват 3D-вида, прочностной анализ и расчёт 3D-печати.",
@@ -1096,9 +1172,16 @@ const I18N = {
     "dl.btnRpi": "🍓 Скачать Raspberry Pi ARM64 (v0.9.8)",
     "dl.allReleases": "Официальные релизы и подписи Ed25519 ↗",
     "dl.secPolicy": "Архитектура безопасности (SECURITY.md) ↗",
-    "q2b.kicker": "02 · ЛОКАЛЬНАЯ QWEN 2B · ВЕБ-ПОИСК, 4 БРАУЗЕРА И GMAIL ЧЕРЕЗ TELEGRAM",
-    "q2b.title": "Веб-поиск и управление Gmail на сверхлёгкой модели 2B —<br/>Невозможное в обычных системах, реализовано в Hanareum",
-    "q2b.sub": "Обычные локальные модели 2B мгновенно переполняются от сырого HTML и ломают JSON-вызовы браузера. В Hanareum встроен <strong>собственный поисковый движок без браузера, мост для Chrome/Firefox/Edge/Brave, сжатие DOM до 80 номерных элементов и управление Gmail через Telegram</strong>.",
+    "q2b.kicker": "02 · ЛОКАЛЬНАЯ LLM В 1 КЛИК · ОФИС, ВЕБ-ПОИСК И GMAIL В TELEGRAM",
+    "q2b.title": "Локальные LLM в 1 клик прямо в Hanareum —<br/>Офисные документы, веб-поиск 2B и управление Gmail",
+    "q2b.sub": "Без терминала и команд: нажмите одну кнопку в Hanareum, чтобы <strong>мгновенно скачать и запустить бесплатные локальные LLM (EXAONE, Qwen, 75 GGUF)</strong>. Встроенный поиск и карта DOM из 80 элементов позволяют даже компактной 2B-модели работать с документами, сетью и Gmail.",
+    "q2b.oneClickBadge": "⚡ ЛОКАЛЬНАЯ LLM В 1 КЛИК · БЕЗ ТЕРМИНАЛА",
+    "q2b.oneClickTitle": "Мгновенный запуск бесплатных локальных LLM в 1 клик",
+    "q2b.oneClickDesc": "Hanareum сам определяет ОЗУ/VRAM ПК, подбирает безопасную модель и запускает её одной кнопкой — 0% отправки документов в облако.",
+    "q2b.scopeOkBadge": "✅ Идеально для локальной LLM",
+    "q2b.scopeOkText": "<strong>Создание, резюме и правка таблиц HWP/Word/Excel/PPT</strong>, живой веб-поиск и Gmail через Telegram",
+    "q2b.scopeApiBadge": "⚡ Для 3D/САПР — API",
+    "q2b.scopeApiText": "<strong>3D-моделирование→рендер (Blender) и САПР/PCB</strong> сложны для малых локальных моделей — подключите DeepSeek или Frontier API (раздел 07).",
     "q2b.oldBadge": "ПОЧЕМУ ОБЫЧНЫЕ 2B НЕ РАБОТАЮТ",
     "q2b.oldTitle": "Почему стандартные модели 2B не справляются с браузером",
     "q2b.old1": "Сырой HTML/DOM (30k–100k токенов) мгновенно переполняет контекст 2B",
@@ -1181,45 +1264,62 @@ const I18N = {
     "inq.copied": "✓ Текст заявки скопирован! Отправьте его на minho@tiripstec.com.",
     "inq.opened": "✓ Почтовый клиент открыт. Для веб-почты скопируйте текст и отправьте на minho@tiripstec.com.",
     "footer.copy": "Copyright © 2026 TIRIPS Inc. Все права защищены. Официальное распространение закрытых бинарных сборок.",
-    "nav.ultralight": "Мало ОЗУ · 4 ОС",
-    "nav.blender": "Blender 3D",
-    "hero.pill1": "🍓 Работает на Raspberry Pi · 25 МБ ОЗУ",
-    "hero.pill2": "⚡ 3 с Без установки · Офлайн HWP и PDF",
-    "hero.pill3": "🖱️ 0,3 с в 1 клик · Win·macOS·Linux·RPi",
+    "nav.ultralight": "38МБ · 4 ОС",
+    "nav.blender": "3D и Офис",
+    "hero.pill1": "⚡ Всего 38,6 МБ Всё-в-одном (на 99% легче)",
+    "hero.pill2": "🖱️ 3 с Распаковка · Старт в 1 клик за 0,3 с",
+    "hero.pill3": "📄 HWP/HWPX · 4-Office + 3D-рендер Blender",
     "hero.t1v": "0,3 с",
     "hero.t1l": "Запуск в 1 клик",
     "hero.t2v": "0,047 с",
-    "hero.t2l": "Точечная правка Excel/Doc",
-    "hero.t3v": "3,93 с",
-    "hero.t3l": "PBR 3D-рендер на Qwen 2B",
+    "hero.t2l": "Точечная правка Excel/HWP",
+    "hero.t3v": "0,32 с",
+    "hero.t3l": "Офлайн-рендер HWP (6 стр.)",
     "hero.t4v": "63,4 с",
-    "hero.t4l": "3D-комплекс + Excel BOM + Отчёт",
-    "cinema.liveTag": "BLENDER 3D MCP · РЕАЛЬНЫЙ РЕЗУЛЬТАТ ИИ",
+    "hero.t4l": "3D-комплекс + Отчёт через API",
+    "cinema.liveTag": "3D-МОДЕЛИРОВАНИЕ → РЕНДЕР · МОЩНЫЙ API",
     "cinema.prompt": "«Преобразуй уличное фото в 3D-комплекс, добавь площадку ESS на 3 МВт·ч и выполни фотореалистичный рендер»",
-    "cinema.compareBtn": "⇄ Сравнить с исходным фото",
-    "cinema.compareAfterBtn": "⇄ Показать 3D-рендер ESS",
-    "cinema.autoOn": "▶ Автопоказ",
-    "cinema.autoOff": "⏸ Вручную",
-    "cinema.zoomHint": "Клик для увеличения HD ↗",
-    "blender.t0": "📷 Исходное фото",
-    "blender.t6": "⑥ 2B за 3,93 с",
+    "cinema.compareBtn": "⇄ Исходное фото",
+    "cinema.compareAfterBtn": "⇄ 3D-рендер ESS",
+    "cinema.autoOn": "▶ Авто",
+    "cinema.autoOff": "⏸ Пауза",
+    "cinema.zoomHint": "Увеличить ↗",
+    "blender.t0": "📷 Фото",
     "blender.cap0": "📷 [Исходное фото] Реальный 2D-снимок с улицы до размещения комплекса накопления энергии ESS 3 МВт·ч",
-    "blender.cap6": "⑥ Тест локальной Qwen 2B (2,7 ГБ) — Студийный PBR-рендер детали на бесплатной 2B-модели за 3,93 с",
     "blender.spec0": "ВХОД · Исходная 2D-панорама улицы (До)",
-    "blender.spec1": "Blender 5.1 Cycles GPU · Аэрофотоснимок 3 МВт·ч ESS",
+    "blender.spec1": "Мощный API + Blender Cycles · Вид сверху ESS",
     "blender.spec2": "ПОСЛЕ · Цифровой 3D-двойник + установленная ESS",
     "blender.spec3": "ДЕТАЛИ · Контейнеры BESS · PCS 2 МВт · Трансформатор",
     "blender.spec4": "СУМЕРКИ · Архитектурная световая симуляция",
     "blender.spec5": "3D-ГЕОМЕТРИЯ · Полигональная сетка Ambient Occlusion",
-    "blender.spec6": "ЛОКАЛЬНАЯ QWEN 2B · PBR-рендер за 3,93 секунды",
+    "ocinema.liveTag": "СТУДИЯ HWP/HWPX · WORD · PPT · EXCEL",
+    "ocinema.prompt": "«Редактируйте многоколоночный HWP/HWPX с формулами, Word, PowerPoint и Excel 100% офлайн»",
+    "ocinema.t0": "① HWP Табл.",
+    "ocinema.t1": "② HWP Форм.",
+    "ocinema.t2": "③ HWPX·ИИ",
+    "ocinema.t3": "④ PPT",
+    "ocinema.t4": "⑤ Excel",
+    "ocinema.t5": "⑥ Word",
+    "ocinema.spec0": "Офлайн-студия HWP · 0 наложений таблиц",
+    "ocinema.spec1": "Формулы и статистика HWP · 6 стр. за 0,32 с",
+    "ocinema.spec2": "HWPX + встроенный ИИ-помощник в реальном времени",
+    "ocinema.spec3": "PowerPoint Studio · Чёрная редакционная тема",
+    "ocinema.spec4": "Excel Pro · 450+ живых формул и диаграмм",
+    "ocinema.spec5": "Word Pro · Лента MS 365 без потери верстки",
+    "ocinema.cap0": "① Офлайн-студия .hwp — Многоколоночные статьи и таблицы без наложений с прямым экспортом в векторный PDF",
+    "ocinema.cap1": "② Формулы и статистика .hwp — Чёткий рендер математических формул и точный подсчёт слов и таблиц",
+    "ocinema.cap2": "③ HWPX + ИИ-помощник — Точечная правка официальных бланков обычным языком со 100% сохранностью шаблона",
+    "ocinema.cap3": "④ PowerPoint Studio — Редактирование презентаций и таблиц в светлой и тёмной темах",
+    "ocinema.cap4": "⑤ Excel Pro (450+ функций) — Живые формулы, оформление и диаграммы в браузере без MS Excel",
+    "ocinema.cap5": "⑥ Word Pro — Корпоративные отчёты .docx с полной лентой инструментов и экспортом в PDF",
     "hero.uiKicker": "ЖИВОЙ ИНТЕРФЕЙС · 4 ЯЗЫКА",
-    "hero.uiTitle": "Сверхлёгкая среда Hanareum, управляющая 3D и офисом",
-    "hero.uiDesc": "Переключайте KO/EN/ES/RU и светлую/тёмную темы выше. Подключение локальных LLM, API-ключей и Telegram выполняется прямо на стартовом экране.",
-    "kpi.sizeNum": "25 МБ ОЗУ",
-    "kpi.size": "Минимум памяти · Работает 24/7 даже на Raspberry Pi",
-    "kpi.speedNum": "4 ОС · 1 Клик",
-    "kpi.speed": "Win · macOS · Linux · Raspberry Pi старт за 0,3 с",
-    "kpi.localNum": "2B Веб и 3D",
+    "hero.uiTitle": "Один файл 38,6 МБ управляет офисом и 3D-задачами",
+    "hero.uiDesc": "Переключайте KO/EN/ES/RU и светлую/тёмную темы выше. Локальные LLM в 1 клик, API-ключи и Telegram подключаются на стартовом экране.",
+    "kpi.sizeNum": "38,6 МБ",
+    "kpi.size": "Всё-в-одном · На 99% легче многогигабайтных сред",
+    "kpi.speedNum": "3 с · 1 Клик",
+    "kpi.speed": "Без установки · Мгновенный старт за 0,3 с",
+    "kpi.localNum": "1-Клик Лок. LLM",
     "ultra.kicker": "01 · СВЕРХЛЁГКОЕ НАТИВНОЕ ЯДРО · МАЛО ОЗУ · RASPBERRY PI И 4 ОС",
     "ultra.title": "Работает 24/7 даже на Raspberry Pi —<br/>Запуск в 1 клик на macOS, Linux, Windows и ARM64",
     "ultra.sub": "Обычные локальные ИИ-агенты требуют <strong>2,5–4,8 ГБ</strong> Python, Node.js, Docker и Electron и занимают <strong>>1,5 ГБ ОЗУ в простое</strong>. Hanareum объединяет всё — включая офлайн HWP/PDF и 94 MCP — в одном нативном файле с потреблением <strong>~38 МБ ОЗУ</strong>.",
@@ -1575,9 +1675,20 @@ const BLENDER_IMAGES = [
   { src: "./screenshots/blender/render_00_streetview_ref.webp", capKey: "blender.cap0", specKey: "blender.spec0" },
   { src: "./screenshots/blender/render_03_ess_closeup.webp", capKey: "blender.cap3", specKey: "blender.spec3" },
   { src: "./screenshots/blender/render_04_sunset_dusk.webp", capKey: "blender.cap4", specKey: "blender.spec4" },
-  { src: "./screenshots/blender/render_05_clay_3d_mesh.webp", capKey: "blender.cap5", specKey: "blender.spec5" },
-  { src: "./screenshots/blender/render_06_qwen2b_pbr.webp", capKey: "blender.cap6", specKey: "blender.spec6" }
+  { src: "./screenshots/blender/render_05_clay_3d_mesh.webp", capKey: "blender.cap5", specKey: "blender.spec5" }
 ];
+
+function getOfficeHeroImages() {
+  const isKo = state.lang === "ko";
+  return [
+    { src: "./screenshots/office/hwp_v098_table_light.webp", capKey: "ocinema.cap0", specKey: "ocinema.spec0" },
+    { src: "./screenshots/office/hwp_v098_eq_light.webp", capKey: "ocinema.cap1", specKey: "ocinema.spec1" },
+    { src: "./screenshots/office/ai_copilot.webp", capKey: "ocinema.cap2", specKey: "ocinema.spec2" },
+    { src: isKo ? "./screenshots/office/ppt_dark.webp" : "./screenshots/office/en_ppt_dark.webp", capKey: "ocinema.cap3", specKey: "ocinema.spec3" },
+    { src: isKo ? "./screenshots/office/excel_light.webp" : "./screenshots/office/en_excel_light.webp", capKey: "ocinema.cap4", specKey: "ocinema.spec4" },
+    { src: isKo ? "./screenshots/office/word_light.webp" : "./screenshots/office/en_word_light.webp", capKey: "ocinema.cap5", specKey: "ocinema.spec5" }
+  ];
+}
 
 const state = {
   lang: "ko",
@@ -1585,7 +1696,8 @@ const state = {
   heroShotMode: "light",
   officeTab: "ppt",
   galleryMode: "both",
-  blenderIdx: 0
+  blenderIdx: 0,
+  officeHeroIdx: 0
 };
 
 function t(key) {
@@ -1596,7 +1708,7 @@ function applyTranslations() {
   document.documentElement.lang = state.lang;
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
-    if (key === "hero.title" || key === "ultra.title" || key === "ultra.sub" || key === "sec0.title" || key === "sec0.sub" || key === "q2b.title" || key === "q2b.sub" || key === "q2b.new1" || key === "q2b.new2" || key === "q2b.new3" || key === "sec5.sub" || key === "sec7.sub" || key === "inq.boxDesc") {
+    if (key === "hero.title" || key === "ultra.title" || key === "ultra.sub" || key === "sec0.title" || key === "sec0.sub" || key === "sec4.sub" || key === "q2b.title" || key === "q2b.sub" || key === "q2b.scopeOkText" || key === "q2b.scopeApiText" || key === "q2b.new1" || key === "q2b.new2" || key === "q2b.new3" || key === "sec5.sub" || key === "sec7.sub" || key === "inq.boxDesc") {
       el.innerHTML = t(key);
     } else if (key === "theme.toDark" || key === "theme.toLight") {
       el.textContent = state.siteTheme === "light" ? t("theme.toDark") : t("theme.toLight");
@@ -1628,8 +1740,26 @@ function applyTranslations() {
   const autoBtn = document.getElementById("cinemaAutoBtn");
   if (autoBtn) autoBtn.textContent = state.cinemaAuto !== false ? t("cinema.autoOn") : t("cinema.autoOff");
 
-  // Swap monochrome economics charts to English for non-Korean languages
+  // Update Hero 4-Office Auto-Cycling Stage (localized PPT/Excel/Word thumbnails + active frame)
   const isKo = state.lang === "ko";
+  const oThumbPpt = document.getElementById("oThumbPpt");
+  const oThumbExcel = document.getElementById("oThumbExcel");
+  const oThumbWord = document.getElementById("oThumbWord");
+  if (oThumbPpt) oThumbPpt.src = isKo ? "./screenshots/office/ppt_dark.webp" : "./screenshots/office/en_ppt_dark.webp";
+  if (oThumbExcel) oThumbExcel.src = isKo ? "./screenshots/office/excel_light.webp" : "./screenshots/office/en_excel_light.webp";
+  if (oThumbWord) oThumbWord.src = isKo ? "./screenshots/office/word_light.webp" : "./screenshots/office/en_word_light.webp";
+  const officeImgs = getOfficeHeroImages();
+  const curOffice = officeImgs[state.officeHeroIdx] || officeImgs[0];
+  const oImg = document.getElementById("officeActiveImg");
+  if (oImg && oImg.getAttribute("src") !== curOffice.src) oImg.src = curOffice.src;
+  const oCap = document.getElementById("officeActiveCap");
+  if (oCap) oCap.textContent = t(curOffice.capKey);
+  const oSpec = document.getElementById("officeSpecChip");
+  if (oSpec) oSpec.textContent = t(curOffice.specKey);
+  const oAutoBtn = document.getElementById("officeAutoBtn");
+  if (oAutoBtn) oAutoBtn.textContent = state.officeAuto !== false ? t("cinema.autoOn") : t("cinema.autoOff");
+
+  // Swap monochrome economics charts to English for non-Korean languages
   const chartTime = document.getElementById("chartTimeImg");
   const chartCost = document.getElementById("chartCostImg");
   if (chartTime) chartTime.src = isKo ? "./screenshots/charts/chart_workflow_time.webp" : "./screenshots/charts/chart_workflow_time_en.webp";
@@ -1818,7 +1948,7 @@ function setBlenderFrame(idx) {
   document.getElementById("blenderActiveCap").textContent = t(item.capKey);
   const specChip = document.getElementById("cinemaSpecChip");
   if (specChip) specChip.textContent = t(item.specKey);
-  document.querySelectorAll(".b-thumb").forEach((b) => {
+  document.querySelectorAll("#blenderThumbs .b-thumb").forEach((b) => {
     b.classList.toggle("active", Number(b.getAttribute("data-bidx")) === state.blenderIdx);
   });
   const cmpBtn = document.getElementById("cinemaBeforeAfterBtn");
@@ -1830,7 +1960,7 @@ function setBlenderFrame(idx) {
   if (bar) bar.style.width = "0%";
 }
 
-document.querySelectorAll(".b-thumb").forEach((btn) => {
+document.querySelectorAll("#blenderThumbs .b-thumb").forEach((btn) => {
   btn.addEventListener("click", () => {
     setBlenderFrame(Number(btn.getAttribute("data-bidx")));
   });
@@ -1862,15 +1992,78 @@ if (heroStageEl) {
   heroStageEl.addEventListener("mouseleave", () => { cinemaHoverPaused = false; });
 }
 
-window.setInterval(() => {
-  if (!state.cinemaAuto || cinemaHoverPaused || document.hidden) return;
-  cinemaElapsedMs += 115;
-  const bar = document.getElementById("cinemaProgressBar");
-  if (bar) {
-    bar.style.width = `${Math.min(100, (cinemaElapsedMs / CINEMA_INTERVAL_MS) * 100).toFixed(1)}%`;
+// Right Stage: 4-Office (HWP / HWPX / PPT / Excel / Word) Auto-Cycling Engine
+state.officeAuto = true;
+let officeHoverPaused = false;
+let officeElapsedMs = 0;
+const OFFICE_INTERVAL_MS = 4800;
+
+function setOfficeHeroFrame(idx) {
+  const imgs = getOfficeHeroImages();
+  state.officeHeroIdx = ((idx % imgs.length) + imgs.length) % imgs.length;
+  officeElapsedMs = 0;
+  const item = imgs[state.officeHeroIdx];
+  const imgEl = document.getElementById("officeActiveImg");
+  if (imgEl && imgEl.getAttribute("src") !== item.src) {
+    imgEl.src = item.src;
   }
-  if (cinemaElapsedMs >= CINEMA_INTERVAL_MS) {
-    setBlenderFrame(state.blenderIdx + 1);
+  const capEl = document.getElementById("officeActiveCap");
+  if (capEl) capEl.textContent = t(item.capKey);
+  const specEl = document.getElementById("officeSpecChip");
+  if (specEl) specEl.textContent = t(item.specKey);
+  document.querySelectorAll("#officeThumbs .o-thumb").forEach((b) => {
+    b.classList.toggle("active", Number(b.getAttribute("data-oidx")) === state.officeHeroIdx);
+  });
+  const bar = document.getElementById("officeProgressBar");
+  if (bar) bar.style.width = "0%";
+}
+
+document.querySelectorAll("#officeThumbs .o-thumb").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    setOfficeHeroFrame(Number(btn.getAttribute("data-oidx")));
+  });
+});
+
+const officeAutoBtn = document.getElementById("officeAutoBtn");
+if (officeAutoBtn) {
+  officeAutoBtn.addEventListener("click", () => {
+    state.officeAuto = !state.officeAuto;
+    officeAutoBtn.classList.toggle("active", state.officeAuto);
+    officeAutoBtn.setAttribute("aria-pressed", String(state.officeAuto));
+    officeAutoBtn.textContent = state.officeAuto ? t("cinema.autoOn") : t("cinema.autoOff");
+    officeElapsedMs = 0;
+    const bar = document.getElementById("officeProgressBar");
+    if (bar && !state.officeAuto) bar.style.width = "0%";
+  });
+}
+
+const officeStageEl = document.getElementById("hero-office-stage");
+if (officeStageEl) {
+  officeStageEl.addEventListener("mouseenter", () => { officeHoverPaused = true; });
+  officeStageEl.addEventListener("mouseleave", () => { officeHoverPaused = false; });
+}
+
+window.setInterval(() => {
+  if (document.hidden) return;
+  if (state.cinemaAuto && !cinemaHoverPaused) {
+    cinemaElapsedMs += 115;
+    const bar = document.getElementById("cinemaProgressBar");
+    if (bar) {
+      bar.style.width = `${Math.min(100, (cinemaElapsedMs / CINEMA_INTERVAL_MS) * 100).toFixed(1)}%`;
+    }
+    if (cinemaElapsedMs >= CINEMA_INTERVAL_MS) {
+      setBlenderFrame(state.blenderIdx + 1);
+    }
+  }
+  if (state.officeAuto && !officeHoverPaused) {
+    officeElapsedMs += 115;
+    const oBar = document.getElementById("officeProgressBar");
+    if (oBar) {
+      oBar.style.width = `${Math.min(100, (officeElapsedMs / OFFICE_INTERVAL_MS) * 100).toFixed(1)}%`;
+    }
+    if (officeElapsedMs >= OFFICE_INTERVAL_MS) {
+      setOfficeHeroFrame(state.officeHeroIdx + 1);
+    }
   }
 }, 115);
 
