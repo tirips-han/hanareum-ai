@@ -2984,6 +2984,62 @@ a {
   line-height: 1.5;
   color: var(--muted);
 }
+.cli-howto-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.cli-step {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 11px 13px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  font-size: 0.8rem;
+  line-height: 1.48;
+  color: var(--ink);
+}
+.cli-step-no {
+  font-size: 0.68rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+.cli-extra {
+  border-top: 1px dashed var(--border);
+  padding-top: 10px;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+.cli-extra summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--ink);
+  user-select: none;
+}
+.cli-extra-body {
+  margin-top: 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.cli-extra-body code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  color: var(--ink);
+  word-break: break-all;
+}
+@media (max-width: 820px) {
+  .cli-howto-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 @media (max-width: 640px) {
   .cli-install-card {
     padding: 16px;

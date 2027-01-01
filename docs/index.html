@@ -11,7 +11,7 @@
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" /></noscript>
   <link rel="preload" as="image" href="./screenshots/blender/render_01_aerial_hero.webp" type="image/webp" fetchpriority="high" />
   <link rel="preload" as="image" href="./screenshots/office/hwp_v098_table_light.webp" type="image/webp" fetchpriority="high" />
-  <link rel="stylesheet" href="./styles.css?v=20270101c" />
+  <link rel="stylesheet" href="./styles.css?v=20270101d" />
 </head>
 <body>
   <!-- Sticky Responsive Editorial Header (Zero Mobile Overflow Guaranteed) -->
@@ -88,6 +88,7 @@
             <a class="btn btn-primary btn-hero-main" href="#download">
               <span data-i18n="hero.ctaPrimary">⚡ 39.4 MB 초경량 무료 다운로드 (원클릭 실행)</span>
             </a>
+            <a class="btn btn-outline btn-hero-sub" href="#cli-install" data-i18n="hero.ctaCli">⌨️ PowerShell · 터미널 1줄 설치 ↓</a>
             <a class="btn btn-outline btn-hero-sub" href="#ultralight" data-i18n="hero.ctaSecondary">왜 39.4 MB·원클릭이 가능한가? ↓</a>
           </div>
 
@@ -1044,7 +1045,7 @@
         </div>
 
         <!-- One-Line Terminal / PowerShell Installer Box -->
-        <div class="cli-install-card">
+        <div id="cli-install" class="cli-install-card">
           <div class="cli-head">
             <div>
               <strong data-i18n="cli.title">⌨️ PowerShell · 터미널 1줄 명령어로 자동 설치 &amp; 실행</strong>
@@ -1063,7 +1064,33 @@
             <button type="button" id="copyCliBtn" class="btn btn-sm cli-copy-btn" data-i18n="cli.copy">명령어 복사</button>
           </div>
 
-          <p class="cli-note" data-i18n="cli.note">관리자 권한·sudo 없이 사용자 폴더에 설치되며 PATH에 hanareum 명령이 자동 등록됩니다. 재실행 시 기존 workspace 파일은 그대로 보존된 채 최신 버전으로 안전하게 업그레이드됩니다.</p>
+          <!-- Beginner-Friendly 3-Step OS Walkthrough (Syncs dynamically with active OS tab & language) -->
+          <div class="cli-howto-grid">
+            <div class="cli-step">
+              <span class="cli-step-no">STEP 1</span>
+              <span id="cliStep1">Win + X 키를 누르거나 시작 메뉴에서 PowerShell(터미널)을 엽니다.</span>
+            </div>
+            <div class="cli-step">
+              <span class="cli-step-no">STEP 2</span>
+              <span id="cliStep2">위 명령어를 복사해 붙여넣기(Ctrl+V) 후 Enter를 누르면 자동 검증·설치됩니다.</span>
+            </div>
+            <div class="cli-step">
+              <span class="cli-step-no">STEP 3</span>
+              <span id="cliStep3">설치 직후 자동 실행되며, 다음부터는 터미널에 hanareum만 입력하면 바로 열립니다.</span>
+            </div>
+          </div>
+
+          <p class="cli-note" data-i18n="cli.note">관리자 권한·sudo 없이 사용자 폴더에 설치되며 PATH에 hanareum 명령이 자동 등록됩니다. 재실행 시 기존 workspace 파일은 보존된 채 최신 버전으로 안전하게 업그레이드됩니다.</p>
+
+          <details class="cli-extra">
+            <summary data-i18n="cli.extraSummary">고급 옵션 보기 (wget 설치 · 특정 버전 고정 · 무실행 설치 · 삭제 방법)</summary>
+            <div class="cli-extra-body">
+              <div><strong data-i18n="cli.extraWget">wget 사용 (Linux/RPi):</strong> <code>wget -qO- https://tirips-han.github.io/hanareum-ai/install.sh | sh</code></div>
+              <div><strong data-i18n="cli.extraWinOpt">Windows 무실행/버전 지정:</strong> <code>$env:HANAREUM_VERSION="v0.9.9"; $env:HANAREUM_NO_LAUNCH="1"; irm https://tirips-han.github.io/hanareum-ai/install.ps1 | iex</code></div>
+              <div><strong data-i18n="cli.extraUnixOpt">macOS/Linux 버전 지정:</strong> <code>HANAREUM_VERSION=v0.9.9 curl -fsSL https://tirips-han.github.io/hanareum-ai/install.sh | sh</code></div>
+              <div><strong data-i18n="cli.extraRemove">완전 삭제:</strong> <span data-i18n="cli.extraRemoveText">Windows는 %LOCALAPPDATA%\TIRIPS-Hanareum 폴더 삭제 · macOS/Linux는 rm -rf ~/.hanareum ~/.local/bin/hanareum</span></div>
+            </div>
+          </details>
         </div>
 
         <div class="dl-grid">
@@ -1280,6 +1307,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=20270101c"></script>
+  <script src="./app.js?v=20270101d"></script>
 </body>
 </html>

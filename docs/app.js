@@ -162,6 +162,19 @@ const I18N = {
     "cli.copy": "명령어 복사",
     "cli.copied": "✓ 복사 완료!",
     "cli.note": "관리자 권한·sudo 없이 사용자 폴더에 설치되며 PATH에 hanareum 명령이 자동 등록됩니다. 재실행 시 기존 workspace 파일은 보존된 채 최신 버전으로 안전하게 업그레이드됩니다.",
+    "hero.ctaCli": "⌨️ PowerShell · 터미널 1줄 설치 ↓",
+    "cli.winStep1": "Win + X 키를 누르거나 시작 메뉴에서 PowerShell(또는 터미널)을 엽니다.",
+    "cli.winStep2": "위 명령어를 복사해 붙여넣기(Ctrl+V) 후 Enter를 누르면 SHA-256 검증 뒤 자동 설치됩니다.",
+    "cli.winStep3": "설치 직후 자동 실행되며, 다음부터는 PowerShell에 hanareum만 치면 즉시 열립니다.",
+    "cli.unixStep1": "macOS는 Cmd + Space → Terminal, Linux·라즈베리파이는 터미널 또는 SSH를 엽니다.",
+    "cli.unixStep2": "위 명령어를 붙여넣고 Enter를 누르면 OS·ARM64 자동 판별 및 SHA-256 검증 설치가 완료됩니다.",
+    "cli.unixStep3": "터미널에 hanareum을 입력해 실행하세요. (라즈베리파이·SSH 헤드리스 안내 자동 출력)",
+    "cli.extraSummary": "고급 옵션 보기 (wget 설치 · 특정 버전 고정 · 무실행 설치 · 삭제 방법)",
+    "cli.extraWget": "wget 설치 (Linux/RPi):",
+    "cli.extraWinOpt": "Windows 버전 고정/무실행:",
+    "cli.extraUnixOpt": "macOS/Linux 버전 고정:",
+    "cli.extraRemove": "완전 삭제:",
+    "cli.extraRemoveText": "Windows는 %LOCALAPPDATA%\\TIRIPS-Hanareum 폴더 삭제 · macOS/Linux는 rm -rf ~/.hanareum ~/.local/bin/hanareum",
     "sec3.c1Cap": "▲ 기존 수작업·웹 챗봇 복붙 대비 로컬 에이전트 직접 위임 소요시간 비교 (-88% ~ -93%)",
     "sec3.c2Cap": "▲ 3계층 모델 라우팅별 100만 토큰당 참고 단가 구조 (월간 토큰 비용 80~90% 절감)",
     "proof.kicker": "VERIFIED LIVE BENCHMARK · DEEPSEEK V4.1 FLASH",
@@ -565,7 +578,20 @@ const I18N = {
     "cli.tabUnix": "🍎/🐧 macOS · Linux · Raspberry Pi",
     "cli.copy": "Copy Command",
     "cli.copied": "✓ Copied!",
-    "cli.note": "Installs to your user directory with zero admin/sudo required and adds `hanareum` to your PATH. Re-running safely upgrades while preserving existing workspace files.",
+    "cli.note": "Installs to your user directory with zero admin/sudo required and adds hanareum to your PATH. Re-running safely upgrades while preserving existing workspace files.",
+    "hero.ctaCli": "⌨️ 1-Line PowerShell / Terminal Install ↓",
+    "cli.winStep1": "Press Win + X or search Start for PowerShell (or Windows Terminal) to open a shell.",
+    "cli.winStep2": "Paste the command above (Ctrl+V) and press Enter — latest release downloads with SHA-256 verification.",
+    "cli.winStep3": "Hanareum launches automatically; next time just type hanareum in any terminal.",
+    "cli.unixStep1": "Open Terminal on macOS (Cmd + Space → Terminal) or any Linux / Raspberry Pi SSH shell.",
+    "cli.unixStep2": "Paste the command and press Enter — OS & ARM64 are auto-detected and SHA-256 verified.",
+    "cli.unixStep3": "Run hanareum in your terminal (headless Raspberry Pi / SSH run command prints automatically).",
+    "cli.extraSummary": "Advanced options (wget fallback · pin version · silent install · uninstall)",
+    "cli.extraWget": "Using wget (Linux/RPi):",
+    "cli.extraWinOpt": "Windows pin/silent:",
+    "cli.extraUnixOpt": "macOS/Linux pin version:",
+    "cli.extraRemove": "Uninstall:",
+    "cli.extraRemoveText": "Windows: delete %LOCALAPPDATA%\\TIRIPS-Hanareum · macOS/Linux: rm -rf ~/.hanareum ~/.local/bin/hanareum",
     "sec3.c1Cap": "▲ Average task duration: Manual / Web Chat Copy-Paste vs Local AI Agent Delegation (-88% to -93%)",
     "sec3.c2Cap": "▲ Reference blended cost per 1M tokens across the 3-tier routing stack (80–90% monthly savings)",
     "proof.kicker": "VERIFIED LIVE BENCHMARK · DEEPSEEK V4.1 FLASH",
@@ -970,6 +996,19 @@ const I18N = {
     "cli.copy": "コマンドをコピー",
     "cli.copied": "✓ コピー完了！",
     "cli.note": "管理者権限やsudo不要でユーザー領域へ導入され、PATHに hanareum コマンドを自動登録します。再実行時は既存の workspace データを保持したまま最新版へ安全に更新されます。",
+    "hero.ctaCli": "⌨️ PowerShell・ターミナル1行導入 ↓",
+    "cli.winStep1": "Win + X キーまたはスタートメニューから PowerShell（ターミナル）を開きます。",
+    "cli.winStep2": "上のコマンドを貼り付け（Ctrl+V）て Enter を押すと、SHA-256 検証のうえ自動導入されます。",
+    "cli.winStep3": "導入直後に自動起動します。次回からは PowerShell で hanareum と打つだけですぐ開きます。",
+    "cli.unixStep1": "macOSは Cmd + Space → ターミナル、Linux・Raspberry Pi はターミナルまたはSSHを開きます。",
+    "cli.unixStep2": "上のコマンドを貼り付けて Enter を押すと、OS・ARM64自動判定とSHA-256検証後に導入完了します。",
+    "cli.unixStep3": "ターミナルで hanareum を実行してください。（ヘッドレスSSH/RPi用コマンドも自動表示）",
+    "cli.extraSummary": "詳細オプション（wget導入・バージョン指定・自動起動OFF・削除方法）",
+    "cli.extraWget": "wget導入（Linux/RPi）:",
+    "cli.extraWinOpt": "Windows バージョン指定/起動なし:",
+    "cli.extraUnixOpt": "macOS/Linux バージョン指定:",
+    "cli.extraRemove": "完全アンインストール:",
+    "cli.extraRemoveText": "Windowsは %LOCALAPPDATA%\\TIRIPS-Hanareum を削除 · macOS/Linuxは rm -rf ~/.hanareum ~/.local/bin/hanareum",
     "sec3.c1Cap": "▲ 手作業・Webチャット転記 vs ローカルAIエージェント直接委任の所要時間比較（-88%〜-93%）",
     "sec3.c2Cap": "▲ 3階層モデルルーティング別の100万トークン参考単価構造（月間コスト80〜90%削減）",
     "proof.kicker": "VERIFIED LIVE BENCHMARK · DEEPSEEK V4.1 FLASH",
@@ -1373,7 +1412,20 @@ const I18N = {
     "cli.tabUnix": "🍎/🐧 macOS · Linux · Raspberry Pi",
     "cli.copy": "Copiar Comando",
     "cli.copied": "✓ ¡Copiado!",
-    "cli.note": "Se instala en tu carpeta de usuario sin permisos de administrador ni sudo y registra `hanareum` en PATH. Al volver a ejecutarlo actualiza sin borrar tus archivos de workspace.",
+    "cli.note": "Se instala en tu carpeta de usuario sin permisos de administrador ni sudo y registra hanareum en PATH. Al volver a ejecutarlo actualiza sin borrar tus archivos de workspace.",
+    "hero.ctaCli": "⌨️ Instalar en 1 Línea (PowerShell / Terminal) ↓",
+    "cli.winStep1": "Pulsa Win + X o busca PowerShell (o Terminal de Windows) en el menú Inicio.",
+    "cli.winStep2": "Pega el comando (Ctrl+V) y pulsa Enter — descarga, valida SHA-256 e instala automáticamente.",
+    "cli.winStep3": "Se abre automáticamente al terminar; la próxima vez basta con escribir hanareum.",
+    "cli.unixStep1": "Abre Terminal en macOS (Cmd + Espacio → Terminal) o tu consola/SSH en Linux y Raspberry Pi.",
+    "cli.unixStep2": "Pega el comando y pulsa Enter — detecta SO/ARM64, verifica SHA-256 e instala sin sudo.",
+    "cli.unixStep3": "Ejecuta hanareum en la terminal (en servidores/Raspberry Pi SSH muestra el comando exacto).",
+    "cli.extraSummary": "Opciones avanzadas (wget · fijar versión · instalación silenciosa · desinstalar)",
+    "cli.extraWget": "Con wget (Linux/RPi):",
+    "cli.extraWinOpt": "Windows versión/sin iniciar:",
+    "cli.extraUnixOpt": "macOS/Linux fijar versión:",
+    "cli.extraRemove": "Desinstalar:",
+    "cli.extraRemoveText": "Windows: borra %LOCALAPPDATA%\\TIRIPS-Hanareum · macOS/Linux: rm -rf ~/.hanareum ~/.local/bin/hanareum",
     "sec3.c1Cap": "▲ Comparativa de tiempo por tarea: Manual vs Agente Local (-88% a -93%)",
     "sec3.c2Cap": "▲ Estructura de costo por 1M de tokens en 3 niveles (80–90% de ahorro)",
     "proof.kicker": "PRUEBA REAL MEDIDA · DEEPSEEK V4.1 FLASH",
@@ -1777,7 +1829,20 @@ const I18N = {
     "cli.tabUnix": "🍎/🐧 macOS · Linux · Raspberry Pi",
     "cli.copy": "Скопировать",
     "cli.copied": "✓ Скопировано!",
-    "cli.note": "Устанавливается в пользовательскую папку без прав администратора/sudo и добавляет `hanareum` в PATH. Повторный запуск безопасно обновляет бинарник, сохраняя ваш workspace.",
+    "cli.note": "Устанавливается в пользовательскую папку без прав администратора/sudo и добавляет hanareum в PATH. Повторный запуск безопасно обновляет бинарник, сохраняя ваш workspace.",
+    "hero.ctaCli": "⌨️ Установка в 1 строку (PowerShell / Терминал) ↓",
+    "cli.winStep1": "Нажмите Win + X или откройте PowerShell (Терминал Windows) через меню «Пуск».",
+    "cli.winStep2": "Вставьте команду (Ctrl+V) и нажмите Enter — скрипт проверит SHA-256 и установит последний релиз.",
+    "cli.winStep3": "Hanareum запустится сразу; в следующий раз просто введите hanareum в терминале.",
+    "cli.unixStep1": "Откройте Терминал на macOS (Cmd + Пробел → Terminal) или консоль/SSH на Linux и Raspberry Pi.",
+    "cli.unixStep2": "Вставьте команду и нажмите Enter — архитектура (x64/ARM64) и SHA-256 проверяются автоматически.",
+    "cli.unixStep3": "Запустите hanareum в терминале (для Raspberry Pi/SSH выводится готовая команда запуска).",
+    "cli.extraSummary": "Дополнительные опции (wget · выбор версии · тихая установка · удаление)",
+    "cli.extraWget": "Через wget (Linux/RPi):",
+    "cli.extraWinOpt": "Windows версия / без автозапуска:",
+    "cli.extraUnixOpt": "macOS/Linux выбор версии:",
+    "cli.extraRemove": "Полное удаление:",
+    "cli.extraRemoveText": "Windows: удалите %LOCALAPPDATA%\\TIRIPS-Hanareum · macOS/Linux: rm -rf ~/.hanareum ~/.local/bin/hanareum",
     "sec3.c1Cap": "▲ Сравнение времени выполнения задач: вручную против локального агента (-88% до -93%)",
     "sec3.c2Cap": "▲ Сравнение стоимости 1 млн токенов по 3 уровням (экономия 80–90%)",
     "proof.kicker": "ПОДТВЕРЖДЁННЫЙ ЗАМЕР · DEEPSEEK V4.1 FLASH",
@@ -2653,6 +2718,7 @@ function applyTranslations() {
   renderOfficeStage();
   renderThemeGallery();
   syncRegionalLayout(false);
+  updateCliSteps();
 }
 
 function renderOfficeStage() {
@@ -3020,6 +3086,16 @@ const CLI_COMMANDS = {
   unix: "curl -fsSL https://tirips-han.github.io/hanareum-ai/install.sh | sh"
 };
 
+function updateCliSteps() {
+  const prefix = (state.cliTab || "win") === "unix" ? "cli.unixStep" : "cli.winStep";
+  const s1 = document.getElementById("cliStep1");
+  const s2 = document.getElementById("cliStep2");
+  const s3 = document.getElementById("cliStep3");
+  if (s1) s1.textContent = t(prefix + "1");
+  if (s2) s2.textContent = t(prefix + "2");
+  if (s3) s3.textContent = t(prefix + "3");
+}
+
 function setCliTab(tab) {
   const key = tab === "unix" ? "unix" : "win";
   state.cliTab = key;
@@ -3028,6 +3104,7 @@ function setCliTab(tab) {
   document.querySelectorAll("[data-cli-tab]").forEach((b) => {
     b.classList.toggle("active", b.getAttribute("data-cli-tab") === key);
   });
+  updateCliSteps();
 }
 
 document.querySelectorAll("[data-cli-tab]").forEach((btn) => {
