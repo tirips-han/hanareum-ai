@@ -1,4 +1,4 @@
-/* TIRIPS Hanareum Promo Showcase — 4-Language + White/Black Dynamic Engine */
+/* TIRIPS Hanareum Promo Showcase — 5-Language + White/Black Dynamic Engine */
 
 const I18N = {
   ko: {
@@ -8,8 +8,8 @@ const I18N = {
     "nav.ainative": "AI 친화 구조",
     "nav.qwen2b": "1클릭 로컬LLM",
     "nav.office": "서류 자동화",
-    "nav.themes": "화이트·블랙 UI",
-    "nav.economics": "효율·비용",
+    "nav.themes": "실제 화면",
+    "nav.economics": "무료API·라우터",
     "nav.mcp3d": "MCP·3D",
     "nav.download": "다운로드",
     "nav.inquiry": "구축 문의",
@@ -25,7 +25,7 @@ const I18N = {
     "hero.ctaSecondary": "왜 38.6 MB·원클릭이 가능한가? ↓",
     "hero.meta1": "단일 네이티브 바이너리 · 초경량",
     "hero.meta2": "AI 친화 오피스·MCP 제어 구조",
-    "hero.meta3": "화이트·블랙 UI · 4개국어",
+    "hero.meta3": "한국어·EN·JA·ES·RU 5개국어",
     "hero.shotCaption": "▲ 실제 한아름 실행 화면 (클릭 시 확대)",
     "kpi.gate": "AI 환각 차단 · 자가검증 게이트",
     "kpi.officeNum": "HWP · 4-Office",
@@ -82,22 +82,78 @@ const I18N = {
     "office.slide2": "02 · 핵심 가치 & 4-카드 구조화",
     "office.slide3": "03 · 3계층 AI 지능 분배 비교 표",
     "office.slide4": "04 · 에디토리얼 섹션 간지",
-    "sec2.kicker": "05 · WHITE & BLACK THEME · 4 LANGUAGES",
-    "sec2.title": "화이트 테마와 블랙 테마 — 모든 핵심 화면 실사 캡처",
-    "sec2.sub": "상단에서 언어(KO · EN · ES · RU)를 전환하면 아래 모든 화면 캡처가 해당 언어의 실제 화면으로 즉시 바뀝니다. 밝은 사무실용 화이트 테마와 야간 집중용 블랙 테마를 나란히 비교해 보세요.",
-    "gallery.both": "화이트 · 블랙 동시 비교",
-    "gallery.light": "☀️ 화이트 테마만 보기",
-    "gallery.dark": "🌙 블랙 테마만 보기",
-    "gallery.currentLangLabel": "현재 캡처 언어:",
+    "sec2.kicker": "05 · PRODUCT INTERFACE",
+    "sec2.title": "핵심 워크스페이스 실제 실행 화면",
+    "sec2.sub": "대시보드·오피스 편집기·로컬 AI 모델·보안 관제까지, 설치 직후 바로 사용하는 실제 화면입니다.",
+    "gallery.both": "동시 보기",
+    "gallery.light": "라이트",
+    "gallery.dark": "다크",
+    "gallery.currentLangLabel": "언어:",
     "sec3.kicker": "06 · PRODUCTIVITY & 3-TIER INTELLIGENCE ROUTING",
     "sec3.title": "단일 유료 챗봇을 넘어 — 보안·비용·속도를 동시에 설계하다",
     "sec3.sub": "업무의 보안 등급과 난이도에 따라 사내 무료 로컬 LLM, 초저비용 오픈소스 모델, 프런티어 모델을 3계층으로 자동 분배하여 소요시간 88~93% 단축과 월간 비용 80~90% 절감을 달성합니다.",
     "tier.t1Title": "로컬 LLM · 사내 PC 완전 무료",
     "tier.t1Desc": "외부 인터넷 전송 0%. 기밀 계약서·회의록 요약, 한글 양식 정리, 오프라인 초안 작성을 $0로 안전하게 처리합니다.",
-    "tier.t2Title": "OpenRouter 오픈소스 고속 라우팅",
-    "tier.t2Desc": "최상위 상용 모델 대비 1/5~1/20 단가(Zero-Data-Retention 적용). 대량 문서 변환, 시장 조사, 엑셀·PPT 자동 제작에 최적입니다.",
+    "tier.t2Title": "멀티 라우터 · 공식 API 자유 연동",
+    "tier.t2Desc": "특정 플랫폼에 종속되지 않습니다. OpenRouter뿐 아니라 Google·ChatGPT·Claude 공식 API와 Requesty·Portkey·OrcaRouter·Unify·Martian·Eden AI·AIML API 등 35+ 라우터를 원클릭 프리셋으로 연결합니다.",
     "tier.t3Title": "프런티어 모델 · 고난도 설계",
     "tier.t3Desc": "고난도 사업계획서 전략 구성, 복잡한 멀티에이전트 코드·CAD 워크플로 최종 검수에만 선별 투입합니다.",
+    "routers.kicker": "ZERO VENDOR LOCK-IN · 35+ OFFICIAL APIS & MULTI-MODEL ROUTERS",
+    "routers.title": "OpenRouter만 쓰지 않아도 됩니다 — Google·ChatGPT·Claude부터 8대 글로벌 AI 라우터까지 자유 연결",
+    "routers.sub": "이미 보유한 공식 API 키나 기업용 AI 게이트웨이를 메뉴 탐색 없이 초기 화면에서 1클릭 프리셋으로 연결하거나, 사내 자체 OpenAI 호환 주소를 바로 등록해 사용할 수 있습니다.",
+    "routers.badge": "BYOK · OPENAI-COMPATIBLE",
+    "routers.directLabel": "공식 직접 API",
+    "routers.r1Tag": "300+ 모델 · 지역 라우팅",
+    "routers.r1Desc": "300개 이상의 모델을 지원하며 비용 최적화와 데이터 거주지(지역) 기반 라우팅 기능이 강점입니다.",
+    "routers.r2Tag": "기업 게이트웨이",
+    "routers.r2Desc": "다중 모델 라우팅, 장애 폴백(전환), 캐싱, 예산 관리 및 상세 로그 분석을 제공하는 엔터프라이즈급 게이트웨이입니다.",
+    "routers.r3Tag": "마크업 0%",
+    "routers.r3Desc": "200개 이상의 모델을 OpenAI 호환 API로 통합 제공하며, 토큰당 추가 마크업(수수료)이 없는 투명한 가격 정책이 특징입니다.",
+    "routers.r4Tag": "실시간 자동 선택",
+    "routers.r4Desc": "프롬프트의 난이도와 성격에 따라 품질·속도·비용이 가장 적절한 모델을 실시간으로 자동 선택해 주는 라우터입니다.",
+    "routers.r5Tag": "프롬프트 분석 절감",
+    "routers.r5Desc": "프롬프트를 사전 분석해 품질 저하 없이 최적의 LLM으로 자동 라우팅하여 토큰 비용을 절감하는 데 특화되어 있습니다.",
+    "routers.r6Tag": "멀티모달 단일 API",
+    "routers.r6Desc": "텍스트 생성뿐 아니라 이미지·음성·OCR·번역 등 다양한 AI API를 하나의 엔드포인트로 통합 제공합니다.",
+    "routers.r7Tag": "200+ 멀티모달",
+    "routers.r7Desc": "200개 이상의 텍스트·이미지·오디오·비디오 모델을 단일 API 키로 호출할 수 있는 통합 플랫폼입니다.",
+    "routers.r8Tag": "300+ & 사내 프록시",
+    "routers.r8Desc": "OpenRouter, Vercel AI Gateway, LiteLLM, Helicone, Cloudflare AI, Together, Fireworks, SiliconFlow 및 모든 OpenAI 호환 엔드포인트를 지원합니다.",
+    "routers.freeTitle": "매일 자동 리필 무료 API · 가입 크레딧 연동 (Daily Free Tier)",
+    "routers.freeSub": "결제 없이 시작하거나 일회성 체험을 넘어 매일 무료 토큰이 초기화되는 주요 API를 1클릭으로 연결합니다.",
+    "routers.f1Tag": "카드 불필요 · 무료 1위",
+    "routers.f1Desc": "분당 최대 25만 토큰(TPM)·하루 최대 1,500회(RPD)·100만 컨텍스트 및 이미지·PDF·오디오 입력 무료 지원 (OpenAI 호환 자동 연동).",
+    "routers.f2Tag": "매일 100만 TPD 무료",
+    "routers.f2Desc": "오픈소스 모델(GPT-OSS 120B, Qwen, Llama) 하루 100만 토큰 무료 리필 + 가입 시 $5 크레딧과 웨이퍼 초고속 추론 지원.",
+    "routers.f3Tag": "카드 불필요 · 20만 TPD",
+    "routers.f3Desc": "신용카드 없이 모델별 하루 20만 토큰·100회 요청 매일 무료. 자체 LPU 칩 초고속 응답과 자동 KV 캐시 50% 할인을 제공합니다.",
+    "routers.f4Tag": "일 50~1,000회 무료",
+    "routers.f4Desc": "openrouter/free 및 :free 모델 토큰 비용 $0 (미결제 일 50회 / $10 충전 시 일 1,000회). 다양한 최신 모델을 단일 키로 테스트합니다.",
+    "routers.kvTitle": "오픈소스 추론 클라우드 · KV 캐시(Prompt Caching) 최대 97~98% 절감",
+    "routers.kvSub": "한아름이 DeepInfra prompt_cache_key 및 Fireworks 캐시 격리 헤더를 자동 적용해 긴 문맥·반복 에이전트 비용을 극한으로 낮춥니다.",
+    "routers.k1Tag": "최저가 · KV캐시 97%",
+    "routers.k1Desc": "동일 오픈모델 기준 가장 저렴한 기본 단가와 최대 97% 캐시 할인. 한아름이 prompt_cache_key를 자동 전송해 캐시 히트율을 극대화합니다.",
+    "routers.k2Tag": "KV캐시 98% · Flex 50%",
+    "routers.k2Desc": "가입 시 $1 무료 크레딧 + KV 캐시 최대 98% + Flex/Batch 50% 추가 할인. x-prompt-cache-isolation-key 헤더 자동 격리를 지원합니다.",
+    "routers.k3Tag": "최다 모델 · KV캐시 98%",
+    "routers.k3Desc": "가장 방대한 오픈소스 모델 라인업과 빠른 신모델 출시. 자동 KV 캐시 최대 98% 할인 및 배치 50% 할인·가입 크레딧을 지원합니다.",
+    "routers.k4Tag": "초고속 · 캐시 TPM 제외",
+    "routers.k4Desc": "실시간 음성·자동완성에 압도적인 자체 LPU 추론 속도. 일괄 50% 캐시 할인과 함께 캐시된 토큰은 분당 한도(TPM)에서 제외됩니다.",
+    "page.title": "TIRIPS 한아름 — 38.6MB 초경량 · 한컴 HWP/HWPX · 4대 오피스 · 3D 렌더링 로컬 AI 워크스페이스",
+    "page.desc": "38.6MB 초경량 무설치 0.3초 실행! 오프라인 한컴오피스(HWP·HWPX)·Word·Excel·PPT 무손실 편집, 2B 로컬 웹검색·텔레그램 Gmail 제어, 35+ 무료·저비용 AI 라우터, Blender 3D 실사 렌더링까지 한 번에 완결합니다.",
+    "region.badge": "🇰🇷 한국 실무 맞춤 배치",
+    "region.autoPill": "🌐 접속 언어 자동 감지 · 한국 핵심 기능 우선 배치",
+    "region.title": "한국 공공·기업·R&D 실무에 가장 중요한 3가지부터 먼저 확인하세요",
+    "region.sub": "언어권에 따라 홍보 순서와 대표 오피스 화면이 자동 최적화됩니다. 한국어 환경은 한/글 HWP·HWPX 무손실 편집과 초경량·텔레그램 자동화를 최상단에 배치했습니다.",
+    "region.c1Tag": "한국 핵심 특화",
+    "region.c1Title": "한컴 HWP·HWPX 1픽셀 무손실 편집 →",
+    "region.c1Desc": "정부과제·사업계획서·논문 양식을 한/글 설치 없이 100% 오프라인으로 열고 자연어로 수정합니다.",
+    "region.c2Tag": "38.6 MB · 0.3초",
+    "region.c2Title": "무설치 초경량 · 라즈베리파이까지 구동 →",
+    "region.c2Desc": "Python·Docker 없이 압축 해제 후 더블클릭 0.3초 실행, 유휴 RAM 약 38MB로 사내 PC에서도 쾌적합니다.",
+    "region.c3Tag": "로컬 2B + 무료 API",
+    "region.c3Title": "2B 웹검색·텔레그램 Gmail & 무료 API 35+ →",
+    "region.c3Desc": "로컬 2B로 웹검색·메일을 자동화하고 Google·Cerebras·Groq 무료 리필과 KV캐시 98% 절감 클라우드를 연결합니다.",
     "sec3.c1Cap": "▲ 기존 수작업·웹 챗봇 복붙 대비 로컬 에이전트 직접 위임 소요시간 비교 (-88% ~ -93%)",
     "sec3.c2Cap": "▲ 3계층 모델 라우팅별 100만 토큰당 참고 단가 구조 (월간 토큰 비용 80~90% 절감)",
     "proof.kicker": "VERIFIED LIVE BENCHMARK · DEEPSEEK V4.1 FLASH",
@@ -108,7 +164,7 @@ const I18N = {
     "proof.s3": "실측 비용",
     "sec4.kicker": "07 · 3D MODELING, RENDERING & ENGINEERING MCP · HIGH-PERFORMANCE API AI",
     "sec4.title": "고성능 AI API 연동 전용 — 3D 모델링·실사 렌더링 · CAD · PCB 정밀 제어",
-    "sec4.sub": "소형 로컬 모델로 수행하기 어려운 복잡한 3D 모델링·Cycles GPU 실사 렌더링·FreeCAD·KiCad 공학 설계는 한아름에서 <strong>OpenRouter(DeepSeek v4.1 Flash 등)·프런티어 API 모델</strong>을 연결해 94종 정형 내장 MCP로 오차 없이 수행합니다.",
+    "sec4.sub": "소형 로컬 모델로 수행하기 어려운 복잡한 3D 모델링·Cycles GPU 실사 렌더링·FreeCAD·KiCad 공학 설계는 한아름에서 <strong>Google Gemini·ChatGPT·Claude 공식 API 또는 OpenRouter·Requesty·Portkey·OrcaRouter 등 35+ 멀티 라우터</strong>를 연결해 94종 정형 내장 MCP로 오차 없이 수행합니다.",
     "blender.cap1": "① 조감도 실사 (Aerial Hero) — 길거리뷰 기반 3D 복합 건축 단지 & 전면 3MWh ESS 구축 전경 (고성능 API + Blender Cycles)",
     "blender.cap2": "② 보행자 시점 + ESS 구축 (After) — 원본 길거리뷰와 동일 각도에 3MWh BESS·PCS·변압기 정밀 배치",
     "blender.cap3": "③ 3MWh ESS 설비 클로즈업 — BESS 컨테이너 · 2MW PCS 인버터 · 승압변압기 · 안전 펜스 디테일",
@@ -292,9 +348,9 @@ const I18N = {
     "ocinema.cap3": "④ PowerPoint Studio — 표지·KPI 카드·표·벡터 도형이 포함된 발표자료를 화이트/블랙 테마로 직접 편집",
     "ocinema.cap4": "⑤ Excel Pro (450+ 함수) — 합계·평균 수식, 서식, 실시간 차트를 MS Excel 없이 브라우저에서 즉시 편집",
     "ocinema.cap5": "⑥ Word Pro — 제안서·보고서·결재 표가 포함된 Word(.docx) 문서를 리본 툴바로 정밀 편집 및 PDF 출력",
-    "hero.uiKicker": "LIVE WORKBENCH UI · 4 LANGUAGES",
+    "hero.uiKicker": "LIVE WORKBENCH UI · 5 LANGUAGES",
     "hero.uiTitle": "단 38.6 MB 실행파일 하나로 이 모든 오피스·3D 워크플로를 제어합니다",
-    "hero.uiDesc": "상단 언어(KO/EN/ES/RU)와 화이트·블랙 버튼을 누르면 실제 실행 화면 캡처가 즉시 전환됩니다. 초기 화면에서 원클릭 로컬 LLM·API 키·텔레그램 봇까지 한 번에 연결됩니다.",
+    "hero.uiDesc": "초기 화면에서 원클릭 로컬 LLM 설치, 멀티 라우터 API 연결, 텔레그램 봇 연동까지 별도 터미널 없이 한 번에 끝냅니다.",
     "kpi.sizeNum": "38.6 MB",
     "kpi.size": "초경량 올인원 패키지 · 기존 수 GB 대비 99% 경량",
     "kpi.speedNum": "3초 · 1클릭",
@@ -348,8 +404,8 @@ const I18N = {
     "nav.ainative": "AI-Native",
     "nav.qwen2b": "1-Click LLM",
     "nav.office": "Office",
-    "nav.themes": "UI Themes",
-    "nav.economics": "ROI",
+    "nav.themes": "Interface",
+    "nav.economics": "Free APIs",
     "nav.mcp3d": "MCP & 3D",
     "nav.download": "Download",
     "nav.inquiry": "Enterprise",
@@ -365,7 +421,7 @@ const I18N = {
     "hero.ctaSecondary": "Why 38.6 MB & 1-Click Launch Matter ↓",
     "hero.meta1": "38.6 MB Native Binary · 1-Click",
     "hero.meta2": "AI-Friendly Office & MCP Substrate",
-    "hero.meta3": "Light & Dark UI · 4 Languages",
+    "hero.meta3": "5 Languages (KO · EN · JA · ES · RU)",
     "hero.shotCaption": "▲ Live Hanareum Workbench (click to zoom)",
     "kpi.gate": "Anti-Hallucination & QA Gates",
     "kpi.officeNum": "HWP · 4-Office",
@@ -422,22 +478,78 @@ const I18N = {
     "office.slide2": "02 · Value Proposition & 4-Card Grid",
     "office.slide3": "03 · 3-Tier AI Routing Matrix",
     "office.slide4": "04 · Editorial Section Divider",
-    "sec2.kicker": "05 · WHITE & BLACK THEME · 4 LANGUAGES",
-    "sec2.title": "White Theme & Black Theme — Complete Live Interface Gallery",
-    "sec2.sub": "Switching the language switcher at the top dynamically replaces every screenshot below with genuine captures in that language. Compare crisp White (Light) and Black (Dark) themes side by side.",
-    "gallery.both": "Compare White & Black",
-    "gallery.light": "☀️ White Theme Only",
-    "gallery.dark": "🌙 Black Theme Only",
-    "gallery.currentLangLabel": "Active Capture Language:",
+    "sec2.kicker": "05 · PRODUCT INTERFACE",
+    "sec2.title": "Inside the Hanareum Workspace",
+    "sec2.sub": "From the command dashboard and built-in Office studio to local AI models and security controls — real screens out of the box.",
+    "gallery.both": "Split View",
+    "gallery.light": "Light",
+    "gallery.dark": "Dark",
+    "gallery.currentLangLabel": "Language:",
     "sec3.kicker": "06 · PRODUCTIVITY & 3-TIER INTELLIGENCE ROUTING",
     "sec3.title": "Beyond Single-Model Chatbots — Engineered for Security & Cost",
     "sec3.sub": "Route workloads across offline local LLMs (40% · $0), low-cost open-weights on OpenRouter (45%), and frontier models (15%) — cutting turnaround by 88–93% and token costs by 80–90%.",
     "tier.t1Title": "Local LLM · 100% Free On-Device",
     "tier.t1Desc": "Zero cloud transmission. Safely summarize confidential contracts, meeting notes, and internal forms offline at $0 token cost.",
-    "tier.t2Title": "OpenRouter Open-Weight Routing",
-    "tier.t2Desc": "5–20× cheaper than frontier APIs with Zero-Data-Retention. Ideal for bulk reports, research synthesis, Excel workbooks, and slide decks.",
+    "tier.t2Title": "Multi-Router & Direct Official APIs",
+    "tier.t2Desc": "Zero platform lock-in. Connect Google Gemini, OpenAI ChatGPT, Claude, OpenRouter, Requesty, Portkey, OrcaRouter, Unify, Martian, Eden AI, AIML API, or any custom OpenAI-compatible gateway in 1 click.",
     "tier.t3Title": "Frontier Reasoning · Complex Architecture",
     "tier.t3Desc": "Reserved strictly for high-stakes strategy proposals, multi-agent software engineering, and complex CAD/CAE reviews.",
+    "routers.kicker": "ZERO VENDOR LOCK-IN · 35+ OFFICIAL APIS & MULTI-MODEL ROUTERS",
+    "routers.title": "Beyond OpenRouter — Connect Google, ChatGPT, Claude & 8+ Global AI Routers Freely",
+    "routers.sub": "Bring any official API key, enterprise AI gateway, or self-hosted OpenAI-compatible endpoint straight from the Home screen with built-in 1-click presets and automatic prefix detection.",
+    "routers.badge": "BYOK · OPENAI-COMPATIBLE",
+    "routers.directLabel": "Direct Official APIs",
+    "routers.r1Tag": "300+ Models · Residency",
+    "routers.r1Desc": "Supports 300+ models with automated cost optimization and regional data-residency routing.",
+    "routers.r2Tag": "Enterprise Gateway",
+    "routers.r2Desc": "Enterprise AI gateway featuring multi-model routing, automatic failovers, caching, budgets, and detailed observability logs.",
+    "routers.r3Tag": "0% Markup",
+    "routers.r3Desc": "Unifies 200+ models behind an OpenAI-compatible API with transparent zero-markup token pricing.",
+    "routers.r4Tag": "Real-Time Auto-Router",
+    "routers.r4Desc": "Dynamically selects the optimal model in real time for quality, latency, and cost based on prompt complexity.",
+    "routers.r5Tag": "Prompt-Aware Savings",
+    "routers.r5Desc": "Analyzes each prompt upfront and routes to the best-value LLM automatically to cut token spend without sacrificing quality.",
+    "routers.r6Tag": "All-in-One Multimodal",
+    "routers.r6Desc": "Consolidates text generation, vision, speech, OCR, and translation APIs behind a single unified endpoint.",
+    "routers.r7Tag": "200+ Multimodal",
+    "routers.r7Desc": "Unified platform offering 200+ text, image, audio, and video AI models through one OpenAI-compatible API.",
+    "routers.r8Tag": "300+ & Self-Hosted",
+    "routers.r8Desc": "Also includes 1-click presets for OpenRouter, Vercel AI Gateway, LiteLLM, Helicone, Cloudflare AI, Together, Fireworks, SiliconFlow, and any custom OpenAI endpoint.",
+    "routers.freeTitle": "Daily Auto-Refill Free APIs & Signup Credits (Daily Free Tier)",
+    "routers.freeSub": "Start at $0 with recurring daily token quotas — no credit card required on top providers, wired with 1-click Hanareum presets.",
+    "routers.f1Tag": "No Card · #1 Free Quota",
+    "routers.f1Desc": "Up to 250K TPM & 1,500 RPD daily free with 1M context plus free image, PDF, and audio inputs via OpenAI-compatible endpoints.",
+    "routers.f2Tag": "1M TPD Free Daily",
+    "routers.f2Desc": "1 million free daily tokens for open-weight models (GPT-OSS 120B, Qwen, Llama) plus $5 signup credit and wafer-scale speed.",
+    "routers.f3Tag": "No Card · 200K TPD",
+    "routers.f3Desc": "200K daily tokens & 100 RPD per model with zero card required, powered by ultra-fast LPU chips and automatic 50% prompt caching.",
+    "routers.f4Tag": "50–1,000 Free RPD",
+    "routers.f4Desc": "$0 token cost on openrouter/free and :free models (50 RPD free, or 1,000 RPD after a one-time $10 balance) across dozens of models.",
+    "routers.kvTitle": "Open-Source Inference Clouds · Up to 97–98% KV Prompt Cache Savings",
+    "routers.kvSub": "Hanareum automatically attaches DeepInfra prompt_cache_key and Fireworks isolation headers to maximize multi-turn KV cache hits.",
+    "routers.k1Tag": "Lowest Price · 97% KV",
+    "routers.k1Desc": "Lowest serverless base pricing on open models plus up to 97% cache discounts. Hanareum auto-sends prompt_cache_key for sticky hits.",
+    "routers.k2Tag": "98% KV · 50% Flex/Batch",
+    "routers.k2Desc": "$1 signup credit, up to 98% KV cache savings, and 50% Flex/Batch discounts, with automatic x-prompt-cache-isolation-key headers.",
+    "routers.k3Tag": "Broadest Catalog · 98% KV",
+    "routers.k3Desc": "Largest open-source catalog and fastest new-model launches with up to 98% automatic KV cache savings, 50% batch discounts & credits.",
+    "routers.k4Tag": "Ultra-Fast · Cache Off-TPM",
+    "routers.k4Desc": "Industry-leading LPU speed for real-time workflows with flat 50% cache discounts — and cached tokens don't count toward TPM limits.",
+    "page.title": "TIRIPS Hanareum — 38.6 MB Zero-Lock-In Local AI Agent · 35+ Free/KV-Cache Routers · 3D & Office",
+    "page.desc": "38.6 MB native binary (~38 MB idle RAM) vs 2.5 GB+ Electron stacks. Connect 35+ official APIs, daily free tiers (Google AI Studio, Cerebras 1M TPD, Groq), 97–98% KV-cache clouds, local 2B browser/Gmail agents, and Blender/CAD/Office automation.",
+    "region.badge": "🌍 Global Edition · Zero Vendor Lock-In",
+    "region.autoPill": "🌐 Browser Language Auto-Detected · Global Layout Active",
+    "region.title": "Built for Global Teams & Developers — Start with Your Top 3 Priorities",
+    "region.sub": "Sections and office previews automatically adapt to your region. Global English prioritizes BYOK multi-routers, daily free & KV-cache APIs, 38.6 MB portability, and 3D/CAD MCP.",
+    "region.c1Tag": "BYOK · $0 to Start",
+    "region.c1Title": "35+ Routers · Daily Free APIs & 98% KV Cache →",
+    "region.c1Desc": "Google AI Studio, Cerebras 1M TPD, Groq, DeepInfra, Fireworks, Together, Requesty & Portkey wired with 1-click presets.",
+    "region.c2Tag": "38.6 MB Native",
+    "region.c2Title": "99% Lighter Than Multi-GB Electron/Docker Stacks →",
+    "region.c2Desc": "Unzip and launch in 0.3s across Windows, macOS, Linux & Raspberry Pi with ~38 MB idle RAM and zero runtime setup.",
+    "region.c3Tag": "Autonomous MCP",
+    "region.c3Title": "2B Local Browser/Gmail Agent & Blender 3D MCP →",
+    "region.c3Desc": "Run Chrome/Firefox web tasks via Telegram, edit Excel/PPT/Word deterministically, and automate Blender/FreeCAD/KiCad.",
     "sec3.c1Cap": "▲ Average task duration: Manual / Web Chat Copy-Paste vs Local AI Agent Delegation (-88% to -93%)",
     "sec3.c2Cap": "▲ Reference blended cost per 1M tokens across the 3-tier routing stack (80–90% monthly savings)",
     "proof.kicker": "VERIFIED LIVE BENCHMARK · DEEPSEEK V4.1 FLASH",
@@ -448,7 +560,7 @@ const I18N = {
     "proof.s3": "Measured Cost",
     "sec4.kicker": "07 · 3D MODELING, RENDERING & ENGINEERING MCP · HIGH-PERFORMANCE API AI",
     "sec4.title": "Powered by High-Performance AI APIs — 3D Modeling, Cycles Renders, CAD & PCB",
-    "sec4.sub": "Complex 3D modeling, Cycles GPU rendering, FreeCAD, and KiCad engineering exceed tiny local models — connect <strong>OpenRouter (DeepSeek v4.1 Flash) or Frontier APIs</strong> inside Hanareum to orchestrate 94 typed MCP tools with visual verification.",
+    "sec4.sub": "Complex 3D modeling, Cycles GPU rendering, FreeCAD, and KiCad engineering exceed tiny local models — connect <strong>Google Gemini, ChatGPT, Claude, or 35+ routers (OpenRouter, Requesty, Portkey, OrcaRouter, etc.)</strong> inside Hanareum to orchestrate 94 typed MCP tools.",
     "blender.cap1": "① Aerial Hero — Street-view to 3D Industrial Complex & 3MWh Front ESS Array (High-Perf API + Blender Cycles)",
     "blender.cap2": "② Street-Level + ESS (After) — Exact camera match with 3MWh BESS containers, 2MW PCS & transformer",
     "blender.cap3": "③ 3MWh ESS Close-Up — BESS Enclosures, 2MW PCS Inverter, Step-Up Transformer & Perimeter Fencing",
@@ -632,9 +744,9 @@ const I18N = {
     "ocinema.cap3": "④ PowerPoint Studio — Author & edit Executive Black slides, KPI grids, and native tables in Light or Dark themes",
     "ocinema.cap4": "⑤ Excel Pro (450+ Functions) — Edit live formulas, styled workbooks, and native charts in-browser without MS Excel",
     "ocinema.cap5": "⑥ Word Pro — Edit corporate .docx proposals with full ribbon controls and lossless PDF export",
-    "hero.uiKicker": "LIVE WORKBENCH UI · 4 LANGUAGES",
+    "hero.uiKicker": "LIVE WORKBENCH UI · 5 LANGUAGES",
     "hero.uiTitle": "One 38.6 MB Executable Controlling All 4-Office & 3D Workflows",
-    "hero.uiDesc": "Switch languages (KO/EN/ES/RU) or White/Black themes above to inspect live localized screenshots. Launch 1-click Local LLMs, API keys, and Telegram right from the Home screen.",
+    "hero.uiDesc": "Launch 1-click local LLMs, connect any API router, and pair Telegram bots directly from the Home screen — zero terminal setup.",
     "kpi.sizeNum": "38.6 MB",
     "kpi.size": "All-in-One Binary · 99% Lighter Than Multi-GB Stacks",
     "kpi.speedNum": "3s · 1-Click",
@@ -681,6 +793,402 @@ const I18N = {
     "dl.linBadge": "39.2 MB · 25MB RAM",
     "dl.rpiBadge": "37.8 MB · ~25MB RAM"
   },
+  ja: {
+    langName: "日本語 (JA)",
+    readme: "README.ja.md",
+    "brand.sub": "ULTRA-LIGHT AI · v0.9.8",
+    "nav.ainative": "AI最適構造",
+    "nav.qwen2b": "1クリックLLM",
+    "nav.office": "文書自動化",
+    "nav.themes": "実画面",
+    "nav.economics": "無料API・費用",
+    "nav.mcp3d": "MCP・3D",
+    "nav.download": "ダウンロード",
+    "nav.inquiry": "導入相談",
+    "nav.getApp": "無料ダウンロード",
+    "theme.toDark": "ダーク",
+    "theme.toLight": "ライト",
+    "common.white": "ライト",
+    "common.black": "ダーク",
+    "hero.kicker": "AI-FRIENDLY ARCHITECTURE · LOCAL AGENT WORKBENCH",
+    "hero.title": "わずか 38.6 MB 超軽量・ワンクリック即時起動 —<br/>3Dモデリング・レンダリングから HWP/HWPX・4大オフィス編集まで",
+    "hero.desc": "数GBのインストーラーも、Python・Node.js・Docker の環境構築も不要です。3秒で解凍してダブルクリックすれば0.3秒で起動し、100%オフラインで HWP/HWPX・Word・Excel・PowerPoint を書式崩れゼロで編集。高性能APIモデル連携でストリートビュー起点の Blender 3D モデリング〜フォトリアルレンダリングまで手元のPCで完結します。",
+    "hero.ctaPrimary": "⚡ 38.6 MB 超軽量版を無料ダウンロード（ワンクリック起動）",
+    "hero.ctaSecondary": "なぜ 38.6 MB・ワンクリックが可能なのか？ ↓",
+    "hero.meta1": "38.6 MB 単一ネイティブ実行ファイル",
+    "hero.meta2": "AI最適オフィス・MCP制御基盤",
+    "hero.meta3": "5言語対応 (KO · EN · JA · ES · RU)",
+    "hero.shotCaption": "▲ ハナルム実稼働ワークベンチ（クリックで拡大）",
+    "kpi.gate": "ハルシネーション遮断・自己検証ゲート",
+    "kpi.officeNum": "HWP · 4-Office",
+    "kpi.office": "オフライン HWP/HWPX・Word・Excel・PPT 編集",
+    "kpi.mcp": "定型SW制御・視覚検証ツール",
+    "kpi.ctx": "アプリ内で即起動・文書作成・Web検索・Gmail制御",
+    "sec0.kicker": "04 · WHY HANAREUM · AI-FRIENDLY ARCHITECTURE",
+    "sec0.title": "単なる使いやすさを超えて —<br/>AIが最も正確に制御できるよう設計された実行基盤",
+    "sec0.sub": "従来のAIツールは人間向け画面の上にチャット欄を載せただけで、書式崩壊・誤クリック・ハルシネーションが頻発します。ハナルムは最初から<strong>AIエージェントが外部ソフトウェアと4大オフィス文書を誤差なく読み取り・編集し・視覚検証できるAI親和的アーキテクチャ</strong>として構築されています。",
+    "arch.p1Title": "AI最適化オフィス制御プロトコル",
+    "arch.p1Desc": "AIが巨大なXML全体を上書きしてレイアウトを壊すのを防ぐため、表座標マップと1行の Before→After 差分を提供。既存の公文書・社内様式を1ピクセルも崩さず編集し、1回の指示で最大100部の一括生成と自動スナップショット復元に対応します。",
+    "arch.p2Title": "視覚クローズドループによる外部SW精密制御",
+    "arch.p2Desc": "FreeCAD・KiCad・Blender・LabPlot・ブラウザを94種の定型内蔵MCPスキーマで制御。実行直後にウィンドウを高解像度キャプチャし、AI自身が白紙・見切れ・レイアウト崩れを判定して自己修復するクローズドループ構造を搭載しています。",
+    "arch.p3Title": "知識ハーネス分離 & コンテキスト自動圧縮",
+    "arch.p3Desc": "12分野の専門ハーネスを必要な文脈だけに厳密注入し、過去の長大なツール出力を自動圧縮することで80ステップ超の自律作業トークンを60〜75%削減。ゼロGPU翻訳ブリッジにより2B〜8B小型モデルのツール呼び出し成功率も3倍以上に引き上げます。",
+    "arch.p4Title": "6層ランタイム安定化 & G1〜G5 品質ゲート",
+    "arch.p4Desc": "ツール未実行での虚偽完了報告や、空グラフ・未記入プレースホルダー（TODO/0000）を完了直前にコードレベルで自動遮断・再実行。無断モデル切替を禁止し、すべての応答に実稼働モデルとツール実行証跡を透明に表示します。",
+    "cmp.title": "一般的なAIチャット・ラッパー vs TIRIPS ハナルム AI親和アーキテクチャ",
+    "cmp.badge": "ARCHITECTURAL DIFFERENCE",
+    "cmp.h1": "コア設計領域",
+    "cmp.h2": "従来の一般AIツール / Webチャット",
+    "cmp.h3": "TIRIPS ハナルム (AI-Friendly Architecture)",
+    "cmp.r1k": "オフィス文書の作成・修正",
+    "cmp.r1a": "テキスト出力のみ、またはファイル全体を再生成して既存様式や数式が崩壊",
+    "cmp.r1b": "表座標マップ + 外科的編集 + 1行 Before→After 差分 + 自動バックアップで既存様式を100%保持",
+    "cmp.r2k": "外部SW・3D・CAD制御",
+    "cmp.r2a": "不安定な画面座標クリックやコピペスクリプト依存で環境・パスエラーが多発",
+    "cmp.r2b": "94種の定型内蔵MCP + HiDPI画面取得 → image_inspect 視覚検証クローズドループで正確に実行",
+    "cmp.r3k": "成果物品質・ハルシネーション対策",
+    "cmp.r3a": "ファイル未作成のまま「完了しました」と虚偽報告、空表やTODOが残存",
+    "cmp.r3b": "6層ランタイムゲート(L0〜L5) + G1〜G5文書検査が未完成・破損出力をコミット前に自動遮断",
+    "cmp.r4k": "長期自律処理・小型モデル対応",
+    "cmp.r4a": "長期タスクでコンテキスト溢れ・反復ループ、小型ローカルLLMはJSONツール呼び出し失敗",
+    "cmp.r4b": "3ケース・ハーネス分離 + スライディング圧縮（トークン60〜75%減）+ ゼロGPUブリッジで2B〜8Bも安定動作",
+    "cmp.r5k": "容量・RAM・マルチOS対応",
+    "cmp.r5a": "2.5〜4.8 GBの巨大環境 + 待機RAM 1.5 GB超で低スペックPC・Raspberry Piでは動作不可",
+    "cmp.r5b": "単一超軽量ネイティブバイナリ・待機RAM約38 MB・Win/macOS/Linux/Raspberry Piで0.3秒起動",
+    "sec1.kicker": "03 · EFFORTLESS DOCUMENT AUTOMATION",
+    "sec1.title": "書類作成が驚くほどシンプルに — 内蔵4大オフィススタジオ",
+    "sec1.sub": "MS Office や一太郎・Hancom Office がなくても、ブラウザ上でそのまま開いて編集できます。希望のテーマ（ブラックエディトリアル・コーポレートネイビー・クリーンホワイト・公文書様式）を自然言語で指示するだけで書式を保ったまま仕上げます。",
+    "sec1.s1Title": "既存様式をドロップ、または一言で指示",
+    "sec1.s1Desc": "参考資料や既存テンプレート（.pptx/.xlsx/.docx/.hwpx）を作業フォルダへドラッグし、目的のテーマと要点を日本語で入力します。",
+    "sec1.s2Title": "内蔵4大オフィス & リアルタイムAIアシスタント",
+    "sec1.s2Desc": "表紙・数式・グラフ・表座標を正確に維持して自動生成。右側の［文書内AIアシスタント］から対話形式で修正・100部一括作成も可能です。",
+    "sec1.s3Title": "6層品質ゲート検証 & 即時書き出し",
+    "sec1.s3Desc": "空欄・プレースホルダー・文字化けを自動検査し、バックアップを保持したままクリーンなPDFやオフィス形式で出力します。",
+    "office.tabPpt": "PowerPoint · ブラックエディトリアル",
+    "office.tabExcel": "Excel Pro · ネイビーROI数式表",
+    "office.tabWord": "Word Pro · クリーンホワイト提案書",
+    "office.tabHwpx": "HWP/HWPX · AIリアルタイム編集",
+    "office.slidesTitle": "テーマそのまま自動生成されたプレゼン資料サンプル (Executive Black Editorial)",
+    "office.slidesBadge": "クリックして高解像度スライドを表示",
+    "office.slide1": "01 · 建築表紙 & ブラックフレーム構成",
+    "office.slide2": "02 · コア価値 & 4カード構造化",
+    "office.slide3": "03 · 3階層AIルーティング比較表",
+    "office.slide4": "04 · 内蔵 PowerPoint Studio 編集画面",
+    "sec2.kicker": "05 · PRODUCT INTERFACE",
+    "sec2.title": "コアワークスペース実画面",
+    "sec2.sub": "ダッシュボード・内蔵オフィス編集・ローカルAIモデル管理・セキュリティ監視まで、起動直後から使える実際の画面です。",
+    "gallery.both": "並べて表示",
+    "gallery.light": "ライト",
+    "gallery.dark": "ダーク",
+    "gallery.currentLangLabel": "言語:",
+    "sec3.kicker": "06 · PRODUCTIVITY & 3-TIER INTELLIGENCE ROUTING",
+    "sec3.title": "単一の有料チャットを超えて — セキュリティ・コスト・速度を同時設計",
+    "sec3.sub": "業務の機密度と難易度に応じ、社内無料ローカルLLM（40%・$0）・低コストオープンモデル（45%）・フロンティアモデル（15%）を3階層に自動配分し、所要時間88〜93%短縮と月間コスト80〜90%削減を両立します。",
+    "tier.t1Title": "ローカルLLM · 社内PCで完全無料",
+    "tier.t1Desc": "外部送信0%。機密契約書・議事録要約、定型様式の整理、オフライン下書きをトークン費用$0で安全に処理します。",
+    "tier.t2Title": "マルチルーター・公式API 自由連携",
+    "tier.t2Desc": "特定プラットフォームに縛られません。OpenRouterに加え、Google Gemini・ChatGPT・Claude公式APIや Requesty・Portkey・OrcaRouter・Unify・Martian・Eden AI・AIML API など35種以上をワンクリック接続できます。",
+    "tier.t3Title": "フロンティアモデル · 高難度設計専用",
+    "tier.t3Desc": "重要な事業計画の戦略構成や複雑なマルチエージェント開発・CAD/CAE最終検証にだけピンポイントで投入します。",
+    "routers.kicker": "ZERO VENDOR LOCK-IN · 35+ OFFICIAL APIS & MULTI-MODEL ROUTERS",
+    "routers.title": "OpenRouterだけではありません — Google・ChatGPT・Claudeから8大AIルーターまで自由に連携",
+    "routers.sub": "すでにお持ちの公式APIキーや企業向けAIゲートウェイ、社内OpenAI互換エンドポイントをホーム画面からワンクリックプリセットで即接続できます。",
+    "routers.badge": "BYOK · OPENAI-COMPATIBLE",
+    "routers.directLabel": "公式ダイレクトAPI",
+    "routers.r1Tag": "300+モデル・地域制御",
+    "routers.r1Desc": "300以上のモデルに対応し、コスト最適化とデータ所在地（リージョン）ベースのルーティングが強みです。",
+    "routers.r2Tag": "企業ゲートウェイ",
+    "routers.r2Desc": "マルチモデルルーティング、障害フェイルオーバー、キャッシュ、予算管理、詳細ログ分析を備えたエンタープライズ基盤です。",
+    "routers.r3Tag": "手数料 0%",
+    "routers.r3Desc": "200以上のモデルをOpenAI互換APIで統合提供し、トークンあたりの上乗せ手数料ゼロの明瞭価格を掲げています。",
+    "routers.r4Tag": "リアルタイム自動選択",
+    "routers.r4Desc": "プロンプトの難易度や性質に応じて、品質・速度・コストが最適なモデルをリアルタイムに自動選択します。",
+    "routers.r5Tag": "プロンプト解析節減",
+    "routers.r5Desc": "入力プロンプトを事前分析して最適なLLMへ自動振り分けし、品質を保ちながらAPIコストを削減します。",
+    "routers.r6Tag": "マルチモーダル統合",
+    "routers.r6Desc": "テキスト生成だけでなく画像・音声・OCR・翻訳など多彩なAI APIを単一エンドポイントに集約します。",
+    "routers.r7Tag": "200+ マルチモーダル",
+    "routers.r7Desc": "200以上のテキスト・画像・音声・動画モデルを1つのAPIキーから呼び出せる統合プラットフォームです。",
+    "routers.r8Tag": "300+ & 自社プロキシ",
+    "routers.r8Desc": "OpenRouter、Vercel AI Gateway、LiteLLM、Helicone、Cloudflare AI、Together、Fireworks、SiliconFlow、任意のOpenAI互換APIに対応。",
+    "routers.freeTitle": "毎日自動リセット無料API・登録クレジット連携（Daily Free Tier）",
+    "routers.freeSub": "クレジットカード不要で始められる毎日リセット型無料枠や初回クレジット付きAPIを1クリックで接続できます。",
+    "routers.f1Tag": "カード不要・無料枠1位",
+    "routers.f1Desc": "毎分最大25万TPM・1日最大1,500回(RPD)・100万トークン文脈に加え画像・PDF・音声入力も無料（OpenAI互換自動接続）。",
+    "routers.f2Tag": "毎日100万TPD無料",
+    "routers.f2Desc": "GPT-OSS 120B・Qwen・Llama等のオープンモデルで毎日100万トークン無料枠＋登録$5クレジットと超高速ウェハー推論に対応。",
+    "routers.f3Tag": "カード不要・20万TPD",
+    "routers.f3Desc": "カード登録なしでモデル別に毎日20万トークン・100回無料。独自LPUチップの爆速応答と50%自動KVキャッシュ割引を提供。",
+    "routers.f4Tag": "1日50〜1,000回無料",
+    "routers.f4Desc": "openrouter/freeおよび:freeモデルはトークン単価$0（未課金1日50回 / $10チャージで1日1,000回）。単一キーで多モデル比較可能。",
+    "routers.kvTitle": "オープンソース推論クラウド・KVキャッシュ最大97〜98%削減",
+    "routers.kvSub": "ハナルムがDeepInfraのprompt_cache_keyとFireworks隔離ヘッダーを自動付与し、長文・反復エージェントのAPI費用を最小化します。",
+    "routers.k1Tag": "最安単価・KV 97%割引",
+    "routers.k1Desc": "同一オープンモデルで最安クラスの標準単価と最大97%キャッシュ割引。prompt_cache_key自動送信でヒット率を高めます。",
+    "routers.k2Tag": "KV 98%・Flex 50%割引",
+    "routers.k2Desc": "初回$1無料クレジット＋最大98%KVキャッシュ＋Flex/Batch 50%割引。x-prompt-cache-isolation-key隔離ヘッダーに自動対応。",
+    "routers.k3Tag": "最多モデル・KV 98%割引",
+    "routers.k3Desc": "最多級のオープンモデル収録と最速の新モデル対応。最大98%自動KVキャッシュ割引・50%バッチ割引・テストクレジット対応。",
+    "routers.k4Tag": "爆速LPU・TPM除外",
+    "routers.k4Desc": "リアルタイム音声・補完に圧倒的なLPU推論速度。一律50%キャッシュ割引に加え、キャッシュ済みトークンはTPM制限から除外。",
+    "page.title": "TIRIPS ハナルム — 38.6MB超軽量・社外流出ゼロのローカルAIワークスペース（Excel・PPT・Word・3D）",
+    "page.desc": "管理者権限不要・わずか38.6MBで0.3秒即起動！Excel方眼紙・稟議書・Word・PowerPointの書式を100%保持したまま自動編集し、完全日本語UI・製造業3D CAD連携・無料API/KVキャッシュ98%節減まで1つに統合。",
+    "region.badge": "🇯🇵 日本業務特化レイアウト",
+    "region.autoPill": "🌐 ブラウザ言語を自動判定・日本企業向けに最適化配置",
+    "region.title": "日本の企業・製造業・研究現場で最も重視される3つの価値を先頭に配置",
+    "region.sub": "アクセス地域の言語に合わせてセクション順と代表画面を自動切替。日本語版は「管理者権限不要の超軽量導入・Excel/書類書式厳守・完全日本語UI」を最優先でご案内します。",
+    "region.c1Tag": "書式100%厳守",
+    "region.c1Title": "Excel・PowerPoint・Word 1ピクセル崩れなし →",
+    "region.c1Desc": "複雑な表・数式・稟議書・報告書を外部オフィス不要でそのまま維持し、AIが外科的に精密編集します。",
+    "region.c2Tag": "38.6MB・無インストール",
+    "region.c2Title": "管理者権限不要・社外流出ゼロで10秒即導入 →",
+    "region.c2Desc": "PythonやDocker導入不要。USBや社内フォルダに解凍してダブルクリック0.3秒で待機RAM約38MB稼働。",
+    "region.c3Tag": "完全日本語UI・製造3D",
+    "region.c3Title": "日本語 白/黒テーマ実画面 & 製造業3D・無料API →",
+    "region.c3Desc": "ネイティブ日本語画面16枚、Blender/FreeCAD/KiCad連携、Google/Cerebras毎日無料枠・KVキャッシュ98%節減に対応。",
+    "sec3.c1Cap": "▲ 手作業・Webチャット転記 vs ローカルAIエージェント直接委任の所要時間比較（-88%〜-93%）",
+    "sec3.c2Cap": "▲ 3階層モデルルーティング別の100万トークン参考単価構造（月間コスト80〜90%削減）",
+    "proof.kicker": "VERIFIED LIVE BENCHMARK · DEEPSEEK V4.1 FLASH",
+    "proof.title": "実測検証：11個のMCPツール連続呼び出しを63.4秒で完遂・総コスト $0.0302（約4.5円）",
+    "proof.desc": "プロジェクトフォルダ作成 → 3D設備データ算出 → Excel BOM(.xlsx)作成 → Word技術報告書(.docx)作成 → 5アングル3Dレンダリング視覚検収まで、たった1回の指示でエラーゼロ完遂しました。",
+    "proof.s1": "ツール成功",
+    "proof.s2": "総所要時間",
+    "proof.s3": "実測コスト",
+    "sec4.kicker": "07 · 3D MODELING, RENDERING & ENGINEERING MCP · HIGH-PERFORMANCE API AI",
+    "sec4.title": "高性能AI API連携専用 — 3Dモデリング・実写レンダリング・CAD・PCB精密制御",
+    "sec4.sub": "小型ローカルモデルでは困難な高度な3Dモデリング・Cycles GPUフォトリアルレンダリング・FreeCAD・KiCad工学設計は、ハナルム上で<strong>Google Gemini・ChatGPT・Claude公式APIやOpenRouter・Requesty・Portkeyなど35種以上のルーター</strong>を接続して正確に遂行します。",
+    "blender.cap1": "① 鳥瞰実写レンダリング (Aerial Hero) — ストリートビュー起点の3D複合施設 & 前面3MWh ESS構築全景 (高性能API + Blender Cycles)",
+    "blender.cap2": "② 歩行者視点 + ESS構築後 (After) — 元ストリートビューと同一角度に3MWh BESS・PCS・変圧器を精密配置",
+    "blender.cap3": "③ 3MWh ESS設備クローズアップ — BESSコンテナ・2MW PCSインバータ・昇圧変圧器・安全フェンスのディテール",
+    "blender.cap4": "④ トワイライト夜景パース (Twilight) — カーテンウォール室内照明とESS LEDステータス灯の夜間シミュレーション",
+    "blender.cap5": "⑤ 3Dクレイメッシュ (Clay AO) — 合成画像ではない純粋なBlender 3Dポリゴンジオメトリの検証カット",
+    "blender.t1": "① 鳥瞰図",
+    "blender.t2": "② 街景+ESS",
+    "blender.t3": "③ ESS拡大",
+    "blender.t4": "④ 夜景パース",
+    "blender.t5": "⑤ 3Dメッシュ",
+    "cap.c1Title": "FreeCAD 1.1 & CalculiX 構造解析",
+    "cap.c1Desc": "パラメトリック3Dモデリング(.FCStd/.step/.stl)、ビューポート取得、Gmsh/CalculiX応力解析、3Dプリント見積りを自動化。",
+    "cap.c2Title": "KiCad 10 回路図 & PCB検証",
+    "cap.c2Desc": "実ネットリストに基づく回路図・2層基板設計、kicad-cli ERC/DRC 0エラー自動検証および3D基板レンダリング。",
+    "cap.c3Title": "LabPlot · VESTA · ParaView",
+    "cap.c3Desc": "CSV統計・線形回帰とネイティブ.lmlグラフ表示、結晶構造3D可視化、VTK熱・流体フィールド生成に対応。",
+    "cap.c4Title": "Tailscale · Telegram · WhatsApp",
+    "cap.c4Desc": "オフラインQR読取りだけで外出先スマホから社内PCのハナルムへ指示し、完成文書を即座に受け取れます。",
+    "cap.c5Title": "二重PII防御 & 流出監視",
+    "cap.c5Desc": "個人情報・APIキー・機密語の自動マスキング、60秒周期の外部通信監視、ローカルセキュリティ特化LLM 7種を内蔵。",
+    "cap.c6Title": "Excalidraw · PDF · Obsidian",
+    "cap.c6Desc": "Excalidrawホワイトボード、超高速オフラインベクターPDFエンジン、ObsidianライブプレビューMarkdownエディタを統合。",
+    "sec5.kicker": "08 · MULTI-OS DOWNLOAD · WINDOWS · macOS · LINUX · RASPBERRY PI",
+    "sec5.title": "全OS対応の超軽量ダウンロード — 3秒解凍・ワンクリック起動",
+    "sec5.sub": "すべての公式パッケージはクリーンビルド環境で自動生成され、<strong>SHA-256ハッシュ + Ed25519公開鍵電子署名（SHA256SUMS.txt.sig）</strong>で改ざんを検証します。オフラインHWP/PDFエンジンまで100%内蔵し、以降のアップデートもアプリ内からワンクリックで無損失更新できます。",
+    "dl.win1": "オフラインHWP・ベクターPDF完全内蔵 · Python/DLL導入ゼロ",
+    "dl.win2": "3秒解凍後 hanareum.exe をダブルクリック（0.3秒起動）",
+    "dl.win3": "待機RAM 約38 MB · Win32 DPAPI暗号金庫で自動保護",
+    "dl.btnWin": "⚡ Windows ダウンロード (v0.9.8)",
+    "dl.mac1": "Apple Silicon (M1–M4) + Intel 両アーキテクチャ単一統合",
+    "dl.mac2": "解凍後 Start_Hanareum_macOS.command をワンクリック起動",
+    "dl.mac3": "AES-256-GCM暗号金庫 & Ed25519署名ワンクリック更新",
+    "dl.btnMac": "⚡ macOS ダウンロード (v0.9.8)",
+    "dl.lin1": "超軽量単一バイナリ · オフライン文書/数式フォント内蔵",
+    "dl.lin2": "tar -xzf 解凍後 ./start_hanareum.sh で即起動",
+    "dl.lin3": "ヘッドレス自動検知 & enterprise-gateway 分離モード対応",
+    "dl.btnLin": "⚡ Linux x64 ダウンロード (v0.9.8)",
+    "dl.rpi1": "Raspberry Pi OS 64-bit / Ubuntu ARM64 ネイティブ最適化",
+    "dl.rpi2": "./start_hanareum.sh --host 0.0.0.0 でTailscale/LAN接続",
+    "dl.rpi3": "2GB/4GB Raspberry Pi で24時間省電力Telegram・文書ハブ稼働",
+    "dl.btnRpi": "🍓 Raspberry Pi ARM64 ダウンロード (v0.9.8)",
+    "dl.allReleases": "GitHub 公式リリース · SHA-256 & Ed25519 署名を見る ↗",
+    "dl.secPolicy": "8層セキュリティ設計 (SECURITY.md) ↗",
+    "q2b.kicker": "02 · 1-CLICK LOCAL LLM · OFFICE DOCS, WEB SEARCH & TELEGRAM GMAIL",
+    "q2b.title": "ハナルム内でワンクリック即始動するローカルLLM —<br/>文書自動化から2BリアルタイムWeb検索・Telegramメール連携まで",
+    "q2b.sub": "複雑なターミナル操作なしで、画面から<strong>ワンクリックで無料ローカルLLM（EXAONE・Qwen・75種GGUF）を導入・起動</strong>できます。従来の2B超軽量モデルでは不可能だったリアルタイムWeb検索やログイン済みChromeのGmail操作も、<strong>内蔵検索エンジン・80要素DOM圧縮・Telegram連携ハーネス</strong>により一般ノートPCで完結します。",
+    "q2b.oneClickBadge": "⚡ 1-CLICK LOCAL LLM · NO TERMINAL",
+    "q2b.oneClickTitle": "環境構築不要、ハナルム内でワンクリック即ローカルLLM起動",
+    "q2b.oneClickDesc": "PCのRAM/VRAMを自動判別して最適モデルを提案。ボタン1つでモデル取得・エンジン起動・文書自動化連携まで数秒で完了し、外部送信0%で機密書類を無料処理できます。",
+    "q2b.scopeOkBadge": "✅ ローカルLLM最適領域",
+    "q2b.scopeOkText": "<strong>HWP/Word/Excel/PPT 書類作成・要約・表修正</strong>、リアルタイムWeb検索、Telegram経由のGmail確認・送信",
+    "q2b.scopeApiBadge": "⚡ 高性能API推奨領域",
+    "q2b.scopeApiText": "<strong>3Dモデリング→実写レンダリング(Blender) や CAD/PCB精密設計</strong>は小型ローカルモデルの限界を超えるため、DeepSeek・フロンティアAPI連携を推奨します（下記07セクション）。",
+    "q2b.oldBadge": "従来の一般ローカル2Bモデルの限界",
+    "q2b.oldTitle": "なぜ従来環境では2Bモデルでブラウザ検索ができなかったのか？",
+    "q2b.old1": "生のHTML/DOM（3万〜10万トークン）が流入した瞬間にコンテキスト超過と無限ループが発生",
+    "q2b.old2": "複雑なネストJSONブラウザ制御スキーマや非英語指示でツール呼び出しが連続失敗",
+    "q2b.old3": "ログインやCAPTCHAで毎回停止し、重いヘッドレスブラウザが低スペックPCのRAMを圧迫",
+    "q2b.newBadge": "TIRIPS HANAREUM · 2B BROWSER HARNESS",
+    "q2b.newTitle": "ハナルムが超軽量2B Qwenでリアルタイム検索・メール自動化を実現した仕組み",
+    "q2b.new1": "<strong>内蔵バックエンド・ゼロブラウザ検索（RAM 0%）：</strong>APIキーもブラウザ起動も不要。内蔵エンジンが主要検索エンジンから広告を除去し、本文と実リンクだけを2Bモデルへ供給",
+    "q2b.new2": "<strong>80要素番号付きDOM圧縮 + ゼロGPU翻訳ブリッジ：</strong>複雑なWebページを <code>#1〜#80</code> の番号要素へ極限圧縮し、2Bモデルが番号指定だけで誤りなくクリック・入力",
+    "q2b.new3": "<strong>Chrome Googleログイン維持 + Telegram遠隔Gmail確認・送信：</strong>専用Chromeに一度ログインしておけば、外出先からTelegram指示だけで受信箱要約・返信作成・承認送信まで実行",
+    "q2b.chipBackend": "内蔵バックエンド検索 (fetch_only · 0 MB)",
+    "q2b.chipTg": "Telegram → Gmail / Webメール連携",
+    "q2b.c1Title": "内蔵高速バックエンド検索ブラウジング",
+    "q2b.c1Desc": "有料検索APIキーなしで内蔵バックエンドがWeb情報を高速収集・ノイズ除去し、2Bモデルの短いコンテキスト内でも正確な最新要約と出典リンクを保証します。",
+    "q2b.c2Title": "Chrome · Firefox · Edge · Brave 4大ブラウザ対応",
+    "q2b.c2Desc": "Chrome・Edge・Brave（CDP）に加え、省メモリなFirefox（WebDriver BiDi）も専用プロファイルで制御。自然な操作間隔でボット誤検知を抑止します。",
+    "q2b.c3Title": "ログイン済みChrome連携 Gmail確認・送信",
+    "q2b.c3Desc": "専用Chromeに一度ログインしておけばパスワードをAIへ一切渡さずに受信箱を分類・要約でき、最終［送信］直前の承認ゲートで誤送信を防止します。",
+    "q2b.c4Title": "スマホのTelegramから遠隔メール・検索指示",
+    "q2b.c4Desc": "ホーム画面にボットトークンを貼るだけで自動認識し、「権限を許可しますか？［確認］」の1クリックで接続完了。外出先からTelegramでGmail要約や返信を指示できます。",
+    "q2b.flowTitle": "⚡ 超軽量2B Qwen + Chrome Googleログイン + Telegram遠隔メール・検索の実行フロー",
+    "q2b.flowBadge": "ホーム画面30秒設定 · コード入力不要の1クリック自動承認",
+    "q2b.f1t": "ホーム画面でトークン入力 & 自動承認",
+    "q2b.f1d": "ホーム画面にAPIキー・ボットトークンを入れてスマホから送信すると「許可しますか？」ポップアップを1クリック接続",
+    "q2b.f2t": "外出先からTelegramで自然言語指示",
+    "q2b.f2d": "「新着の取引先Gmailを確認して最新市場動向を調べ、返信案を送って」と送信",
+    "q2b.f3t": "内蔵バックエンド & 4大ブラウザ探索",
+    "q2b.f3d": "内蔵検索(fetch_only)とChrome/Firefox/Edge/Brave 80要素番号圧縮で2Bモデルが的確に探索",
+    "q2b.f4t": "ログイン済みChromeでGmail操作",
+    "q2b.f4d": "Chrome上の既存Googleログインセッションをそのまま活用し、パスワード非公開のまま要約・返信作成",
+    "q2b.f5t": "承認ゲート確認後に安全送信",
+    "q2b.f5d": "最終［送信］直前にTelegram/画面の承認確認で誤送信を遮断し、処理結果を即時報告",
+    "dl.githubGuide": "GitHub 日本語詳細ガイドを見る ↗",
+    "sec7.kicker": "09 · CUSTOM SYSTEM & ENTERPRISE LOCAL LLM",
+    "sec7.title": "個人・企業向けカスタムシステム構築 & 社内ローカルLLM体系化導入のご相談",
+    "sec7.sub": "標準パッケージを超え、実務の専用様式・社内セキュリティ規定・保有GPU/PC環境に最適化した<strong>オーダーメイドAI自動化システム構築</strong>および<strong>閉域・社内ローカルLLM基盤の設計導入</strong>を専任エンジニアが承ります。",
+    "inq.t1Title": "個人・専門家向けカスタムAIワークベンチ",
+    "inq.t1Desc": "研究者・コンサルタント・個人事業主向けに、よく使うWord/Excel/PPT/HWPテンプレート連携、専用知識ハーネス、Tailscale・Telegram遠隔運用環境を1対1で構築します。",
+    "inq.t1b1": "個人PC・ノート環境に合わせたローカルLLM(GGUF)最適化",
+    "inq.t1b2": "定型レポート・書類様式の一括自動生成セットアップ",
+    "inq.t1b3": "外出先スマホからの遠隔業務パイプライン構築",
+    "inq.t2Title": "企業カスタム オフィス・MCP業務統合",
+    "inq.t2Desc": "企業・機関の標準稟議様式、CAD/PCB/3D/科学ソフト、社内リポジトリをハナルムと連携し、組織全体の自動化標準を構築します。",
+    "inq.t2b1": "社内標準 Word・Excel・PPT・HWPX 様式専用ハーネス開発",
+    "inq.t2b2": "CAD・Blender 3D・社内DB専用MCPブリッジのカスタマイズ",
+    "inq.t2b3": "Google SSO中央ゲートウェイ・二重PII防御・改ざん検証監査ログ構築",
+    "inq.t3Title": "社内ローカルLLMの体系的インフラ構築",
+    "inq.t3Desc": "外部データ流出0%が必須の機密・閉域環境向けに、ハードウェア選定からモデル設計・クラスタ配備・社員実務研修まで一貫して支援します。",
+    "inq.t3b1": "部署別機密レベル診断 & GPUサーバ（vLLM/SGLang/Ollama）設計",
+    "inq.t3b2": "EXAONE・Qwen・DeepSeek 量子化・コンテキスト最適化",
+    "inq.t3b3": "全社員向け 1-Day / 実践ローカルAIエージェント定着研修",
+    "inq.p1": "現状ヒアリング & ご相談",
+    "inq.p1s": "業務様式・セキュリティ規定・PC/GPU構成の把握",
+    "inq.p2": "アーキテクチャ・モデル設計",
+    "inq.p2s": "3階層ルーティング・ローカルLLM仕様とお見積り提案",
+    "inq.p3": "カスタム構築 & PoC検証",
+    "inq.p3s": "専用ハーネス・MCP連携および実務ファイル検証",
+    "inq.p4": "実務研修 & 運用サポート",
+    "inq.p4s": "ハンズオン研修および無損失アップデート運用支援",
+    "inq.boxKicker": "DEDICATED CONSULTATION · TIRIPS INC.",
+    "inq.boxTitle": "カスタム構築・社内ローカルLLM導入のお問い合わせ",
+    "inq.boxDesc": "以下の項目を選択・入力のうえ<strong>メールで直接送信</strong>または<strong>問い合わせ内容をコピー</strong>ボタンを押していただければ、株式会社TIRIPSの専任エンジニアより折り返しご連絡いたします。",
+    "inq.orgLabel": "運営・開発元",
+    "inq.mailLabel": "直接お問い合わせメール",
+    "inq.scopeLabel": "対応範囲",
+    "inq.scopeVal": "個人カスタム設定 · 企業専用構築 · 社内ローカルLLM · 社員研修",
+    "inq.fType": "お問い合わせ種別",
+    "inq.opt3": "社内ローカルLLMの体系的インフラ構築（GPU/閉域網）",
+    "inq.opt2": "企業カスタム オフィス・MCP業務システム構築",
+    "inq.opt1": "個人・専門家向けカスタムAIワークベンチ設定",
+    "inq.opt4": "法人・教育機関向け ローカルAI実務研修",
+    "inq.fOrg": "お名前 / 企業・機関名",
+    "inq.phOrg": "例: 山田太郎 / 株式会社〇〇テック R&D部",
+    "inq.fSize": "想定利用人数 / 保有PC・GPU環境",
+    "inq.phSize": "例: 30名・社内GPUサーバ1台導入検討中",
+    "inq.fNote": "対象業務・書類様式・セキュリティ要件",
+    "inq.phNote": "例: Excel/Word報告書自動化と外部流出ゼロの社内ローカルLLM構築について相談希望です。",
+    "inq.btnEmail": "✉️ メールで直接問い合わせる",
+    "inq.btnCopy": "📋 問い合わせ内容をコピー",
+    "inq.copied": "✓ 問い合わせ内容をコピーしました！ minho@tiripstec.com 宛に貼り付けて送信してください。",
+    "inq.opened": "✓ メールアプリを起動しました。Webメールをご利用の場合は［問い合わせ内容をコピー］から minho@tiripstec.com へお送りください。",
+    "footer.copy": "Copyright © 2026 TIRIPS Inc. All Rights Reserved. Closed-Source Official Binary Distribution.",
+    "nav.ultralight": "38MB・全OS",
+    "nav.blender": "3D・オフィス",
+    "hero.pill1": "⚡ わずか 38.6 MB 超軽量オールインワン（従来比99%軽量）",
+    "hero.pill2": "🖱️ 3秒無インストール解凍 · ワンクリック0.3秒即時起動",
+    "hero.pill3": "📄 HWP/HWPX・4大オフィス + 3D実写レンダリング",
+    "hero.t1v": "0.3秒",
+    "hero.t1l": "ワンクリック起動",
+    "hero.t2v": "0.047秒",
+    "hero.t2l": "既存Excel/HWP外科的修正",
+    "hero.t3v": "0.32秒",
+    "hero.t3l": "6頁論文HWPオフライン描画",
+    "hero.t4v": "63.4秒",
+    "hero.t4l": "クラウドAI 3D施設 + 報告書一括完遂",
+    "cinema.liveTag": "3Dモデリング → 実写レンダリング · 高性能API連携",
+    "cinema.prompt": "「ストリートビュー現場写真を3D複合施設へ変換し、前面3MWh ESS設備を追加して多角的に実写レンダリングして」",
+    "cinema.compareBtn": "⇄ 元写真と比較",
+    "cinema.compareAfterBtn": "⇄ 3D結果を見る",
+    "cinema.autoOn": "▶ 自動切替",
+    "cinema.autoOff": "⏸ 手動閲覧",
+    "cinema.zoomHint": "クリックで拡大 ↗",
+    "blender.t0": "📷 元写真",
+    "blender.cap0": "📷 ［入力元画像］2Dストリートビュー現場写真 — ESS設備設置前の更地緑地状態",
+    "blender.spec0": "INPUT · 2Dストリートビュー現場参照写真（設置前）",
+    "blender.spec1": "高性能API + Blender Cycles · 3MWh BESS 鳥瞰図",
+    "blender.spec2": "AFTER · 同一道路視点 3Dデジタルツイン + ESS構築完了",
+    "blender.spec3": "CLOSE-UP · BESSコンテナ・PCS 2MW・変圧器 精密モデル",
+    "blender.spec4": "TWILIGHT · カーテンウォール室内光 + 道路・ESS夜間照明",
+    "blender.spec5": "3D GEOMETRY · Ambient Occlusion 純粋3Dポリゴンメッシュ検証",
+    "ocinema.liveTag": "HWP/HWPX · Word · PPT · Excel リアルタイム編集",
+    "ocinema.prompt": "「多段組み・数式入りHWP/HWPXからWord・PPT・Excelまで外部オフィス不要で100%オフライン編集」",
+    "ocinema.t0": "① HWP編集",
+    "ocinema.t1": "② HWP数式",
+    "ocinema.t2": "③ HWPX・AI",
+    "ocinema.t3": "④ PPT編集",
+    "ocinema.t4": "⑤ Excel数式",
+    "ocinema.t5": "⑥ Word編集",
+    "ocinema.spec0": "HWPオフラインスタジオ · 2段組み・表重なり0件",
+    "ocinema.spec1": "HWP数式 & 文書統計 · 6頁 0.32秒レンダリング",
+    "ocinema.spec2": "HWPX + 文書内リアルタイムAIアシスタント",
+    "ocinema.spec3": "PowerPoint Studio · Executive Black テーマ編集",
+    "ocinema.spec4": "Excel Pro · 450+ 関数・グラフリアルタイム編集",
+    "ocinema.spec5": "Word Pro · MS 365 リボン & 書式維持編集",
+    "ocinema.cap0": "① オフライン .hwp 編集 — 2段組み学術論文・全幅表・図版を重なり0件で即表示・編集・ベクターPDF出力",
+    "ocinema.cap1": "② オフライン .hwp 数式・統計 — 複雑な数式を鮮明に描画し、文字数・表統計をリアルタイム集計",
+    "ocinema.cap2": "③ HWPX + ライブAIアシスタント — 公文書・企業表の書式を100%保ったまま右パネルから自然言語で修正",
+    "ocinema.cap3": "④ PowerPoint Studio — 表紙・KPIカード・表・ベクター図形を含む資料をライト/ダーク環境で直接編集",
+    "ocinema.cap4": "⑤ Excel Pro (450+関数) — 合計・平均数式、書式、グラフをMS Excelなしでブラウザから即編集",
+    "ocinema.cap5": "⑥ Word Pro — 提案書・報告書・決裁表を含む .docx 文書をリボンUIで精密編集・PDF出力",
+    "hero.uiKicker": "LIVE WORKBENCH UI · 5 LANGUAGES",
+    "hero.uiTitle": "わずか 38.6 MB の実行ファイル1つで全オフィス・3Dワークフローを統合制御",
+    "hero.uiDesc": "ホーム画面からワンクリックのローカルLLM導入、マルチAPIルーター接続、Telegramボット連携までターミナル不要で完結します。",
+    "kpi.sizeNum": "38.6 MB",
+    "kpi.size": "超軽量オールインワン · 従来数GB比99%軽量",
+    "kpi.speedNum": "3秒 · 1クリック",
+    "kpi.speed": "無インストール解凍 · ダブルクリック0.3秒起動",
+    "kpi.localNum": "1クリックローカルLLM",
+    "ultra.kicker": "01 · ULTRA-LIGHTWEIGHT NATIVE ENGINE · LOW RAM · RASPBERRY PI & MULTI-OS",
+    "ultra.title": "Raspberry Pi でも24時間軽快な超省メモリ設計 —<br/>macOS・Linux・Windows 全OSで3秒ワンクリック起動",
+    "ultra.sub": "従来のローカルAIエージェントは Python・Node.js・Docker・Electron 等で<strong>2.5〜4.8 GB</strong>の容量と待機時<strong>1.5 GB以上のRAM</strong>を消費し、軽量ノートやRaspberry Piでは動作困難でした。ハナルムは単一ネイティブバイナリに<strong>オフラインHWP/PDFエンジンと94種MCP</strong>を統合しながら、<strong>待機RAM 約38 MB</strong>で稼働します。",
+    "ultra.barTitle": "実測パッケージ容量 & メモリ(RAM)占有比較（従来比 約98%軽量化）",
+    "ultra.barBadge": "RAM 97%削減 · 外部依存ゼロ",
+    "ultra.oldName": "従来のローカルAIエージェント (Electron + Python + Node.js + Docker)",
+    "ultra.oldVal": "2,500〜4,800 MB · 待機RAM 1.5 GB超",
+    "ultra.oldNote": "仮想環境・依存競合が多発 · 社内セキュリティPC制限 · 低スペックPC・Raspberry Pi動作不可",
+    "ultra.newName": "TIRIPS ハナルム v0.9.8（単一ネイティブ実行ファイル · オフラインHWP/PDF + 94 MCP完全内蔵）",
+    "ultra.newVal": "わずか 38.6 MB オールインワン · 待機RAM 約38 MB · 0.3秒起動",
+    "ultra.pin": "◀ 38.6 MB · RAM 約38 MB",
+    "ultra.newNote": "無インストール・ポータブル（USB起動可）· 管理者権限不要 · Raspberry Pi (2GB/4GB) 24時間省電力稼働",
+    "os.rpiPill": "37.8 MB · ~25MB RAM",
+    "os.rpiTitle": "Raspberry Pi 3/4/5 完全対応",
+    "os.rpiDesc": "GUIなしのヘッドレスSSH環境を自動検知。2GB/4GB Raspberry Pi 上で24時間省電力Telegram・文書・監視ハブとして稼働します。",
+    "os.macPill": "M1–M4 · Intel",
+    "os.macTitle": "MacBook · Mac mini Universal ネイティブ",
+    "os.macDesc": "Apple Silicon と Intel を単一パッケージに統合。超省メモリ稼働でMacBookのバッテリー・発熱負荷を最小限に抑えます。",
+    "os.linPill": "Ubuntu · Debian",
+    "os.linTitle": "Linux デスクトップ・社内サーバ",
+    "os.linDesc": "Ubuntu 22.04+・Debian で追加ライブラリ不要のまま即稼働。社内共用セキュリティゲートウェイ（enterprise-gateway）モードも内蔵。",
+    "os.winPill": "Win 10 / 11 x64",
+    "os.winTitle": "無インストール・ポータブル & DPAPI金庫",
+    "os.winDesc": "レジストリ変更・DLL導入ゼロ。USBや任意フォルダへ解凍してダブルクリックすれば0.3秒でワークベンチが開きます。",
+    "ultra.c1Metric": "~38 MB オールインワン",
+    "ultra.c1Title": "超軽量オールインワン配布",
+    "ultra.c1Desc": "コンパクトな1アーカイブにオフライン4大オフィス/PDFスタジオ、94種MCP、4大ブラウザ制御、暗号金庫をすべて収録。",
+    "ultra.c2Metric": "解凍 3秒",
+    "ultra.c2Title": "無インストール解凍（依存関係ゼロ）",
+    "ultra.c2Desc": "複雑なインストーラーもPython・Dockerも不要。Windows・macOS・Linux・Raspberry Piどこでも解凍直後に使えます。",
+    "ultra.c3Metric": "1クリック · 0.3秒",
+    "ultra.c3Title": "ワンクリック即時起動 & 超低RAM動作",
+    "ultra.c3Desc": "0.3秒・待機RAM約38 MBで立ち上がり、ホーム画面からローカルLLM・APIキー・Telegramワンクリック承認まで迷わず完了します。",
+    "mcp.p1": "① 2Dストリートビュー現場写真入力",
+    "mcp.p2": "② Blender MCP 3D造形 & 3MWh ESS構築",
+    "mcp.p3": "③ 多角Cycles実写レンダリング & PPT自動挿入",
+    "dl.winBadge": "38.6 MB · オールインワン",
+    "dl.macBadge": "75.6 MB · 2-in-1",
+    "dl.linBadge": "39.2 MB · 25MB RAM",
+    "dl.rpiBadge": "37.8 MB · ~25MB RAM"
+  },
   es: {
     langName: "Español (ES)",
     readme: "README.es.md",
@@ -688,8 +1196,8 @@ const I18N = {
     "nav.ainative": "IA-Nativo",
     "nav.qwen2b": "LLM 1-Clic",
     "nav.office": "Oficina",
-    "nav.themes": "Temas UI",
-    "nav.economics": "ROI",
+    "nav.themes": "Interfaz",
+    "nav.economics": "APIs Gratis",
     "nav.mcp3d": "MCP y 3D",
     "nav.download": "Descargar",
     "nav.inquiry": "Empresas",
@@ -705,7 +1213,7 @@ const I18N = {
     "hero.ctaSecondary": "¿Por qué 38,6 MB y 1 clic marcan la diferencia? ↓",
     "hero.meta1": "38,6 MB Nativo · 1 Clic",
     "hero.meta2": "Control de Oficina y MCP IA-Nativo",
-    "hero.meta3": "Temas Claro/Oscuro · 4 Idiomas",
+    "hero.meta3": "5 Idiomas (KO · EN · JA · ES · RU)",
     "hero.shotCaption": "▲ Pantalla real en Español (clic para ampliar)",
     "kpi.gate": "Compuertas Anti-Alucinación (L0–L5)",
     "kpi.officeNum": "HWP · 4-Office",
@@ -762,22 +1270,78 @@ const I18N = {
     "office.slide2": "02 · Propuesta de Valor en 4 Tarjetas",
     "office.slide3": "03 · Matriz de Enrutamiento IA en 3 Niveles",
     "office.slide4": "04 · Portadilla Editorial",
-    "sec2.kicker": "05 · TEMAS CLARO Y OSCURO · 4 IDIOMAS",
-    "sec2.title": "Tema Claro y Tema Oscuro — Galería Completa en Español",
-    "sec2.sub": "Al cambiar de idioma en la barra superior, todas las capturas cambian automáticamente al idioma seleccionado. Compara ambos temas lado a lado.",
-    "gallery.both": "Comparar Claro y Oscuro",
-    "gallery.light": "☀️ Solo Tema Claro",
-    "gallery.dark": "🌙 Solo Tema Oscuro",
-    "gallery.currentLangLabel": "Idioma de Capturas:",
+    "sec2.kicker": "05 · INTERFAZ DEL PRODUCTO",
+    "sec2.title": "Explora el Espacio de Trabajo Hanareum",
+    "sec2.sub": "Del panel de control y el estudio Office integrado a modelos locales y seguridad empresarial: pantallas reales listas para usar.",
+    "gallery.both": "Vista Doble",
+    "gallery.light": "Claro",
+    "gallery.dark": "Oscuro",
+    "gallery.currentLangLabel": "Idioma:",
     "sec3.kicker": "06 · PRODUCTIVIDAD Y ENRUTAMIENTO EN 3 NIVELES",
     "sec3.title": "Más Allá de un Solo Chatbot — Seguridad y Ahorro del 80–90%",
     "sec3.sub": "Combina modelos locales gratuitos ($0), modelos open-weight de bajo costo en OpenRouter y modelos Frontier solo para tareas complejas.",
     "tier.t1Title": "LLM Local · 100% Gratuito en tu PC",
     "tier.t1Desc": "0% envío a la nube. Resume contratos confidenciales, actas y borradores internos totalmente offline.",
-    "tier.t2Title": "OpenRouter Open-Weight de Alta Velocidad",
-    "tier.t2Desc": "5–20× más económico con Zero-Data-Retention. Ideal para informes masivos, Excel y presentaciones.",
+    "tier.t2Title": "Multirrouters y APIs Oficiales sin Ataduras",
+    "tier.t2Desc": "Sin dependencia de un solo proveedor: conecta Google Gemini, ChatGPT, Claude, OpenRouter, Requesty, Portkey, OrcaRouter, Unify, Martian, Eden AI, AIML API y cualquier router OpenAI-compatible en 1 clic.",
     "tier.t3Title": "Modelos Frontier · Arquitectura Compleja",
     "tier.t3Desc": "Reservado para planes estratégicos, ingeniería de software multi-agente y revisión técnica avanzada.",
+    "routers.kicker": "SIN ATADURAS · 35+ APIS OFICIALES Y ROUTERS MULTI-MODELO",
+    "routers.title": "Mucho más que OpenRouter — Conecta Google, ChatGPT, Claude y 8+ Routers IA Globales",
+    "routers.sub": "Usa tus claves oficiales de API, pasarelas corporativas o cualquier endpoint OpenAI-compatible directamente desde la pantalla inicial con preajustes en 1 clic.",
+    "routers.badge": "BYOK · OPENAI-COMPATIBLE",
+    "routers.directLabel": "APIs Oficiales Directas",
+    "routers.r1Tag": "300+ Modelos · Región",
+    "routers.r1Desc": "Compatible con más de 300 modelos, destacando en optimización de costos y enrutamiento por residencia de datos.",
+    "routers.r2Tag": "Gateway Empresarial",
+    "routers.r2Desc": "Pasarela corporativa con enrutamiento multimodelo, conmutación por error, caché, control de presupuesto y registros detallados.",
+    "routers.r3Tag": "0% Recargo",
+    "routers.r3Desc": "Reúne más de 200 modelos bajo API compatible con OpenAI sin comisiones adicionales por token.",
+    "routers.r4Tag": "Selección en Vivo",
+    "routers.r4Desc": "Elige automáticamente en tiempo real el modelo más adecuado según calidad, velocidad y costo de cada prompt.",
+    "routers.r5Tag": "Ahorro Inteligente",
+    "routers.r5Desc": "Analiza cada solicitud y la dirige al LLM óptimo para reducir costos manteniendo la calidad.",
+    "routers.r6Tag": "API Multimodal Única",
+    "routers.r6Desc": "Integra texto, imagen, voz, OCR y traducción en un único endpoint unificado.",
+    "routers.r7Tag": "200+ Multimodales",
+    "routers.r7Desc": "Plataforma unificada para invocar más de 200 modelos de texto, imagen, audio y video con una sola clave.",
+    "routers.r8Tag": "300+ y Propios",
+    "routers.r8Desc": "También incluye OpenRouter, Vercel AI Gateway, LiteLLM, Helicone, Cloudflare AI, Together, Fireworks, SiliconFlow y cualquier API OpenAI-compatible.",
+    "routers.freeTitle": "APIs Gratuitas con Recarga Diaria y Créditos Iniciales (Daily Free Tier)",
+    "routers.freeSub": "Empieza gratis sin tarjeta o aprovecha cuotas diarias renovables con preajustes de 1 clic en Hanareum.",
+    "routers.f1Tag": "Sin Tarjeta · #1 Gratis",
+    "routers.f1Desc": "Hasta 250K TPM y 1.500 RPD diarios gratis, contexto de 1M e entrada multimodal (imagen, PDF, audio) compatible con OpenAI.",
+    "routers.f2Tag": "1M TPD Gratis/Día",
+    "routers.f2Desc": "1 millón de tokens diarios gratis en modelos abiertos (GPT-OSS 120B, Qwen, Llama), $5 de crédito inicial e inferencia ultrarrápida.",
+    "routers.f3Tag": "Sin Tarjeta · 200K TPD",
+    "routers.f3Desc": "200K tokens diarios y 100 RPD por modelo sin tarjeta, con chips LPU ultrarrápidos y caché KV automática del 50%.",
+    "routers.f4Tag": "50–1.000 RPD Gratis",
+    "routers.f4Desc": "Costo $0 en modelos openrouter/free y :free (50 RPD gratis o 1.000 RPD al cargar $10) para probar decenas de modelos.",
+    "routers.kvTitle": "Nubes de Inferencia Open-Source · Ahorro KV Cache hasta 97–98%",
+    "routers.kvSub": "Hanareum envía automáticamente prompt_cache_key en DeepInfra y encabezados de aislamiento en Fireworks para maximizar el ahorro.",
+    "routers.k1Tag": "Menor Precio · 97% KV",
+    "routers.k1Desc": "Tarifas base más bajas en modelos abiertos y hasta 97% de descuento en caché. Envío automático de prompt_cache_key por sesión.",
+    "routers.k2Tag": "98% KV · Flex 50%",
+    "routers.k2Desc": "$1 de crédito al registrarse, caché KV hasta 98% y 50% en Flex/Batch, con aislamiento automático x-prompt-cache-isolation-key.",
+    "routers.k3Tag": "Mayor Catálogo · 98% KV",
+    "routers.k3Desc": "El catálogo open-source más amplio con lanzamientos rápidos, caché KV hasta 98%, 50% en lotes y créditos de prueba.",
+    "routers.k4Tag": "LPU Veloz · Sin TPM",
+    "routers.k4Desc": "Velocidad LPU líder para voz y tiempo real con 50% de descuento en caché; los tokens en caché no consumen tu límite TPM.",
+    "page.title": "TIRIPS Hanareum — Agente IA de 38,6 MB · APIs Gratis Diarias · Telegram · Office y 3D",
+    "page.desc": "Empieza a $0 sin tarjeta con cuotas diarias gratuitas (Google AI Studio, Cerebras 1M TPD, Groq), controla tu PC y Gmail desde Telegram, y automatiza Word, Excel, PowerPoint y Blender 3D en un binario portátil de solo 38,6 MB.",
+    "region.badge": "🇪🇸 Edición LATAM & España · Empieza Gratis",
+    "region.autoPill": "🌐 Idioma Detectado Automáticamente · Orden Optimizado",
+    "region.title": "Diseñado para LATAM y España — Empieza Gratis, Ligero y Desde tu Móvil",
+    "region.sub": "El orden de secciones y vista previa se adapta a tu región: priorizamos APIs gratuitas diarias sin tarjeta, control remoto por Telegram y fluidez en PCs de 4–8 GB RAM.",
+    "region.c1Tag": "$0 · Sin Tarjeta",
+    "region.c1Title": "APIs Gratis Diarias (1M TPD) y Caché KV 98% →",
+    "region.c1Desc": "Conecta Google AI Studio, Cerebras, Groq y OpenRouter :free en 1 clic, o ahorra hasta 98% con DeepInfra y Fireworks.",
+    "region.c2Tag": "Telegram + Gmail",
+    "region.c2Title": "Controla tu PC, Búsqueda Web y Correo desde Telegram →",
+    "region.c2Desc": "Incluso un modelo local 2B navega la web y revisa o redacta correos desde tu teléfono mientras estás fuera.",
+    "region.c3Tag": "Solo 38,6 MB",
+    "region.c3Title": "Fluido en Laptops de 4–8 GB RAM y Raspberry Pi →",
+    "region.c3Desc": "Sin instalar Python ni Docker: descomprime y abre en 0,3 s para editar PPT, Excel y Word sin licencias caras.",
     "sec3.c1Cap": "▲ Comparativa de tiempo por tarea: Manual vs Agente Local (-88% a -93%)",
     "sec3.c2Cap": "▲ Estructura de costo por 1M de tokens en 3 niveles (80–90% de ahorro)",
     "proof.kicker": "PRUEBA REAL MEDIDA · DEEPSEEK V4.1 FLASH",
@@ -788,7 +1352,7 @@ const I18N = {
     "proof.s3": "Costo Real",
     "sec4.kicker": "07 · MODELADO 3D, RENDERIZADO E INGENIERÍA MCP · IA API DE ALTO RENDIMIENTO",
     "sec4.title": "Impulsado por APIs de Alto Rendimiento — 3D, Render Cycles, CAD y PCB",
-    "sec4.sub": "El modelado 3D complejo, render Cycles GPU, FreeCAD y KiCad superan a los modelos locales pequeños: conecta <strong>OpenRouter (DeepSeek v4.1 Flash) o APIs Frontier</strong> en Hanareum para controlar 94 herramientas MCP con precisión.",
+    "sec4.sub": "El modelado 3D complejo, render Cycles GPU, FreeCAD y KiCad superan a los modelos locales pequeños: conecta <strong>Google Gemini, ChatGPT, Claude o 35+ routers (OpenRouter, Requesty, Portkey, OrcaRouter, etc.)</strong> en Hanareum para controlar 94 herramientas MCP.",
     "blender.cap1": "① Vista Aérea — Complejo Industrial 3D y Sistema ESS Frontal de 3MWh (API Alto Rendimiento + Blender Cycles)",
     "blender.cap2": "② Vista de Calle + ESS (Después) — Mismo ángulo con contenedores BESS, inversor PCS y transformador",
     "blender.cap3": "③ Detalle del ESS de 3MWh — Contenedores BESS, Inversor PCS 2MW y Transformador",
@@ -972,9 +1536,9 @@ const I18N = {
     "ocinema.cap3": "④ PowerPoint Studio — Crea y edita diapositivas ejecutivas y tablas nativas en tema Claro u Oscuro",
     "ocinema.cap4": "⑤ Excel Pro (450+ Funciones) — Fórmulas en vivo, estilo corporativo y gráficos sin MS Excel",
     "ocinema.cap5": "⑥ Word Pro — Edita propuestas .docx con cinta profesional y exportación limpia a PDF",
-    "hero.uiKicker": "INTERFAZ EN VIVO · 4 IDIOMAS",
+    "hero.uiKicker": "INTERFAZ EN VIVO · 5 IDIOMAS",
     "hero.uiTitle": "Un Solo Ejecutable de 38,6 MB que Controla Oficina y 3D",
-    "hero.uiDesc": "Cambia entre KO/EN/ES/RU o Claro/Oscuro arriba. Inicia LLM locales en 1 clic, claves API y Telegram desde la pantalla inicial.",
+    "hero.uiDesc": "Inicia LLM locales en 1 clic, conecta cualquier router API y vincula bots de Telegram desde la pantalla inicial sin usar terminal.",
     "kpi.sizeNum": "38,6 MB",
     "kpi.size": "Paquete Todo-en-Uno · 99% Más Ligero que Multi-GB",
     "kpi.speedNum": "3 s · 1 Clic",
@@ -1028,8 +1592,8 @@ const I18N = {
     "nav.ainative": "ИИ-ядро",
     "nav.qwen2b": "1-Клик LLM",
     "nav.office": "Офис",
-    "nav.themes": "Темы UI",
-    "nav.economics": "ROI",
+    "nav.themes": "Интерфейс",
+    "nav.economics": "API и Прокси",
     "nav.mcp3d": "MCP и 3D",
     "nav.download": "Скачать",
     "nav.inquiry": "Внедрение",
@@ -1045,7 +1609,7 @@ const I18N = {
     "hero.ctaSecondary": "Почему 38,6 МБ и запуск в 1 клик решают всё? ↓",
     "hero.meta1": "38,6 МБ нативный файл · 1 клик",
     "hero.meta2": "ИИ-нативное управление офисом и MCP",
-    "hero.meta3": "Светлая/Тёмная UI · 4 языка",
+    "hero.meta3": "5 языков (KO · EN · JA · ES · RU)",
     "hero.shotCaption": "▲ Живой интерфейс на русском (клик для увеличения)",
     "kpi.gate": "Шлюзы защиты от галлюцинаций (L0–L5)",
     "kpi.officeNum": "HWP · 4-Office",
@@ -1102,22 +1666,78 @@ const I18N = {
     "office.slide2": "02 · Ценностное предложение (4 карточки)",
     "office.slide3": "03 · Трёхуровневая маршрутизация ИИ",
     "office.slide4": "04 · Разделительный слайд",
-    "sec2.kicker": "05 · СВЕТЛАЯ И ТЁМНАЯ ТЕМЫ · 4 ЯЗЫКА",
-    "sec2.title": "Светлая и тёмная темы — полная галерея русскоязычного интерфейса",
-    "sec2.sub": "Переключатель языков в шапке мгновенно меняет все скриншоты ниже на выбранный язык. Сравните светлую и тёмную темы рядом.",
-    "gallery.both": "Сравнить светлую и тёмную",
-    "gallery.light": "☀️ Только светлая тема",
-    "gallery.dark": "🌙 Только тёмная тема",
-    "gallery.currentLangLabel": "Язык скриншотов:",
+    "sec2.kicker": "05 · ИНТЕРФЕЙС ПРОДУКТА",
+    "sec2.title": "Ключевые экраны рабочего пространства",
+    "sec2.sub": "От единой панели и офисных редакторов до локальных ИИ-моделей и центра безопасности — реальный интерфейс сразу после запуска.",
+    "gallery.both": "Оба вида",
+    "gallery.light": "Светлая",
+    "gallery.dark": "Тёмная",
+    "gallery.currentLangLabel": "Язык:",
     "sec3.kicker": "06 · ПРОИЗВОДИТЕЛЬНОСТЬ И ТРЁХУРОВНЕВАЯ МАРШРУТИЗАЦИЯ",
     "sec3.title": "Умнее одного чат-бота — безопасность и экономия 80–90% бюджета",
     "sec3.sub": "Распределяйте задачи между бесплатными локальными LLM ($0), доступными open-weight моделями OpenRouter и флагманскими моделями только для сложной архитектуры.",
     "tier.t1Title": "Локальная LLM · 100% бесплатно на ПК",
     "tier.t1Desc": "0% отправки во внешнюю сеть. Идеально для конфиденциальных договоров, протоколов и внутренних черновиков.",
-    "tier.t2Title": "OpenRouter Open-Weight маршрутизация",
-    "tier.t2Desc": "В 5–20 раз дешевле флагманских API (Zero-Data-Retention). Оптимально для отчётов, Excel и презентаций.",
+    "tier.t2Title": "Мультироутеры и официальные API без привязки",
+    "tier.t2Desc": "Никакой привязки к одному сервису: подключайте Google Gemini, ChatGPT, Claude, OpenRouter, Requesty, Portkey, OrcaRouter, Unify, Martian, Eden AI, AIML API и любые OpenAI-совместимые шлюзы в 1 клик.",
     "tier.t3Title": "Флагманские модели · Сложное проектирование",
     "tier.t3Desc": "Подключаются точечно для сложных стратегий, многоагентной разработки и инженерной проверки.",
+    "routers.kicker": "БЕЗ ПРИВЯЗКИ К ПРОВАЙДЕРУ · 35+ ОФИЦИАЛЬНЫХ API И РОУТЕРОВ",
+    "routers.title": "Не только OpenRouter — Подключайте Google, ChatGPT, Claude и 8+ глобальных ИИ-роутеров",
+    "routers.sub": "Используйте любые официальные ключи API, корпоративные шлюзы или собственный OpenAI-совместимый адрес прямо со стартового экрана в 1 клик.",
+    "routers.badge": "BYOK · OPENAI-COMPATIBLE",
+    "routers.directLabel": "Прямые официальные API",
+    "routers.r1Tag": "300+ моделей · Регион",
+    "routers.r1Desc": "Более 300 моделей с оптимизацией затрат и маршрутизацией по региону хранения данных.",
+    "routers.r2Tag": "Корп. шлюз",
+    "routers.r2Desc": "Корпоративный шлюз с мультимодельной маршрутизацией, отказоустойчивым фолбэком, кэшем, бюджетами и логами.",
+    "routers.r3Tag": "0% наценки",
+    "routers.r3Desc": "Более 200 моделей через OpenAI-совместимый API без дополнительной комиссии за токены.",
+    "routers.r4Tag": "Автовыбор в реальном времени",
+    "routers.r4Desc": "Автоматически выбирает оптимальную модель по качеству, скорости и цене под сложность запроса.",
+    "routers.r5Tag": "Анализ и экономия",
+    "routers.r5Desc": "Анализирует промпт и направляет его к наиболее выгодной LLM без потери качества.",
+    "routers.r6Tag": "Единый мультимодал",
+    "routers.r6Desc": "Объединяет текст, изображения, голос, OCR и перевод в одном унифицированном API.",
+    "routers.r7Tag": "200+ мультимодал",
+    "routers.r7Desc": "Единая платформа с доступом к 200+ моделям текста, изображений, аудио и видео по одному ключу.",
+    "routers.r8Tag": "300+ и свои прокси",
+    "routers.r8Desc": "Также встроены пресеты для OpenRouter, Vercel AI Gateway, LiteLLM, Helicone, Cloudflare AI, Together, Fireworks, SiliconFlow и любых OpenAI-совместимых API.",
+    "routers.freeTitle": "Ежедневные бесплатные API и стартовые кредиты (Daily Free Tier)",
+    "routers.freeSub": "Начинайте бесплатно без привязки карты — подключайте обновляемые каждый день лимиты токенов в 1 клик.",
+    "routers.f1Tag": "Без карты · №1 лимит",
+    "routers.f1Desc": "До 250K TPM и 1 500 RPD в день бесплатно, контекст 1M и мультимодальный ввод (фото, PDF, аудио) через OpenAI-совместимый API.",
+    "routers.f2Tag": "1M TPD ежедневно",
+    "routers.f2Desc": "1 млн бесплатных токенов в день на открытых моделях (GPT-OSS 120B, Qwen, Llama), $5 стартового кредита и сверхбыстрый инференс.",
+    "routers.f3Tag": "Без карты · 200K TPD",
+    "routers.f3Desc": "200K токенов и 100 запросов в день на модель без карты. Мгновенный отклик на LPU и авто-кэширование KV со скидкой 50%.",
+    "routers.f4Tag": "50–1 000 RPD бесплатно",
+    "routers.f4Desc": "$0 за токены на моделях openrouter/free и :free (50 RPD бесплатно или 1 000 RPD при пополнении от $10) по одному ключу.",
+    "routers.kvTitle": "Облака open-source инференса · Скидка KV-кэша до 97–98%",
+    "routers.kvSub": "Hanareum автоматически передаёт prompt_cache_key (DeepInfra) и заголовки изоляции Fireworks для максимального попадания в KV-кэш.",
+    "routers.k1Tag": "Мин. цена · 97% KV",
+    "routers.k1Desc": "Минимальные базовые тарифы на открытые модели и скидка до 97% на кэш. Автоматический prompt_cache_key закрепляет сессию.",
+    "routers.k2Tag": "98% KV · Flex 50%",
+    "routers.k2Desc": "$1 при регистрации, до 98% скидки на KV-кэш и 50% в режимах Flex/Batch с авто-изоляцией x-prompt-cache-isolation-key.",
+    "routers.k3Tag": "Макс. каталог · 98% KV",
+    "routers.k3Desc": "Самый широкий выбор открытых моделей и быстрый выход новинок, авто-KV кэш до 98%, 50% на batch и тестовые кредиты.",
+    "routers.k4Tag": "LPU · Кэш вне TPM",
+    "routers.k4Desc": "Рекордная скорость LPU для реального времени и скидка 50% на кэш — при этом кэшированные токены не расходуют лимит TPM.",
+    "page.title": "TIRIPS Hanareum — Портативный ИИ-агент 38,6 МБ · Без зарубежных карт · Telegram · CAD и Office",
+    "page.desc": "100% автономный локальный ИИ (Ollama/GGUF), свои прокси LiteLLM/OneAPI, бесплатные API без карт (Groq/Google), управление ПК и почтой через Telegram, а также Blender 3D, FreeCAD, KiCad и Excel/Word/PPT в одном файле 38,6 МБ.",
+    "region.badge": "🇷🇺 Версия для России и СНГ · 100% Автономно",
+    "region.autoPill": "🌐 Язык определён автоматически · Приоритетная компоновка",
+    "region.title": "Главные преимущества для инженеров и компаний России и СНГ",
+    "region.sub": "Порядок блоков адаптирован под регион: на первом плане — автономная работа без зарубежных карт, Telegram-управление, свои прокси LiteLLM/OneAPI и инженерный стек CAD/3D.",
+    "region.c1Tag": "Telegram-бот №1",
+    "region.c1Title": "Управление ПК, Почтой и Поиском прямо из Telegram →",
+    "region.c1Desc": "Даже лёгкая локальная модель 2B ищет в сети, работает в Chrome/Firefox и отправляет готовые отчёты в Telegram.",
+    "region.c2Tag": "Без зарубежных карт",
+    "region.c2Title": "Локальный ИИ, Свои Прокси (LiteLLM/OneAPI) и Бесплатные API →",
+    "region.c2Desc": "Никакой привязки к платным сервисам: локальные GGUF, бесплатные лимиты Groq/Google и любые OpenAI-совместимые прокси.",
+    "region.c3Tag": "CAD · 3D · Linux",
+    "region.c3Title": "Blender 3D, FreeCAD, KiCad и Портативный 38,6 МБ →",
+    "region.c3Desc": "Запуск за 0,3 сек на Windows, Linux и Raspberry Pi (~38 МБ ОЗУ) плюс точная автоматизация Excel, Word и PowerPoint.",
     "sec3.c1Cap": "▲ Сравнение времени выполнения задач: вручную против локального агента (-88% до -93%)",
     "sec3.c2Cap": "▲ Сравнение стоимости 1 млн токенов по 3 уровням (экономия 80–90%)",
     "proof.kicker": "ПОДТВЕРЖДЁННЫЙ ЗАМЕР · DEEPSEEK V4.1 FLASH",
@@ -1128,7 +1748,7 @@ const I18N = {
     "proof.s3": "Затраты",
     "sec4.kicker": "07 · 3D-МОДЕЛИРОВАНИЕ, РЕНДЕР И САПР MCP · МОЩНЫЕ API-МОДЕЛИ",
     "sec4.title": "Через мощные API-модели — 3D-моделирование, рендер Cycles, САПР и PCB",
-    "sec4.sub": "Сложное 3D-моделирование, рендер Cycles GPU, FreeCAD и KiCad выходят за рамки малых локальных моделей — подключите <strong>OpenRouter (DeepSeek v4.1 Flash) или Frontier API</strong> в Hanareum для точного управления 94 MCP-инструментами.",
+    "sec4.sub": "Сложное 3D-моделирование, рендер Cycles GPU, FreeCAD и KiCad выходят за рамки малых локальных моделей — подключите <strong>Google Gemini, ChatGPT, Claude или 35+ роутеров (OpenRouter, Requesty, Portkey, OrcaRouter и др.)</strong> в Hanareum для управления 94 MCP-инструментами.",
     "blender.cap1": "① Вид с воздуха — 3D-комплекс по уличному фото и площадка ESS 3 МВт·ч (API + Blender Cycles)",
     "blender.cap2": "② Вид с улицы + ESS (После) — Тот же ракурс с контейнерами BESS, инвертором PCS и трансформатором",
     "blender.cap3": "③ Крупный план ESS 3 МВт·ч — Контейнеры BESS, инвертор PCS 2 МВт и трансформатор",
@@ -1312,9 +1932,9 @@ const I18N = {
     "ocinema.cap3": "④ PowerPoint Studio — Редактирование презентаций и таблиц в светлой и тёмной темах",
     "ocinema.cap4": "⑤ Excel Pro (450+ функций) — Живые формулы, оформление и диаграммы в браузере без MS Excel",
     "ocinema.cap5": "⑥ Word Pro — Корпоративные отчёты .docx с полной лентой инструментов и экспортом в PDF",
-    "hero.uiKicker": "ЖИВОЙ ИНТЕРФЕЙС · 4 ЯЗЫКА",
+    "hero.uiKicker": "ЖИВОЙ ИНТЕРФЕЙС · 5 ЯЗЫКОВ",
     "hero.uiTitle": "Один файл 38,6 МБ управляет офисом и 3D-задачами",
-    "hero.uiDesc": "Переключайте KO/EN/ES/RU и светлую/тёмную темы выше. Локальные LLM в 1 клик, API-ключи и Telegram подключаются на стартовом экране.",
+    "hero.uiDesc": "Запускайте локальные LLM в 1 клик, подключайте любые API-роутеры и боты Telegram прямо со стартового экрана без терминала.",
     "kpi.sizeNum": "38,6 МБ",
     "kpi.size": "Всё-в-одном · На 99% легче многогигабайтных сред",
     "kpi.speedNum": "3 с · 1 Клик",
@@ -1385,6 +2005,16 @@ const OFFICE_DATA = {
         { src: "./screenshots/office/en_ppt_dark.webp", cap: "PowerPoint Studio · Black Theme Editor", tag: "EN · BLACK" }
       ]
     },
+    ja: {
+      title: "PowerPoint Studio — Executive Black Editorial プレゼン資料",
+      desc: "表紙・KPIカード・ネイティブ表・ベクター図形を1回の指示で生成し、内蔵 PowerPoint スタジオでライト/ダーク画面を切り替えながら即座に微調整できます。",
+      promptLabel: "指示プロンプト例",
+      prompt: "「Executive Black Editorial テーマで企業ローカルAI導入提案書18枚(.pptx)を作成し、3階層ルーティング表とベンチマークグラフを入れて」",
+      shots: [
+        { src: "./screenshots/office/en_ppt_light.webp", cap: "PowerPoint Studio · ライト編集画面", tag: "LIGHT UI" },
+        { src: "./screenshots/office/en_ppt_dark.webp", cap: "PowerPoint Studio · ダーク編集画面", tag: "DARK UI" }
+      ]
+    },
     es: {
       title: "PowerPoint Studio — Presentación Editorial Negra",
       desc: "Genera portadas, tarjetas KPI, tablas nativas y diagramas en un solo comando y edítalos en vivo en tema Claro u Oscuro.",
@@ -1427,6 +2057,16 @@ const OFFICE_DATA = {
         { src: "./screenshots/office/en_excel_dark.webp", cap: "Excel Pro · Black Theme (450+ Functions)", tag: "EN · BLACK" }
       ]
     },
+    ja: {
+      title: "Excel Pro (450+関数) — Corporate Navy ROI & BOM 数式シート",
+      desc: "SUM/AVERAGE実数式、数値書式、条件強調、7種のネイティブOOXMLグラフを含む実務ExcelブックをMS Excelなしで自動生成・編集できます。",
+      promptLabel: "指示プロンプト例",
+      prompt: "「100名組織のAI導入月間コスト・時間ROI比較表(.xlsx)をネイビーテーマで作成し、合計・平均数式と棒グラフを入れて」",
+      shots: [
+        { src: "./screenshots/office/en_excel_light.webp", cap: "Excel Pro · ライト画面（ライブ数式）", tag: "LIGHT UI" },
+        { src: "./screenshots/office/en_excel_dark.webp", cap: "Excel Pro · ダーク画面（450+関数）", tag: "DARK UI" }
+      ]
+    },
     es: {
       title: "Excel Pro (450+ Funciones) — Hoja ROI Corporativa",
       desc: "Crea libros de Excel con fórmulas reales, formato profesional y 7 tipos de gráficos OOXML directamente desde el navegador.",
@@ -1467,6 +2107,16 @@ const OFFICE_DATA = {
       shots: [
         { src: "./screenshots/office/en_word_light.webp", cap: "Word Pro · White Theme (A4 Proposal)", tag: "EN · WHITE" },
         { src: "./screenshots/office/en_word_dark.webp", cap: "Word Pro · Black Theme (MS 365 Ribbon)", tag: "EN · BLACK" }
+      ]
+    },
+    ja: {
+      title: "Word Pro (MS 365 リボン) — Clean White 企業推進提案書",
+      desc: "文書番号・承認メタ表・コールアウト・導入ロードマップを整然と配置したWord(.docx)文書を作成し、既存書式を保ったまま外科的に修正します。",
+      promptLabel: "指示プロンプト例",
+      prompt: "「社内ローカルAI導入推進計画書(.docx)をクリーンホワイト調で作成し、要約表と導入ステップを整理して」",
+      shots: [
+        { src: "./screenshots/office/en_word_light.webp", cap: "Word Pro · ライト画面（A4提案書）", tag: "LIGHT UI" },
+        { src: "./screenshots/office/en_word_dark.webp", cap: "Word Pro · ダーク画面（MS 365リボン）", tag: "DARK UI" }
       ]
     },
     es: {
@@ -1513,6 +2163,17 @@ const OFFICE_DATA = {
         { src: "./screenshots/office/ai_copilot.webp", cap: "Live In-Document AI Copilot Drawer", tag: "AI COPILOT" }
       ]
     },
+    ja: {
+      title: "オフライン HWP/HWPX スタジオ & ベクターPDF・AIリアルタイム補助",
+      desc: "多段組みの学術論文や公式HWP/HWPX書式を100%オフラインで崩さず開き、直接ベクターPDF出力や右側AIアシスタントによる100部一括生成まで完結します。",
+      promptLabel: "指示プロンプト例",
+      prompt: "「添付した公式HWPX様式の表レイアウトを1ピクセルも変えず、1〜12回分の月次報告書を一括生成して」",
+      shots: [
+        { src: "./screenshots/office/hwpx_light.webp", cap: "HWPX スタジオ · ライト画面", tag: "LIGHT UI" },
+        { src: "./screenshots/office/hwpx_dark.webp", cap: "HWPX スタジオ · ダーク画面", tag: "DARK UI" },
+        { src: "./screenshots/office/ai_copilot.webp", cap: "文書内リアルタイムAIアシスタント", tag: "AI COPILOT" }
+      ]
+    },
     es: {
       title: "Estudio HWPX y Copiloto IA Integrado en Tiempo Real",
       desc: "Abre formularios oficiales HWP/HWPX de forma nativa y aplica modificaciones precisas con el panel lateral de Copiloto IA.",
@@ -1541,128 +2202,144 @@ const OFFICE_DATA = {
 const GALLERY_SCREENS = [
   {
     key: "home",
-    langs: ["ko", "en", "es", "ru"],
+    langs: ["ko", "en", "ja", "es", "ru"],
     title: {
       ko: "① 종합 관제 대시보드 (#home)",
       en: "① Control Center Dashboard (#home)",
+      ja: "① 統合コントロールダッシュボード (#home)",
       es: "① Centro de Control (#home)",
       ru: "① Центр управления (#home)"
     },
     sub: {
       ko: "94종 내장 MCP 상태 · 1클릭 로컬 AI 온보딩 · 빠른 실행 허브",
       en: "94 Built-in MCP tools status · 1-click Local AI onboarding",
+      ja: "94種内蔵MCPステータス · ワンクリックローカルAI導入 · クイック起動ハブ",
       es: "Estado de 94 herramientas MCP y modelo local en 1 clic",
       ru: "Статус 94 MCP-инструментов и локальный ИИ в 1 клик"
     }
   },
   {
     key: "chat",
-    langs: ["ko", "en", "es", "ru"],
+    langs: ["ko", "en", "ja", "es", "ru"],
     title: {
       ko: "② 멀티모달 AI 채팅 워크벤치 (#chat)",
       en: "② Multimodal AI Chat Workbench (#chat)",
+      ja: "② マルチモーダルAIチャットワークベンチ (#chat)",
       es: "② Chat Multimodal del Orquestador (#chat)",
       ru: "② Мультимодальный чат оркестратора (#chat)"
     },
     sub: {
       ko: "작업 중 실시간 방향 수정(Steer/Followup) · 64MB 파일·Ctrl+V 스크린샷 첨부",
       en: "Non-blocking Steer/Followup · 64 MB uploads · Live 3D/SW monitor",
+      ja: "実行中リアルタイム指示修正(Steer/Followup) · 64MB添付 · ライブSW画面",
       es: "Corrección en vuelo (Steer/Followup) y adjuntos de hasta 64 MB",
       ru: "Уточнения на лету (Steer/Followup) и вложения до 64 МБ"
     }
   },
   {
     key: "files",
-    langs: ["ko", "en", "es", "ru"],
+    langs: ["ko", "en", "ja", "es", "ru"],
     title: {
       ko: "③ 산출물 탐색기 & 실시간 OS 동기화 (#files)",
       en: "③ Artifacts Explorer & Live OS Sync (#files)",
+      ja: "③ 成果物エクスプローラー & OSリアルタイム同期 (#files)",
       es: "③ Explorador de Archivos y Sesiones (#files)",
       ru: "③ Проводник файлов и синхронизация с ОС (#files)"
     },
     sub: {
       ko: "폴더째 드래그앤드롭 · <1초 외부 폴더 동기화 · 4대 오피스 즉시 열기",
       en: "Folder drag & drop · <1s OS file sync · Instant 4-Office preview",
+      ja: "フォルダ一括ドロップ · 1秒未満OS同期 · 4大オフィス即プレビュー",
       es: "Arrastrar carpetas completas y vista previa instantánea 4-Office",
       ru: "Перетаскивание папок и мгновенный просмотр 4 офисных форматов"
     }
   },
   {
     key: "mcp",
-    langs: ["ko", "en", "es", "ru"],
+    langs: ["ko", "en", "ja", "es", "ru"],
     title: {
       ko: "④ 범용 MCP 허브 & 연동 SW 센터 (#mcp)",
       en: "④ Universal External MCP Host & SW Hub (#mcp)",
+      ja: "④ 汎用MCPハブ & 連携ソフトセンター (#mcp)",
       es: "④ Host MCP Universal y Centro de Apps (#mcp)",
       ru: "④ Универсальный MCP-хост и центр ПО (#mcp)"
     },
     sub: {
       ko: "94종 내장 도구 · 29종 외부 SW 연동 · Antigravity/Claude/Codex 양방향 지시",
       en: "94 native tools · 29 external apps · Bi-directional AI CLI bridge",
+      ja: "94種内蔵ツール · 29種外部ソフト連携 · 外部AI CLI双方向ブリッジ",
       es: "94 herramientas nativas · 29 apps · Puente bidireccional de IA",
       ru: "94 встроенных инструмента · 29 программ · Мост внешних ИИ"
     }
   },
   {
     key: "local_llm",
-    langs: ["ko", "en", "es", "ru"],
+    langs: ["ko", "en", "ja", "es", "ru"],
     title: {
       ko: "⑤ 로컬 LLM · 75종 GGUF 매니저 & 제로-GPU 번역 (#settings)",
       en: "⑤ Local LLM · 75 GGUF Manager & Zero-GPU Translator (#settings)",
+      ja: "⑤ ローカルLLM · 75種GGUF管理 & ゼロGPU翻訳 (#settings)",
       es: "⑤ LLM Local · Gestor de 75 GGUF y Traductor CPU (#settings)",
       ru: "⑤ Локальные LLM · 75 моделей GGUF и CPU-переводчик (#settings)"
     },
     sub: {
       ko: "Ollama + 내장 llama.cpp 원클릭 설치 · RAM/VRAM 안전 가드",
       en: "1-click Ollama + built-in llama.cpp · Hardware RAM/VRAM protection",
+      ja: "Ollama + 内蔵llama.cpp ワンクリック導入 · RAM/VRAM安全ガード",
       es: "Instalación en 1 clic de Ollama y llama.cpp con protección RAM/VRAM",
       ru: "Установка Ollama и llama.cpp в 1 клик с защитой RAM/VRAM"
     }
   },
   {
     key: "channels",
-    langs: ["ko", "en"],
+    langs: ["ko", "en", "ja"],
     title: {
       ko: "⑥ Tailscale 스마트폰 원격 제어 · Telegram · WhatsApp (#channels)",
       en: "⑥ Tailscale Smartphone Remote · Telegram · WhatsApp (#channels)",
+      ja: "⑥ Tailscaleスマホ遠隔操作 · Telegram · WhatsApp (#channels)",
       es: "⑥ Control Móvil Tailscale · Telegram · WhatsApp (#channels)",
       ru: "⑥ Удалённый доступ Tailscale · Telegram · WhatsApp (#channels)"
     },
     sub: {
       ko: "오프라인 QR 코드 원격 접속 · 연속 메시지 자동 병합 · 웹 UI 실시간 동기화",
       en: "Offline QR remote access · Message coalescing · Live web UI sync",
+      ja: "オフラインQR遠隔接続 · 連続メッセージ自動統合 · Web UIリアルタイム同期",
       es: "Acceso QR offline y sincronización en vivo con el navegador",
       ru: "Офлайн QR-доступ и синхронизация чатов в реальном времени"
     }
   },
   {
     key: "security",
-    langs: ["ko", "en"],
+    langs: ["ko", "en", "ja"],
     title: {
       ko: "⑦ 기업 보안 · 외부 유출 감시 & 로컬 보안 LLM 7종 (#security)",
       en: "⑦ Enterprise Security · Exfiltration Guard & 7 Sec-LLMs (#security)",
+      ja: "⑦ 企業セキュリティ · 外部流出監視 & ローカル保安LLM 7種 (#security)",
       es: "⑦ Seguridad Empresarial y Guardián de Fugas (#security)",
       ru: "⑦ Корпоративная безопасность и защита от утечек (#security)"
     },
     sub: {
       ko: "60초 외부 유출 감시 · 방화벽·기밀파일 정밀 진단 · 오프라인 보안 분석",
       en: "60s egress monitoring · Secret/firewall audits · Offline security LLMs",
+      ja: "60秒周期の外部通信監視 · 機密/FW診断 · オフラインセキュリティ分析",
       es: "Monitoreo de tráfico cada 60 s y auditoría de secretos",
       ru: "Мониторинг трафика каждые 60 сек и аудит секретов"
     }
   },
   {
     key: "ops",
-    langs: ["ko", "en"],
+    langs: ["ko", "en", "ja"],
     title: {
       ko: "⑧ 토큰·비용 실시간 애널리틱스 & 승인 게이트 (#ops)",
       en: "⑧ Token & Cost Analytics · Audit Logs · Approval Gate (#ops)",
+      ja: "⑧ トークン・コスト分析 & 監査ログ・承認ゲート (#ops)",
       es: "⑧ Analítica de Tokens, Costos y Aprobaciones (#ops)",
       ru: "⑧ Аналитика токенов, затрат и журнал аудита (#ops)"
     },
     sub: {
       ko: "모델별 실시간 토큰·달러 비용 추적 · MCP 도구 성공률 · 위험 명령 승인 게이트",
       en: "Live per-model token & dollar tracking · MCP reliability · Approval gate",
+      ja: "モデル別トークン・コスト追跡 · MCP成功率 · 高リスク操作承認ゲート",
       es: "Seguimiento en vivo de costos por modelo y fiabilidad MCP",
       ru: "Отслеживание затрат по моделям и надёжности MCP"
     }
@@ -1690,15 +2367,154 @@ function getOfficeHeroImages() {
   ];
 }
 
+const SUPPORTED_LANGS = ["ko", "en", "ja", "es", "ru"];
+
+const REGION_CONFIGS = {
+  ko: {
+    sections: ["ultralight", "qwen2b-browser", "office", "ai-native", "themes", "economics", "mcp3d", "download", "enterprise-inquiry"],
+    navOrder: ["ultralight", "qwen2b-browser", "office", "economics", "mcp3d", "themes", "download", "enterprise-inquiry"],
+    cardHrefs: ["#office", "#ultralight", "#qwen2b-browser"],
+    defaultOfficeTab: "hwpx",
+    defaultOfficeHeroIdx: 0
+  },
+  en: {
+    sections: ["economics", "ultralight", "qwen2b-browser", "mcp3d", "ai-native", "office", "themes", "download", "enterprise-inquiry"],
+    navOrder: ["economics", "ultralight", "qwen2b-browser", "mcp3d", "office", "themes", "download", "enterprise-inquiry"],
+    cardHrefs: ["#economics", "#ultralight", "#mcp3d"],
+    defaultOfficeTab: "excel",
+    defaultOfficeHeroIdx: 3
+  },
+  ja: {
+    sections: ["ultralight", "office", "themes", "mcp3d", "economics", "ai-native", "qwen2b-browser", "download", "enterprise-inquiry"],
+    navOrder: ["ultralight", "office", "themes", "mcp3d", "economics", "qwen2b-browser", "download", "enterprise-inquiry"],
+    cardHrefs: ["#office", "#ultralight", "#themes"],
+    defaultOfficeTab: "excel",
+    defaultOfficeHeroIdx: 4
+  },
+  es: {
+    sections: ["economics", "qwen2b-browser", "ultralight", "office", "mcp3d", "themes", "ai-native", "download", "enterprise-inquiry"],
+    navOrder: ["economics", "qwen2b-browser", "ultralight", "office", "mcp3d", "themes", "download", "enterprise-inquiry"],
+    cardHrefs: ["#economics", "#qwen2b-browser", "#ultralight"],
+    defaultOfficeTab: "ppt",
+    defaultOfficeHeroIdx: 3
+  },
+  ru: {
+    sections: ["qwen2b-browser", "economics", "mcp3d", "ultralight", "office", "themes", "ai-native", "download", "enterprise-inquiry"],
+    navOrder: ["qwen2b-browser", "economics", "mcp3d", "ultralight", "office", "themes", "download", "enterprise-inquiry"],
+    cardHrefs: ["#qwen2b-browser", "#economics", "#mcp3d"],
+    defaultOfficeTab: "excel",
+    defaultOfficeHeroIdx: 4
+  }
+};
+
+function detectBrowserLanguage() {
+  const candidates = [];
+  if (Array.isArray(navigator.languages) && navigator.languages.length > 0) {
+    candidates.push(...navigator.languages);
+  }
+  if (navigator.language) {
+    candidates.push(navigator.language);
+  }
+  for (const raw of candidates) {
+    const code = String(raw || "").trim().toLowerCase();
+    if (!code) continue;
+    if (code.startsWith("ko")) return "ko";
+    if (code.startsWith("ja")) return "ja";
+    if (code.startsWith("es")) return "es";
+    if (
+      code.startsWith("ru") ||
+      code.startsWith("kk") ||
+      code.startsWith("be") ||
+      code.startsWith("ky") ||
+      code.startsWith("uz") ||
+      code.startsWith("tg")
+    ) {
+      return "ru";
+    }
+    if (code.startsWith("en")) return "en";
+  }
+  // Global non-Korean visitors default cleanly to International English
+  return candidates.length > 0 ? "en" : "ko";
+}
+
+function resolveInitialLanguage() {
+  const params = new URLSearchParams(window.location.search);
+  const qLang = (params.get("lang") || "").trim().toLowerCase();
+  if (qLang && I18N[qLang]) return { lang: qLang, source: "url" };
+  try {
+    const saved = (localStorage.getItem("hanareum_site_lang") || "").trim().toLowerCase();
+    if (saved && I18N[saved]) return { lang: saved, source: "saved" };
+  } catch {
+    // ignore storage restrictions
+  }
+  return { lang: detectBrowserLanguage(), source: "auto" };
+}
+
+function syncRegionalLayout(applyDefaultPreviews) {
+  const cfg = REGION_CONFIGS[state.lang] || REGION_CONFIGS.ko;
+  document.documentElement.setAttribute("data-lang", state.lang);
+
+  // 1. Reorder top-level sections smoothly via CSS order & keep alternating section-alt contrast clean
+  cfg.sections.forEach((secId, idx) => {
+    const sec = document.getElementById(secId);
+    if (!sec) return;
+    sec.style.order = String(idx + 2);
+    sec.classList.toggle("section-alt", idx % 2 === 0);
+    // Dynamically keep section kicker numbers sequential (01 .. 09) in the region's actual reading order
+    const kicker = sec.querySelector(".section-head > .kicker");
+    if (kicker && kicker.textContent) {
+      const seq = String(idx + 1).padStart(2, "0");
+      kicker.textContent = kicker.textContent.replace(/^\d{2}\s*·/, `${seq} ·`);
+    }
+  });
+
+  // 2. Reorder desktop and mobile navigation links to match the region's section sequence
+  const orderMap = {};
+  cfg.navOrder.forEach((id, i) => { orderMap[id] = i; });
+  document.querySelectorAll(".main-nav, .mobile-quick-nav").forEach((nav) => {
+    const links = Array.from(nav.querySelectorAll("a[data-nav]"));
+    links
+      .sort((a, b) => (orderMap[a.getAttribute("data-nav")] ?? 99) - (orderMap[b.getAttribute("data-nav")] ?? 99))
+      .forEach((a) => nav.appendChild(a));
+  });
+
+  // 3. Point the 3 regional spotlight priority cards to the active region's top anchor sections
+  cfg.cardHrefs.forEach((href, idx) => {
+    const card = document.getElementById(`regCard${idx + 1}`);
+    if (card) card.setAttribute("href", href);
+  });
+
+  // 4. Update document <title> and <meta name="description"> for active language
+  document.title = t("page.title");
+  const metaDesc = document.querySelector('meta[name="description"]');
+  if (metaDesc) metaDesc.setAttribute("content", t("page.desc"));
+
+  // 5. Switch default Office tab & Hero Office slide so non-KO regions open on Excel/PPT instead of Korean HWP
+  if (applyDefaultPreviews) {
+    state.officeTab = cfg.defaultOfficeTab;
+    document.querySelectorAll(".tab-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-office") === state.officeTab);
+    });
+    state.officeHeroIdx = cfg.defaultOfficeHeroIdx;
+    document.querySelectorAll("#officeThumbs .o-thumb").forEach((b) => {
+      b.classList.toggle("active", Number(b.getAttribute("data-oidx")) === state.officeHeroIdx);
+    });
+  }
+}
+
 const state = {
   lang: "ko",
   siteTheme: "light",
   heroShotMode: "light",
-  officeTab: "ppt",
+  officeTab: "hwpx",
   galleryMode: "both",
   blenderIdx: 0,
   officeHeroIdx: 0
 };
+
+function heroShotAssetLang() {
+  return ["ko", "en", "ja", "es", "ru"].includes(state.lang) ? state.lang : "en";
+}
 
 function t(key) {
   return (I18N[state.lang] && I18N[state.lang][key]) || I18N.ko[key] || key;
@@ -1720,11 +2536,12 @@ function applyTranslations() {
     el.setAttribute("placeholder", t(el.getAttribute("data-i18n-ph")));
   });
 
-  // Update Hero Screenshot to active language & mode
+  // Update Hero Screenshot to active language & mode (fallback cleanly to EN if language pack shots are not yet generated)
   const heroShot = document.getElementById("heroShot");
-  heroShot.src = `./screenshots/${state.lang}/home_${state.heroShotMode}.webp`;
+  heroShot.src = `./screenshots/${heroShotAssetLang()}/home_${state.heroShotMode}.webp`;
   document.getElementById("heroLangTag").textContent = state.lang.toUpperCase();
-  document.getElementById("galleryLangBadge").textContent = I18N[state.lang].langName;
+  const galleryBadge = document.getElementById("galleryLangBadge");
+  if (galleryBadge) galleryBadge.textContent = I18N[state.lang].langName;
 
   // Update GitHub README link to match active language
   const readmeLink = document.getElementById("readmeLangLink");
@@ -1779,7 +2596,7 @@ function applyTranslations() {
           { src: "./screenshots/slides/slide_en_01.jpg", cap: t("office.slide1") },
           { src: "./screenshots/slides/slide_en_02.jpg", cap: t("office.slide2") },
           { src: "./screenshots/slides/slide_en_03.jpg", cap: t("office.slide3") },
-          { src: "./screenshots/office/en_ppt_dark.webp", cap: "04 · Built-in PowerPoint Studio (Dark)" }
+          { src: "./screenshots/office/en_ppt_dark.webp", cap: t("office.slide4") }
         ];
     slidesGrid.innerHTML = slides
       .map(
@@ -1795,6 +2612,7 @@ function applyTranslations() {
 
   renderOfficeStage();
   renderThemeGallery();
+  syncRegionalLayout(false);
 }
 
 function renderOfficeStage() {
@@ -1892,14 +2710,22 @@ function setSiteTheme(theme) {
   document.querySelectorAll("[data-hero-mode]").forEach((b) => {
     b.classList.toggle("active", b.getAttribute("data-hero-mode") === theme);
   });
-  document.getElementById("heroShot").src = `./screenshots/${state.lang}/home_${state.heroShotMode}.webp`;
+  document.getElementById("heroShot").src = `./screenshots/${heroShotAssetLang()}/home_${state.heroShotMode}.webp`;
 }
 
 // Event Bindings
 document.querySelectorAll(".lang-btn").forEach((btn) => {
   btn.addEventListener("click", () => {
-    state.lang = btn.getAttribute("data-lang");
+    const nextLang = btn.getAttribute("data-lang");
+    if (!nextLang || !I18N[nextLang]) return;
+    state.lang = nextLang;
+    try {
+      localStorage.setItem("hanareum_site_lang", nextLang);
+    } catch {
+      // ignore storage errors
+    }
     document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b === btn));
+    syncRegionalLayout(true);
     applyTranslations();
   });
 });
@@ -1912,7 +2738,7 @@ document.querySelectorAll("[data-hero-mode]").forEach((btn) => {
   btn.addEventListener("click", () => {
     state.heroShotMode = btn.getAttribute("data-hero-mode");
     document.querySelectorAll("[data-hero-mode]").forEach((b) => b.classList.toggle("active", b === btn));
-    document.getElementById("heroShot").src = `./screenshots/${state.lang}/home_${state.heroShotMode}.webp`;
+    document.getElementById("heroShot").src = `./screenshots/${heroShotAssetLang()}/home_${state.heroShotMode}.webp`;
   });
 });
 
@@ -2149,14 +2975,15 @@ if (copyInquiryBtn) {
   });
 }
 
-// Init from URL query (?lang=en&theme=dark) if present
+// Init: Auto-detect browser language (or honor ?lang= / saved manual preference) + regional section ordering
 (function init() {
   const params = new URLSearchParams(window.location.search);
-  const qLang = params.get("lang");
-  if (qLang && I18N[qLang]) {
-    state.lang = qLang;
-    document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b.getAttribute("data-lang") === qLang));
-  }
+  const resolved = resolveInitialLanguage();
+  state.lang = resolved.lang;
+  document.querySelectorAll(".lang-btn").forEach((b) => {
+    b.classList.toggle("active", b.getAttribute("data-lang") === state.lang);
+  });
+
   const qTheme = params.get("theme");
   if (qTheme === "dark" || qTheme === "light") {
     state.siteTheme = qTheme;
@@ -2164,5 +2991,6 @@ if (copyInquiryBtn) {
     document.documentElement.setAttribute("data-theme", qTheme);
     document.querySelectorAll("[data-hero-mode]").forEach((b) => b.classList.toggle("active", b.getAttribute("data-hero-mode") === qTheme));
   }
+  syncRegionalLayout(true);
   applyTranslations();
 })();

@@ -7,6 +7,7 @@
 
 [![한국어](https://img.shields.io/badge/🇰🇷_한국어-README.md-44546A?style=for-the-badge)](./README.md)
 [![English](https://img.shields.io/badge/🇺🇸_English-README.en.md-111111?style=for-the-badge)](./README.en.md)
+[![日本語](https://img.shields.io/badge/🇯🇵_日本語-README.ja.md-44546A?style=for-the-badge)](./README.ja.md)
 [![Español](https://img.shields.io/badge/🇪🇸_Español-README.es.md-44546A?style=for-the-badge)](./README.es.md)
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
 

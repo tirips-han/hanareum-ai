@@ -11,7 +11,7 @@
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" /></noscript>
   <link rel="preload" as="image" href="./screenshots/blender/render_01_aerial_hero.webp" type="image/webp" fetchpriority="high" />
   <link rel="preload" as="image" href="./screenshots/office/hwp_v098_table_light.webp" type="image/webp" fetchpriority="high" />
-  <link rel="stylesheet" href="./styles.css?v=20261231l" />
+  <link rel="stylesheet" href="./styles.css?v=20270101a" />
 </head>
 <body>
   <!-- Sticky Responsive Editorial Header (Zero Mobile Overflow Guaranteed) -->
@@ -27,19 +27,21 @@
       </a>
 
       <nav class="main-nav" aria-label="Primary">
-        <a href="#ultralight" data-i18n="nav.ultralight">38MB·전OS</a>
-        <a href="#qwen2b-browser" data-i18n="nav.qwen2b">1클릭 로컬LLM</a>
-        <a href="#office" data-i18n="nav.office">서류 자동화</a>
-        <a href="#ai-native" data-i18n="nav.ainative">AI 친화 구조</a>
-        <a href="#themes" data-i18n="nav.themes">화이트·블랙 UI</a>
-        <a href="#download" data-i18n="nav.download">다운로드</a>
-        <a href="#enterprise-inquiry" data-i18n="nav.inquiry">구축 문의</a>
+        <a href="#ultralight" data-nav="ultralight" data-i18n="nav.ultralight">38MB·전OS</a>
+        <a href="#qwen2b-browser" data-nav="qwen2b-browser" data-i18n="nav.qwen2b">1클릭 로컬LLM</a>
+        <a href="#office" data-nav="office" data-i18n="nav.office">서류 자동화</a>
+        <a href="#economics" data-nav="economics" data-i18n="nav.economics">무료API·라우터</a>
+        <a href="#mcp3d" data-nav="mcp3d" data-i18n="nav.mcp3d">MCP·3D</a>
+        <a href="#themes" data-nav="themes" data-i18n="nav.themes">실제 화면</a>
+        <a href="#download" data-nav="download" data-i18n="nav.download">다운로드</a>
+        <a href="#enterprise-inquiry" data-nav="enterprise-inquiry" data-i18n="nav.inquiry">구축 문의</a>
       </nav>
 
       <div class="header-controls">
         <div class="lang-switch" role="group" aria-label="Language switcher">
           <button type="button" class="lang-btn active" data-lang="ko">KO</button>
           <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ja">JA</button>
           <button type="button" class="lang-btn" data-lang="es">ES</button>
           <button type="button" class="lang-btn" data-lang="ru">RU</button>
         </div>
@@ -53,17 +55,18 @@
 
     <!-- Mobile Quick-Jump Strip (Contained 100% Width, Touch-Swipeable, Zero Right Overflow) -->
     <div class="mobile-quick-nav" aria-label="Mobile quick navigation">
-      <a href="#ultralight" data-i18n="nav.ultralight">38MB·전OS</a>
-      <a href="#hero-blender-stage" data-i18n="nav.blender">3D·오피스</a>
-      <a href="#qwen2b-browser" data-i18n="nav.qwen2b">1클릭 로컬LLM</a>
-      <a href="#office" data-i18n="nav.office">서류 자동화</a>
-      <a href="#themes" data-i18n="nav.themes">화이트·블랙 UI</a>
-      <a href="#download" data-i18n="nav.download">다운로드</a>
-      <a href="#enterprise-inquiry" data-i18n="nav.inquiry">구축 문의</a>
+      <a href="#ultralight" data-nav="ultralight" data-i18n="nav.ultralight">38MB·전OS</a>
+      <a href="#economics" data-nav="economics" data-i18n="nav.economics">무료API·라우터</a>
+      <a href="#qwen2b-browser" data-nav="qwen2b-browser" data-i18n="nav.qwen2b">1클릭 로컬LLM</a>
+      <a href="#office" data-nav="office" data-i18n="nav.office">서류 자동화</a>
+      <a href="#mcp3d" data-nav="mcp3d" data-i18n="nav.mcp3d">MCP·3D</a>
+      <a href="#themes" data-nav="themes" data-i18n="nav.themes">실제 화면</a>
+      <a href="#download" data-nav="download" data-i18n="nav.download">다운로드</a>
+      <a href="#enterprise-inquiry" data-nav="enterprise-inquiry" data-i18n="nav.inquiry">구축 문의</a>
     </div>
   </header>
 
-  <main id="top">
+  <main id="top" class="region-flow">
     <!-- 00 · HERO SECTION: Ultra-Light 38.6MB & 1-Click Launch -> Dual Auto-Cycling 3D Modeling/Render + 4-Office (HWP/HWPX·Word·PPT·Excel) Showcase -->
     <section class="hero-section">
       <div class="container">
@@ -216,9 +219,9 @@
         <div class="hero-ui-bar-card">
           <div class="hero-ui-preview-row">
             <div class="hero-ui-info">
-              <div class="kicker kicker-tight" data-i18n="hero.uiKicker">LIVE WORKBENCH UI · 4 LANGUAGES</div>
+              <div class="kicker kicker-tight" data-i18n="hero.uiKicker">LIVE WORKBENCH UI · 5 LANGUAGES</div>
               <h3 data-i18n="hero.uiTitle">단 38.6 MB 실행파일 하나로 이 모든 오피스·3D 워크플로를 제어합니다</h3>
-              <p data-i18n="hero.uiDesc">상단 언어(KO/EN/ES/RU)와 화이트·블랙 버튼을 누르면 실제 실행 화면 캡처가 즉시 전환됩니다. 초기 화면에서 원클릭 로컬 LLM·API 키·텔레그램 봇까지 한 번에 연결됩니다.</p>
+              <p data-i18n="hero.uiDesc">초기 화면에서 원클릭 로컬 LLM 설치, 멀티 라우터 API 연결, 텔레그램 봇 연동까지 별도 터미널 없이 한 번에 끝냅니다.</p>
               <div class="frame-theme-pills hero-ui-pills">
                 <button type="button" class="pill-mini active" data-hero-mode="light" data-i18n="common.white">화이트</button>
                 <button type="button" class="pill-mini" data-hero-mode="dark" data-i18n="common.black">블랙</button>
@@ -252,6 +255,49 @@
             <div class="kpi-num" data-i18n="kpi.localNum">1클릭 로컬 LLM</div>
             <div class="kpi-label" data-i18n="kpi.ctx">한아름 내 즉시 실행 · 오피스 서류·웹검색·메일 제어</div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGIONAL EDITION SPOTLIGHT (Auto-Adapted Ordering & Highlights per Language Market) -->
+    <section id="regional-spotlight" class="section regional-band">
+      <div class="container">
+        <div class="regional-head">
+          <div class="regional-pills">
+            <span class="regional-badge" data-i18n="region.badge">🇰🇷 한국 실무 맞춤 배치</span>
+            <span class="regional-auto-pill" id="regionAutoPill" data-i18n="region.autoPill">🌐 접속 언어 자동 감지 · 핵심 기능 우선 배치</span>
+          </div>
+          <h2 class="regional-title" data-i18n="region.title">한국 공공·기업·R&amp;D 실무에 가장 중요한 3가지부터 먼저 확인하세요</h2>
+          <p class="regional-sub" data-i18n="region.sub">접속한 국가·언어권에 따라 본 페이지의 섹션 순서와 대표 오피스 화면이 자동으로 최적화됩니다.</p>
+        </div>
+
+        <div class="regional-grid">
+          <a id="regCard1" class="regional-card" href="#office">
+            <div class="regional-card-top">
+              <span class="regional-card-no">01</span>
+              <span class="regional-card-tag" data-i18n="region.c1Tag">한국 핵심 특화</span>
+            </div>
+            <strong data-i18n="region.c1Title">한컴 HWP·HWPX 1픽셀 무손실 편집</strong>
+            <p data-i18n="region.c1Desc">정부과제·사업계획서·논문 양식을 한/글 설치 없이 100% 오프라인으로 열고 수정합니다.</p>
+          </a>
+
+          <a id="regCard2" class="regional-card" href="#ultralight">
+            <div class="regional-card-top">
+              <span class="regional-card-no">02</span>
+              <span class="regional-card-tag" data-i18n="region.c2Tag">38.6 MB · 0.3초</span>
+            </div>
+            <strong data-i18n="region.c2Title">무설치 초경량 · 라즈베리파이까지 구동</strong>
+            <p data-i18n="region.c2Desc">Python·Docker 없이 압축 해제 후 더블클릭 0.3초 실행, 유휴 RAM 약 38MB로 가볍습니다.</p>
+          </a>
+
+          <a id="regCard3" class="regional-card" href="#qwen2b-browser">
+            <div class="regional-card-top">
+              <span class="regional-card-no">03</span>
+              <span class="regional-card-tag" data-i18n="region.c3Tag">로컬 2B + 텔레그램</span>
+            </div>
+            <strong data-i18n="region.c3Title">웹 검색·Gmail 확인·3D 렌더링 일괄 자동화</strong>
+            <p data-i18n="region.c3Desc">로컬 2B 웹검색·텔레그램 원격 제어부터 35+ 무료·저비용 API 연동까지 한 번에 연결합니다.</p>
+          </a>
         </div>
       </div>
     </section>
@@ -650,26 +696,22 @@
       </div>
     </section>
 
-    <!-- 05 · FULL WHITE & BLACK THEME UI GALLERY (LANGUAGE-SYNCED!) -->
+    <!-- 05 · PRODUCT INTERFACE GALLERY -->
     <section id="themes" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <div class="kicker" data-i18n="sec2.kicker">05 · WHITE &amp; BLACK THEME · 4 LANGUAGES</div>
-          <h2 class="section-title" data-i18n="sec2.title">화이트 테마와 블랙 테마 — 모든 핵심 화면 실사 캡처</h2>
+          <div class="kicker" data-i18n="sec2.kicker">05 · PRODUCT INTERFACE</div>
+          <h2 class="section-title" data-i18n="sec2.title">핵심 워크스페이스 실제 실행 화면</h2>
           <p class="section-sub" data-i18n="sec2.sub">
-            상단에서 언어(KO · EN · ES · RU)를 전환하면 아래 모든 화면 캡처가 해당 언어의 실제 화면으로 즉시 바뀝니다. 밝은 사무실용 화이트 테마와 야간 집중용 블랙 테마를 나란히 비교해 보세요.
+            대시보드·오피스 편집기·로컬 AI 모델·보안 관제까지, 설치 직후 바로 사용하는 실제 화면입니다.
           </p>
         </div>
 
         <div class="gallery-toolbar">
           <div class="view-pills" role="group">
-            <button type="button" class="pill-btn active" data-gmode="both" data-i18n="gallery.both">화이트 · 블랙 동시 비교</button>
-            <button type="button" class="pill-btn" data-gmode="light" data-i18n="gallery.light">☀️ 화이트 테마만 보기</button>
-            <button type="button" class="pill-btn" data-gmode="dark" data-i18n="gallery.dark">🌙 블랙 테마만 보기</button>
-          </div>
-          <div class="lang-indicator">
-            <span data-i18n="gallery.currentLangLabel">현재 캡처 언어:</span>
-            <strong id="galleryLangBadge">한국어 (KO)</strong>
+            <button type="button" class="pill-btn active" data-gmode="both" data-i18n="gallery.both">동시 보기</button>
+            <button type="button" class="pill-btn" data-gmode="light" data-i18n="gallery.light">라이트</button>
+            <button type="button" class="pill-btn" data-gmode="dark" data-i18n="gallery.dark">다크</button>
           </div>
         </div>
 
@@ -704,9 +746,9 @@
               <span class="tier-tag">TIER 02</span>
               <span class="tier-pct">45%</span>
             </div>
-            <h3 data-i18n="tier.t2Title">OpenRouter 오픈소스 고속 라우팅</h3>
-            <p class="tier-models">DeepSeek v4.1 Flash · Qwen · Kimi · Llama</p>
-            <p class="tier-desc" data-i18n="tier.t2Desc">최상위 상용 모델 대비 1/5~1/20 단가(Zero-Data-Retention 적용). 대량 문서 변환, 시장 조사, 엑셀·PPT 자동 제작에 최적입니다.</p>
+            <h3 data-i18n="tier.t2Title">멀티 라우터 · 공식 API 자유 연동</h3>
+            <p class="tier-models">OpenRouter · Requesty · Portkey · OrcaRouter · Unify · Martian · Eden AI · AIML API</p>
+            <p class="tier-desc" data-i18n="tier.t2Desc">특정 플랫폼에 종속되지 않습니다. OpenRouter뿐 아니라 Google·ChatGPT·Claude 공식 API와 35+ 글로벌 AI 라우터·게이트웨이를 원클릭 프리셋으로 연결해 비용과 속도를 최적화합니다.</p>
           </article>
 
           <article class="tier-card">
@@ -715,9 +757,182 @@
               <span class="tier-pct">15%</span>
             </div>
             <h3 data-i18n="tier.t3Title">프런티어 모델 · 고난도 설계</h3>
-            <p class="tier-models">Gemini Pro · Claude · GPT Frontier</p>
+            <p class="tier-models">Google Gemini · OpenAI ChatGPT · Anthropic Claude</p>
             <p class="tier-desc" data-i18n="tier.t3Desc">고난도 사업계획서 전략 구성, 복잡한 멀티에이전트 코드·CAD 워크플로 최종 검수에만 선별 투입합니다.</p>
           </article>
+        </div>
+
+        <!-- Multi-Provider & AI Router Freedom Showcase (Zero Vendor Lock-in) -->
+        <div class="router-eco-panel">
+          <div class="router-eco-head">
+            <div>
+              <div class="kicker kicker-tight" data-i18n="routers.kicker">ZERO VENDOR LOCK-IN · 35+ OFFICIAL APIS &amp; MULTI-MODEL ROUTERS</div>
+              <h3 data-i18n="routers.title">OpenRouter만 쓰지 않아도 됩니다 — Google·ChatGPT·Claude부터 8대 글로벌 AI 라우터까지 자유 연결</h3>
+              <p data-i18n="routers.sub">이미 보유한 공식 API 키나 기업용 AI 게이트웨이를 메뉴 탐색 없이 초기 화면에서 1클릭 프리셋으로 연결하거나, 사내 자체 OpenAI 호환 주소를 바로 등록해 사용할 수 있습니다.</p>
+            </div>
+            <span class="badge-mono" data-i18n="routers.badge">BYOK · OPENAI-COMPATIBLE</span>
+          </div>
+
+          <div class="router-direct-strip">
+            <span class="router-strip-label" data-i18n="routers.directLabel">공식 직접 API</span>
+            <span class="router-chip router-chip-strong">Google Gemini</span>
+            <span class="router-chip router-chip-strong">OpenAI · ChatGPT</span>
+            <span class="router-chip router-chip-strong">Anthropic Claude</span>
+            <span class="router-chip">DeepSeek</span>
+            <span class="router-chip">Cerebras</span>
+            <span class="router-chip">Groq</span>
+            <span class="router-chip">xAI Grok</span>
+            <span class="router-chip">Mistral</span>
+            <span class="router-chip">Azure OpenAI</span>
+            <span class="router-chip">Ollama · GGUF (Local)</span>
+          </div>
+
+          <div class="router-grid">
+            <article class="router-card">
+              <div class="router-card-top">
+                <strong>Requesty</strong>
+                <span class="router-tag" data-i18n="routers.r1Tag">300+ 모델 · 지역 라우팅</span>
+              </div>
+              <p data-i18n="routers.r1Desc">300개 이상의 모델을 지원하며 비용 최적화와 데이터 거주지(지역) 기반 라우팅 기능이 강점입니다.</p>
+            </article>
+
+            <article class="router-card">
+              <div class="router-card-top">
+                <strong>Portkey</strong>
+                <span class="router-tag" data-i18n="routers.r2Tag">기업 게이트웨이</span>
+              </div>
+              <p data-i18n="routers.r2Desc">다중 모델 라우팅, 장애 폴백(전환), 캐싱, 예산 관리 및 상세 로그 분석을 제공하는 엔터프라이즈급 게이트웨이입니다.</p>
+            </article>
+
+            <article class="router-card">
+              <div class="router-card-top">
+                <strong>OrcaRouter</strong>
+                <span class="router-tag" data-i18n="routers.r3Tag">마크업 0%</span>
+              </div>
+              <p data-i18n="routers.r3Desc">200개 이상의 모델을 OpenAI 호환 API로 통합 제공하며, 토큰당 추가 마크업(수수료)이 없는 투명한 가격 정책이 특징입니다.</p>
+            </article>
+
+            <article class="router-card">
+              <div class="router-card-top">
+                <strong>Unify</strong>
+                <span class="router-tag" data-i18n="routers.r4Tag">실시간 자동 선택</span>
+              </div>
+              <p data-i18n="routers.r4Desc">프롬프트의 난이도와 성격에 따라 품질·속도·비용이 가장 적절한 모델을 실시간으로 자동 선택해 주는 라우터입니다.</p>
+            </article>
+
+            <article class="router-card">
+              <div class="router-card-top">
+                <strong>Martian</strong>
+                <span class="router-tag" data-i18n="routers.r5Tag">프롬프트 분석 절감</span>
+              </div>
+              <p data-i18n="routers.r5Desc">프롬프트를 사전 분석해 품질 저하 없이 최적의 LLM으로 자동 라우팅하여 토큰 비용을 절감하는 데 특화되어 있습니다.</p>
+            </article>
+
+            <article class="router-card">
+              <div class="router-card-top">
+                <strong>Eden AI</strong>
+                <span class="router-tag" data-i18n="routers.r6Tag">멀티모달 단일 API</span>
+              </div>
+              <p data-i18n="routers.r6Desc">텍스트 생성뿐 아니라 이미지·음성·OCR·번역 등 다양한 AI API를 하나의 엔드포인트로 통합 제공합니다.</p>
+            </article>
+
+            <article class="router-card">
+              <div class="router-card-top">
+                <strong>AIML API</strong>
+                <span class="router-tag" data-i18n="routers.r7Tag">200+ 멀티모달</span>
+              </div>
+              <p data-i18n="routers.r7Desc">200개 이상의 텍스트·이미지·오디오·비디오 모델을 단일 API 키로 호출할 수 있는 통합 플랫폼입니다.</p>
+            </article>
+
+            <article class="router-card">
+              <div class="router-card-top">
+                <strong>OpenRouter &amp; Custom</strong>
+                <span class="router-tag" data-i18n="routers.r8Tag">300+ &amp; 사내 프록시</span>
+              </div>
+              <p data-i18n="routers.r8Desc">OpenRouter, Vercel AI Gateway, LiteLLM, Helicone, Cloudflare AI, Together, Fireworks, SiliconFlow 및 모든 OpenAI 호환 엔드포인트를 지원합니다.</p>
+            </article>
+          </div>
+
+          <!-- Daily Free Tier & KV-Cache Open-Source Inference Clouds -->
+          <div class="router-subblock">
+            <div class="router-subhead">
+              <strong data-i18n="routers.freeTitle">매일 자동 리필 무료 API · 가입 크레딧 연동 (Daily Free Tier)</strong>
+              <span data-i18n="routers.freeSub">결제 없이 시작하거나 일회성 체험을 넘어 매일 무료 토큰이 초기화되는 주요 API를 1클릭으로 연결합니다.</span>
+            </div>
+            <div class="router-grid">
+              <article class="router-card router-card-accent">
+                <div class="router-card-top">
+                  <strong>Google AI Studio</strong>
+                  <span class="router-tag" data-i18n="routers.f1Tag">카드 불필요 · 무료 1위</span>
+                </div>
+                <p data-i18n="routers.f1Desc">분당 최대 25만 토큰(TPM)·하루 최대 1,500회(RPD)·100만 컨텍스트 및 이미지·PDF·오디오 입력 무료 지원 (OpenAI 호환 자동 연동).</p>
+              </article>
+
+              <article class="router-card router-card-accent">
+                <div class="router-card-top">
+                  <strong>Cerebras</strong>
+                  <span class="router-tag" data-i18n="routers.f2Tag">매일 100만 TPD 무료</span>
+                </div>
+                <p data-i18n="routers.f2Desc">오픈소스 모델(GPT-OSS 120B, Qwen, Llama) 하루 100만 토큰 무료 리필 + 가입 시 $5 크레딧과 웨이퍼 초고속 추론 지원.</p>
+              </article>
+
+              <article class="router-card router-card-accent">
+                <div class="router-card-top">
+                  <strong>Groq</strong>
+                  <span class="router-tag" data-i18n="routers.f3Tag">카드 불필요 · 20만 TPD</span>
+                </div>
+                <p data-i18n="routers.f3Desc">신용카드 없이 모델별 하루 20만 토큰·100회 요청 매일 무료. 자체 LPU 칩 초고속 응답과 자동 KV 캐시 50% 할인을 제공합니다.</p>
+              </article>
+
+              <article class="router-card router-card-accent">
+                <div class="router-card-top">
+                  <strong>OpenRouter :free</strong>
+                  <span class="router-tag" data-i18n="routers.f4Tag">일 50~1,000회 무료</span>
+                </div>
+                <p data-i18n="routers.f4Desc">openrouter/free 및 :free 모델 토큰 비용 $0 (미결제 일 50회 / $10 충전 시 일 1,000회). 다양한 최신 모델을 단일 키로 테스트합니다.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="router-subblock">
+            <div class="router-subhead">
+              <strong data-i18n="routers.kvTitle">오픈소스 추론 클라우드 · KV 캐시(Prompt Caching) 최대 97~98% 절감</strong>
+              <span data-i18n="routers.kvSub">한아름이 DeepInfra prompt_cache_key 및 Fireworks 캐시 격리 헤더를 자동 적용해 긴 문맥·반복 에이전트 비용을 극한으로 낮춥니다.</span>
+            </div>
+            <div class="router-grid">
+              <article class="router-card">
+                <div class="router-card-top">
+                  <strong>DeepInfra</strong>
+                  <span class="router-tag" data-i18n="routers.k1Tag">최저가 · KV캐시 97%</span>
+                </div>
+                <p data-i18n="routers.k1Desc">동일 오픈모델 기준 가장 저렴한 기본 단가와 최대 97% 캐시 할인. 한아름이 prompt_cache_key를 자동 전송해 캐시 히트율을 극대화합니다.</p>
+              </article>
+
+              <article class="router-card">
+                <div class="router-card-top">
+                  <strong>Fireworks AI</strong>
+                  <span class="router-tag" data-i18n="routers.k2Tag">KV캐시 98% · Flex 50%</span>
+                </div>
+                <p data-i18n="routers.k2Desc">가입 시 $1 무료 크레딧 + KV 캐시 최대 98% + Flex/Batch 50% 추가 할인. x-prompt-cache-isolation-key 헤더 자동 격리를 지원합니다.</p>
+              </article>
+
+              <article class="router-card">
+                <div class="router-card-top">
+                  <strong>Together AI</strong>
+                  <span class="router-tag" data-i18n="routers.k3Tag">최다 모델 · KV캐시 98%</span>
+                </div>
+                <p data-i18n="routers.k3Desc">가장 방대한 오픈소스 모델 라인업과 빠른 신모델 출시. 자동 KV 캐시 최대 98% 할인 및 배치 50% 할인·가입 크레딧을 지원합니다.</p>
+              </article>
+
+              <article class="router-card">
+                <div class="router-card-top">
+                  <strong>Groq LPU</strong>
+                  <span class="router-tag" data-i18n="routers.k4Tag">초고속 · 캐시 TPM 제외</span>
+                </div>
+                <p data-i18n="routers.k4Desc">실시간 음성·자동완성에 압도적인 자체 LPU 추론 속도. 일괄 50% 캐시 할인과 함께 캐시된 토큰은 분당 한도(TPM)에서 제외됩니다.</p>
+              </article>
+            </div>
+          </div>
         </div>
 
         <div class="charts-grid">
@@ -1042,6 +1257,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=20261231l"></script>
+  <script src="./app.js?v=20270101a"></script>
 </body>
 </html>
