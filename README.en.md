@@ -12,7 +12,7 @@
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
 
 [![Official Showcase Site](https://img.shields.io/badge/🌐_Interactive_Showcase_Website-Light_&_Dark_Themes-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/?lang=en)
-[![Download Latest](https://img.shields.io/badge/📦_Download_v0.9.8-Win_·_macOS_·_Linux_·_RPi-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
+[![Download Latest](https://img.shields.io/badge/📦_Download_v0.9.9-Win_·_macOS_·_Linux_·_RPi-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
 [![Security Architecture](https://img.shields.io/badge/🛡️_8--Layer_Hardened-Ed25519_·_DPAPI_·_SECURITY.md-1D4ED8?style=for-the-badge)](./SECURITY.md)
 
 <br/>
@@ -20,7 +20,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/en/home_dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/en/home_light.webp">
-  <img alt="TIRIPS Hanareum v0.9.8 English Dashboard" src="./docs/screenshots/en/home_light.webp" width="100%">
+  <img alt="TIRIPS Hanareum v0.9.9 English Dashboard" src="./docs/screenshots/en/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ Adaptive English hero dashboard — switches automatically with GitHub Dark/Light mode. Explore the full Light & Dark comparison gallery below.</sub>
@@ -29,7 +29,7 @@
 
 ---
 
-## 📌 What is TIRIPS Hanareum (v0.9.8)?
+## 📌 What is TIRIPS Hanareum (v0.9.9)?
 
 **TIRIPS Hanareum Platform** is an ultra-lightweight, ultra-low-RAM **local AI agent & 4-office engineering workbench** engineered by **TIRIPS Inc.** with a proprietary native architecture.
 
@@ -242,16 +242,16 @@ Beyond documents, Hanareum orchestrates **FreeCAD 1.1 + CalculiX FEM**, **KiCad 
 
 ## 📦 5. 3-Second Multi-OS Installation — Windows · macOS · Linux · Raspberry Pi
 
-👉 **[Download Official v0.9.8 Binaries](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Open Official Showcase Website](https://tirips-han.github.io/hanareum-ai/?lang=en)**
+👉 **[Download Official v0.9.9 Binaries](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Open Official Showcase Website](https://tirips-han.github.io/hanareum-ai/?lang=en)**
 
 | Operating System | Archive File | Quick Start |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.8-Windows-x64.zip` | 1. Extract ZIP<br>2. Double-click `hanareum.exe`<br>3. Open `http://127.0.0.1:1900` |
-| **macOS Universal (M1–M4 & Intel)** | `TIRIPS-Hanareum-v0.9.8-macOS-Universal.tar.gz` | 1. Extract `.tar.gz`<br>2. Double-click `Start_Hanareum_macOS.command`<br>3. Open `http://127.0.0.1:1900` |
-| **Linux (Ubuntu / Debian · x64)** | `TIRIPS-Hanareum-v0.9.8-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.8-Linux-x64.tar.gz`<br>2. Run `./start_hanareum.sh`<br>3. Open `http://127.0.0.1:1900` (auto-detects headless servers) |
-| **🍓 Raspberry Pi / Edge SBC (Linux ARM64)** | `TIRIPS-Hanareum-v0.9.8-Linux-ARM64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.8-Linux-ARM64.tar.gz`<br>2. Run `./start_hanareum.sh --host 0.0.0.0 --port 1900` for Tailscale/LAN<br>3. Runs 24/7 at ~35–40 MB idle RAM on Pi 3/4/5 |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.9-Windows-x64.zip` | 1. Extract ZIP<br>2. Double-click `hanareum.exe`<br>3. Open `http://127.0.0.1:1900` |
+| **macOS Universal (M1–M4 & Intel)** | `TIRIPS-Hanareum-v0.9.9-macOS-Universal.tar.gz` | 1. Extract `.tar.gz`<br>2. Double-click `Start_Hanareum_macOS.command`<br>3. Open `http://127.0.0.1:1900` |
+| **Linux (Ubuntu / Debian · x64)** | `TIRIPS-Hanareum-v0.9.9-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.9-Linux-x64.tar.gz`<br>2. Run `./start_hanareum.sh`<br>3. Open `http://127.0.0.1:1900` (auto-detects headless servers) |
+| **🍓 Raspberry Pi / Edge SBC (Linux ARM64)** | `TIRIPS-Hanareum-v0.9.9-Linux-ARM64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.9-Linux-ARM64.tar.gz`<br>2. Run `./start_hanareum.sh --host 0.0.0.0 --port 1900` for Tailscale/LAN<br>3. Runs 24/7 at ~35–40 MB idle RAM on Pi 3/4/5 |
 
-> 💡 **8-Layer Enterprise Security & Ed25519 Signed Auto-Updater ([`SECURITY.md`](./SECURITY.md))**: Closing your browser tab never interrupts running AI jobs (`⏻ Shut Down Agent Server` exits cleanly). `v0.9.8` enforces AI self-escalation blocking, OS Encrypted Secret Vault (Windows DPAPI / macOS & Linux AES-256-GCM), least-privilege standard-user startup, 6-digit Remote PIN & 1-click Telegram approval, 100% offline HWP/PDF sandboxing, DNS-pinned SSRF defense, and Fail-Closed **SHA-256 + Ed25519** release signature verification.
+> 💡 **8-Layer Enterprise Security & Ed25519 Signed Auto-Updater ([`SECURITY.md`](./SECURITY.md))**: Closing your browser tab never interrupts running AI jobs (`⏻ Shut Down Agent Server` exits cleanly). `v0.9.9` enforces AI self-escalation blocking, OS Encrypted Secret Vault (Windows DPAPI / macOS & Linux AES-256-GCM), least-privilege standard-user startup, 6-digit Remote PIN & 1-click Telegram approval, 100% offline HWP/PDF sandboxing, DNS-pinned SSRF defense, and Fail-Closed **SHA-256 + Ed25519** release signature verification.
 
 ---
 
