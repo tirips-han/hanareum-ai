@@ -11,7 +11,7 @@
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" /></noscript>
   <link rel="preload" as="image" href="./screenshots/blender/render_01_aerial_hero.webp" type="image/webp" fetchpriority="high" />
   <link rel="preload" as="image" href="./screenshots/office/hwp_v098_table_light.webp" type="image/webp" fetchpriority="high" />
-  <link rel="stylesheet" href="./styles.css?v=20270101b" />
+  <link rel="stylesheet" href="./styles.css?v=20270101c" />
 </head>
 <body>
   <!-- Sticky Responsive Editorial Header (Zero Mobile Overflow Guaranteed) -->
@@ -1043,6 +1043,29 @@
           </p>
         </div>
 
+        <!-- One-Line Terminal / PowerShell Installer Box -->
+        <div class="cli-install-card">
+          <div class="cli-head">
+            <div>
+              <strong data-i18n="cli.title">⌨️ PowerShell · 터미널 1줄 명령어로 자동 설치 &amp; 실행</strong>
+              <p data-i18n="cli.sub">브라우저 다운로드·압축 해제 없이 최신 릴리스를 자동 감지하고 SHA-256 무결성 검증 후 즉시 설치합니다.</p>
+            </div>
+            <span class="badge-mono" data-i18n="cli.badge">SHA-256 VERIFIED · ZERO ADMIN</span>
+          </div>
+
+          <div class="cli-tabs" role="tablist">
+            <button type="button" class="cli-tab active" data-cli-tab="win" data-i18n="cli.tabWin">🪟 Windows (PowerShell)</button>
+            <button type="button" class="cli-tab" data-cli-tab="unix" data-i18n="cli.tabUnix">🍎/🐧 macOS · Linux · Raspberry Pi</button>
+          </div>
+
+          <div class="cli-cmd-row">
+            <code id="cliCmdText">irm https://tirips-han.github.io/hanareum-ai/install.ps1 | iex</code>
+            <button type="button" id="copyCliBtn" class="btn btn-sm cli-copy-btn" data-i18n="cli.copy">명령어 복사</button>
+          </div>
+
+          <p class="cli-note" data-i18n="cli.note">관리자 권한·sudo 없이 사용자 폴더에 설치되며 PATH에 hanareum 명령이 자동 등록됩니다. 재실행 시 기존 workspace 파일은 그대로 보존된 채 최신 버전으로 안전하게 업그레이드됩니다.</p>
+        </div>
+
         <div class="dl-grid">
           <article class="dl-card dl-card-featured">
             <div class="dl-top-row">
@@ -1257,6 +1280,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=20270101b"></script>
+  <script src="./app.js?v=20270101c"></script>
 </body>
 </html>

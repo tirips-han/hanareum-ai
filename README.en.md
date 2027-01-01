@@ -244,6 +244,18 @@ Beyond documents, Hanareum orchestrates **FreeCAD 1.1 + CalculiX FEM**, **KiCad 
 
 👉 **[Download Official v0.9.9 Binaries](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Open Official Showcase Website](https://tirips-han.github.io/hanareum-ai/?lang=en)**
 
+### ⌨️ One-Line Terminal / PowerShell Install (SHA-256 Verified · Zero Admin / sudo)
+
+```powershell
+# Windows (PowerShell)
+irm https://tirips-han.github.io/hanareum-ai/install.ps1 | iex
+```
+
+```bash
+# macOS · Linux · Raspberry Pi (Terminal / SSH)
+curl -fsSL https://tirips-han.github.io/hanareum-ai/install.sh | sh
+```
+
 | Operating System | Archive File | Quick Start |
 | :--- | :--- | :--- |
 | **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.9-Windows-x64.zip` | 1. Extract ZIP<br>2. Double-click `hanareum.exe`<br>3. Open `http://127.0.0.1:1900` |

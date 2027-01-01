@@ -159,6 +159,18 @@ Crea presentaciones ejecutivas, hojas de cálculo con fórmulas reales, propuest
 
 👉 **[Descargar Binarios Oficiales v0.9.9](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Abrir Sitio Web Promocional](https://tirips-han.github.io/hanareum-ai/?lang=es)**
 
+### ⌨️ Instalación en 1 Línea (PowerShell / Terminal · SHA-256 Verificado · Sin Admin/sudo)
+
+```powershell
+# Windows (PowerShell)
+irm https://tirips-han.github.io/hanareum-ai/install.ps1 | iex
+```
+
+```bash
+# macOS · Linux · Raspberry Pi (Terminal / SSH)
+curl -fsSL https://tirips-han.github.io/hanareum-ai/install.sh | sh
+```
+
 | Sistema Operativo | Archivo de Descarga | Inicio Rápido |
 | :--- | :--- | :--- |
 | **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.9-Windows-x64.zip` | 1. Descomprimir ZIP<br>2. Doble clic en `hanareum.exe`<br>3. Abrir `http://127.0.0.1:1900` |

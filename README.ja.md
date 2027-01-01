@@ -132,6 +132,18 @@
 
 👉 **[公式 v0.9.9 バイナリをダウンロード](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 日本語公式紹介サイト](https://tirips-han.github.io/hanareum-ai/?lang=ja)**
 
+### ⌨️ PowerShell・ターミナル 1行自動インストール（SHA-256検証済・管理者/sudo不要）
+
+```powershell
+# Windows (PowerShell)
+irm https://tirips-han.github.io/hanareum-ai/install.ps1 | iex
+```
+
+```bash
+# macOS · Linux · Raspberry Pi (Terminal / SSH)
+curl -fsSL https://tirips-han.github.io/hanareum-ai/install.sh | sh
+```
+
 | OS | パッケージファイル | クイックスタート |
 | :--- | :--- | :--- |
 | **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.9-Windows-x64.zip` | 1. ZIP解凍 → 2. `hanareum.exe` をダブルクリック → 3. `http://127.0.0.1:1900` |

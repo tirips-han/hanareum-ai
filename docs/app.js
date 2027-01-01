@@ -154,6 +154,14 @@ const I18N = {
     "region.c3Tag": "로컬 2B + 무료 API",
     "region.c3Title": "2B 웹검색·텔레그램 Gmail & 무료 API 35+ →",
     "region.c3Desc": "로컬 2B로 웹검색·메일을 자동화하고 Google·Cerebras·Groq 무료 리필과 KV캐시 98% 절감 클라우드를 연결합니다.",
+    "cli.title": "⌨️ PowerShell · 터미널 1줄 명령어로 자동 설치 & 실행",
+    "cli.badge": "SHA-256 VERIFIED · ZERO ADMIN",
+    "cli.sub": "브라우저 다운로드·압축 해제 없이 최신 릴리스를 자동 감지하고 SHA-256 무결성 검증 후 즉시 설치합니다.",
+    "cli.tabWin": "🪟 Windows (PowerShell)",
+    "cli.tabUnix": "🍎/🐧 macOS · Linux · Raspberry Pi",
+    "cli.copy": "명령어 복사",
+    "cli.copied": "✓ 복사 완료!",
+    "cli.note": "관리자 권한·sudo 없이 사용자 폴더에 설치되며 PATH에 hanareum 명령이 자동 등록됩니다. 재실행 시 기존 workspace 파일은 보존된 채 최신 버전으로 안전하게 업그레이드됩니다.",
     "sec3.c1Cap": "▲ 기존 수작업·웹 챗봇 복붙 대비 로컬 에이전트 직접 위임 소요시간 비교 (-88% ~ -93%)",
     "sec3.c2Cap": "▲ 3계층 모델 라우팅별 100만 토큰당 참고 단가 구조 (월간 토큰 비용 80~90% 절감)",
     "proof.kicker": "VERIFIED LIVE BENCHMARK · DEEPSEEK V4.1 FLASH",
@@ -550,6 +558,14 @@ const I18N = {
     "region.c3Tag": "Autonomous MCP",
     "region.c3Title": "2B Local Browser/Gmail Agent & Blender 3D MCP →",
     "region.c3Desc": "Run Chrome/Firefox web tasks via Telegram, edit Excel/PPT/Word deterministically, and automate Blender/FreeCAD/KiCad.",
+    "cli.title": "⌨️ One-Line Install via PowerShell or Terminal",
+    "cli.badge": "SHA-256 VERIFIED · ZERO ADMIN",
+    "cli.sub": "Skip manual downloads — automatically resolves the latest release, verifies SHA-256 integrity, and installs in seconds.",
+    "cli.tabWin": "🪟 Windows (PowerShell)",
+    "cli.tabUnix": "🍎/🐧 macOS · Linux · Raspberry Pi",
+    "cli.copy": "Copy Command",
+    "cli.copied": "✓ Copied!",
+    "cli.note": "Installs to your user directory with zero admin/sudo required and adds `hanareum` to your PATH. Re-running safely upgrades while preserving existing workspace files.",
     "sec3.c1Cap": "▲ Average task duration: Manual / Web Chat Copy-Paste vs Local AI Agent Delegation (-88% to -93%)",
     "sec3.c2Cap": "▲ Reference blended cost per 1M tokens across the 3-tier routing stack (80–90% monthly savings)",
     "proof.kicker": "VERIFIED LIVE BENCHMARK · DEEPSEEK V4.1 FLASH",
@@ -946,6 +962,14 @@ const I18N = {
     "region.c3Tag": "完全日本語UI・製造3D",
     "region.c3Title": "日本語 白/黒テーマ実画面 & 製造業3D・無料API →",
     "region.c3Desc": "ネイティブ日本語画面16枚、Blender/FreeCAD/KiCad連携、Google/Cerebras毎日無料枠・KVキャッシュ98%節減に対応。",
+    "cli.title": "⌨️ PowerShell・ターミナル1行コマンドで自動インストール",
+    "cli.badge": "SHA-256 検証済 · 管理者権限不要",
+    "cli.sub": "手動ダウンロード不要。最新リリースを自動判定し、SHA-256整合性検証のうえで即座にインストールします。",
+    "cli.tabWin": "🪟 Windows (PowerShell)",
+    "cli.tabUnix": "🍎/🐧 macOS · Linux · Raspberry Pi",
+    "cli.copy": "コマンドをコピー",
+    "cli.copied": "✓ コピー完了！",
+    "cli.note": "管理者権限やsudo不要でユーザー領域へ導入され、PATHに hanareum コマンドを自動登録します。再実行時は既存の workspace データを保持したまま最新版へ安全に更新されます。",
     "sec3.c1Cap": "▲ 手作業・Webチャット転記 vs ローカルAIエージェント直接委任の所要時間比較（-88%〜-93%）",
     "sec3.c2Cap": "▲ 3階層モデルルーティング別の100万トークン参考単価構造（月間コスト80〜90%削減）",
     "proof.kicker": "VERIFIED LIVE BENCHMARK · DEEPSEEK V4.1 FLASH",
@@ -1342,6 +1366,14 @@ const I18N = {
     "region.c3Tag": "Solo 39,4 MB",
     "region.c3Title": "Fluido en Laptops de 4–8 GB RAM y Raspberry Pi →",
     "region.c3Desc": "Sin instalar Python ni Docker: descomprime y abre en 0,3 s para editar PPT, Excel y Word sin licencias caras.",
+    "cli.title": "⌨️ Instalación en 1 Línea desde PowerShell o Terminal",
+    "cli.badge": "SHA-256 VERIFICADO · SIN ADMIN",
+    "cli.sub": "Sin descargas manuales: detecta la última versión, valida el hash SHA-256 e instala automáticamente en segundos.",
+    "cli.tabWin": "🪟 Windows (PowerShell)",
+    "cli.tabUnix": "🍎/🐧 macOS · Linux · Raspberry Pi",
+    "cli.copy": "Copiar Comando",
+    "cli.copied": "✓ ¡Copiado!",
+    "cli.note": "Se instala en tu carpeta de usuario sin permisos de administrador ni sudo y registra `hanareum` en PATH. Al volver a ejecutarlo actualiza sin borrar tus archivos de workspace.",
     "sec3.c1Cap": "▲ Comparativa de tiempo por tarea: Manual vs Agente Local (-88% a -93%)",
     "sec3.c2Cap": "▲ Estructura de costo por 1M de tokens en 3 niveles (80–90% de ahorro)",
     "proof.kicker": "PRUEBA REAL MEDIDA · DEEPSEEK V4.1 FLASH",
@@ -1738,6 +1770,14 @@ const I18N = {
     "region.c3Tag": "CAD · 3D · Linux",
     "region.c3Title": "Blender 3D, FreeCAD, KiCad и Портативный 39,4 МБ →",
     "region.c3Desc": "Запуск за 0,3 сек на Windows, Linux и Raspberry Pi (~38 МБ ОЗУ) плюс точная автоматизация Excel, Word и PowerPoint.",
+    "cli.title": "⌨️ Установка одной командой в PowerShell или Терминале",
+    "cli.badge": "ПРОВЕРКА SHA-256 · БЕЗ SUDO",
+    "cli.sub": "Автоматически определяет последний релиз, проверяет контрольную сумму SHA-256 и устанавливает за секунды.",
+    "cli.tabWin": "🪟 Windows (PowerShell)",
+    "cli.tabUnix": "🍎/🐧 macOS · Linux · Raspberry Pi",
+    "cli.copy": "Скопировать",
+    "cli.copied": "✓ Скопировано!",
+    "cli.note": "Устанавливается в пользовательскую папку без прав администратора/sudo и добавляет `hanareum` в PATH. Повторный запуск безопасно обновляет бинарник, сохраняя ваш workspace.",
     "sec3.c1Cap": "▲ Сравнение времени выполнения задач: вручную против локального агента (-88% до -93%)",
     "sec3.c2Cap": "▲ Сравнение стоимости 1 млн токенов по 3 уровням (экономия 80–90%)",
     "proof.kicker": "ПОДТВЕРЖДЁННЫЙ ЗАМЕР · DEEPSEEK V4.1 FLASH",
@@ -2975,6 +3015,48 @@ if (copyInquiryBtn) {
   });
 }
 
+const CLI_COMMANDS = {
+  win: "irm https://tirips-han.github.io/hanareum-ai/install.ps1 | iex",
+  unix: "curl -fsSL https://tirips-han.github.io/hanareum-ai/install.sh | sh"
+};
+
+function setCliTab(tab) {
+  const key = tab === "unix" ? "unix" : "win";
+  state.cliTab = key;
+  const codeEl = document.getElementById("cliCmdText");
+  if (codeEl) codeEl.textContent = CLI_COMMANDS[key];
+  document.querySelectorAll("[data-cli-tab]").forEach((b) => {
+    b.classList.toggle("active", b.getAttribute("data-cli-tab") === key);
+  });
+}
+
+document.querySelectorAll("[data-cli-tab]").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    setCliTab(btn.getAttribute("data-cli-tab"));
+  });
+});
+
+const copyCliBtn = document.getElementById("copyCliBtn");
+if (copyCliBtn) {
+  copyCliBtn.addEventListener("click", async () => {
+    const cmd = CLI_COMMANDS[state.cliTab || "win"];
+    try {
+      await navigator.clipboard.writeText(cmd);
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = cmd;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+    }
+    copyCliBtn.textContent = t("cli.copied");
+    window.setTimeout(() => {
+      copyCliBtn.textContent = t("cli.copy");
+    }, 1800);
+  });
+}
+
 // Init: Auto-detect browser language (or honor ?lang= / saved manual preference) + regional section ordering
 (function init() {
   const params = new URLSearchParams(window.location.search);
@@ -2983,6 +3065,10 @@ if (copyInquiryBtn) {
   document.querySelectorAll(".lang-btn").forEach((b) => {
     b.classList.toggle("active", b.getAttribute("data-lang") === state.lang);
   });
+
+  // Auto-select PowerShell vs macOS/Linux/Raspberry Pi 1-line installer tab from visitor OS
+  const ua = (navigator.userAgent || "").toLowerCase();
+  setCliTab(ua.includes("mac") || ua.includes("linux") || ua.includes("x11") ? "unix" : "win");
 
   const qTheme = params.get("theme");
   if (qTheme === "dark" || qTheme === "light") {

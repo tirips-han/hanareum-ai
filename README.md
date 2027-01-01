@@ -245,6 +245,18 @@
 
 👉 **[공식 최신 v0.9.9 실행파일 다운로드](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 공식 홍보 사이트 열기](https://tirips-han.github.io/hanareum-ai/)**
 
+### ⌨️ 터미널 · PowerShell 1줄 자동 설치 (SHA-256 무결성 검증 · 관리자/sudo 불필요)
+
+```powershell
+# Windows (PowerShell)
+irm https://tirips-han.github.io/hanareum-ai/install.ps1 | iex
+```
+
+```bash
+# macOS · Linux · Raspberry Pi (Terminal / SSH)
+curl -fsSL https://tirips-han.github.io/hanareum-ai/install.sh | sh
+```
+
 | 운영체제 (OS) | 다운로드 파일명 | 실행 및 접속 방법 |
 | :--- | :--- | :--- |
 | **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.9-Windows-x64.zip` | 1. 3초 압축 해제<br>2. `hanareum.exe` 더블클릭 (0.3초 기동)<br>3. `http://127.0.0.1:1900` 자동 열기 |

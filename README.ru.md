@@ -159,6 +159,18 @@
 
 👉 **[Скачать официальные бинарники v0.9.9](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Открыть официальный промо-сайт](https://tirips-han.github.io/hanareum-ai/?lang=ru)**
 
+### ⌨️ Установка одной командой (PowerShell / Терминал · Проверка SHA-256 · Без sudo)
+
+```powershell
+# Windows (PowerShell)
+irm https://tirips-han.github.io/hanareum-ai/install.ps1 | iex
+```
+
+```bash
+# macOS · Linux · Raspberry Pi (Terminal / SSH)
+curl -fsSL https://tirips-han.github.io/hanareum-ai/install.sh | sh
+```
+
 | Операционная система | Архив для скачивания | Запуск и подключение |
 | :--- | :--- | :--- |
 | **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.9-Windows-x64.zip` | 1. Распакуйте ZIP<br>2. Запустите `hanareum.exe`<br>3. Откройте `http://127.0.0.1:1900` |
