@@ -1,7 +1,7 @@
 ﻿# TIRIPS Hanareum — Official Windows 1-Line Installer (PowerShell 5.1 & 7+)
 # Usage: irm https://tirips-han.github.io/hanareum-ai/install.ps1 | iex
 # Optional env vars:
-#   $env:HANAREUM_VERSION     = "v0.9.9"          # Pin specific tag (default: latest)
+#   $env:HANAREUM_VERSION     = "v0.9.10"         # Pin specific tag (default: latest)
 #   $env:HANAREUM_INSTALL_DIR = "C:\path\to\dir"  # Custom install dir (default: %LOCALAPPDATA%\TIRIPS-Hanareum)
 #   $env:HANAREUM_NO_PATH     = "1"               # Skip adding to User PATH
 #   $env:HANAREUM_NO_LAUNCH   = "1"               # Install only without launching

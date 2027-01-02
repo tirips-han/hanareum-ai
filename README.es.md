@@ -12,14 +12,14 @@
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
 
 [![Sitio Web Oficial](https://img.shields.io/badge/🌐_Sitio_Web_Promocional-Temas_Claro_y_Oscuro-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/?lang=es)
-[![Descargar v0.9.9](https://img.shields.io/badge/📦_Descargar_v0.9.9-Win_·_macOS_·_Linux_·_RPi-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
+[![Descargar v0.9.10](https://img.shields.io/badge/📦_Descargar_v0.9.10-Win_·_macOS_·_Linux_·_RPi-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
 
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/es/home_dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/es/home_light.webp">
-  <img alt="Panel principal en Español de TIRIPS Hanareum v0.9.9" src="./docs/screenshots/es/home_light.webp" width="100%">
+  <img alt="Panel principal en Español de TIRIPS Hanareum v0.9.10" src="./docs/screenshots/es/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ Panel de control en Español: se adapta automáticamente al modo oscuro o claro de GitHub. Explora abajo todas las capturas en tema Claro y Oscuro.</sub>
@@ -28,7 +28,7 @@
 
 ---
 
-## 📌 ¿Qué es TIRIPS Hanareum (v0.9.9)?
+## 📌 ¿Qué es TIRIPS Hanareum (v0.9.10)?
 
 **TIRIPS Hanareum Platform** es una estación de trabajo ultraligera y de bajísimo consumo de RAM de **agentes de IA locales** desarrollada con arquitectura nativa propia por **TIRIPS Inc.**
 
@@ -157,7 +157,7 @@ Crea presentaciones ejecutivas, hojas de cálculo con fórmulas reales, propuest
 
 ## 📦 4. Instalación Multi-SO en 3 Segundos — Windows · macOS · Linux · Raspberry Pi
 
-👉 **[Descargar Binarios Oficiales v0.9.9](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Abrir Sitio Web Promocional](https://tirips-han.github.io/hanareum-ai/?lang=es)**
+👉 **[Descargar Binarios Oficiales v0.9.10](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Abrir Sitio Web Promocional](https://tirips-han.github.io/hanareum-ai/?lang=es)**
 
 ### ⌨️ Instalación en 1 Línea (PowerShell / Terminal · SHA-256 Verificado · Sin Admin/sudo)
 
@@ -173,10 +173,10 @@ curl -fsSL https://tirips-han.github.io/hanareum-ai/install.sh | sh
 
 | Sistema Operativo | Archivo de Descarga | Inicio Rápido |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.9-Windows-x64.zip` | 1. Descomprimir ZIP<br>2. Doble clic en `hanareum.exe`<br>3. Abrir `http://127.0.0.1:1900` |
-| **macOS Universal (M1–M4 e Intel)** | `TIRIPS-Hanareum-v0.9.9-macOS-Universal.tar.gz` | 1. Descomprimir `.tar.gz`<br>2. Doble clic en `Start_Hanareum_macOS.command`<br>3. Abrir `http://127.0.0.1:1900` |
-| **Linux (Ubuntu / Debian · x64)** | `TIRIPS-Hanareum-v0.9.9-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.9-Linux-x64.tar.gz`<br>2. Ejecutar `./start_hanareum.sh`<br>3. Abrir `http://127.0.0.1:1900` |
-| **🍓 Raspberry Pi / Edge SBC (Linux ARM64)** | `TIRIPS-Hanareum-v0.9.9-Linux-ARM64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.9-Linux-ARM64.tar.gz`<br>2. `./start_hanareum.sh --host 0.0.0.0 --port 1900`<br>3. ~35–40 MB RAM en reposo · Servidor 24/7 en Pi 3/4/5 |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.10-Windows-x64.zip` | 1. Descomprimir ZIP<br>2. Doble clic en `hanareum.exe`<br>3. Abrir `http://127.0.0.1:1900` |
+| **macOS Universal (M1–M4 e Intel)** | `TIRIPS-Hanareum-v0.9.10-macOS-Universal.tar.gz` | 1. Descomprimir `.tar.gz`<br>2. Doble clic en `Start_Hanareum_macOS.command`<br>3. Abrir `http://127.0.0.1:1900` |
+| **Linux (Ubuntu / Debian · x64)** | `TIRIPS-Hanareum-v0.9.10-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.10-Linux-x64.tar.gz`<br>2. Ejecutar `./start_hanareum.sh`<br>3. Abrir `http://127.0.0.1:1900` |
+| **🍓 Raspberry Pi / Edge SBC (Linux ARM64)** | `TIRIPS-Hanareum-v0.9.10-Linux-ARM64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.10-Linux-ARM64.tar.gz`<br>2. `./start_hanareum.sh --host 0.0.0.0 --port 1900`<br>3. ~35–40 MB RAM en reposo · Servidor 24/7 en Pi 3/4/5 |
 
 - **Implementación a Medida e Infraestructura Sistemática de LLM Local**:
   - Construimos sistemas a medida para profesionales y empresas (plantillas corporativas, MCP dedicado, nodos Raspberry Pi y despliegue sistemático de LLM local on-premise con GPU).

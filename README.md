@@ -12,7 +12,7 @@
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
 
 [![공식 홍보 사이트](https://img.shields.io/badge/🌐_공식_홍보_웹사이트_바로가기-화이트·블랙_테마_체험-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/)
-[![최신 릴리즈 다운로드](https://img.shields.io/badge/📦_v0.9.9_실행파일_다운로드-Win_·_macOS_·_Linux_·_RPi-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
+[![최신 릴리즈 다운로드](https://img.shields.io/badge/📦_v0.9.10_실행파일_다운로드-Win_·_macOS_·_Linux_·_RPi-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
 [![보안 아키텍처](https://img.shields.io/badge/🛡️_8계층_보안_검증-Ed25519_·_DPAPI_·_SECURITY.md-1D4ED8?style=for-the-badge)](./SECURITY.md)
 
 <br/>
@@ -20,7 +20,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/ko/home_dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/ko/home_light.webp">
-  <img alt="TIRIPS 한아름 v0.9.9 한국어 메인 대시보드" src="./docs/screenshots/ko/home_light.webp" width="100%">
+  <img alt="TIRIPS 한아름 v0.9.10 한국어 메인 대시보드" src="./docs/screenshots/ko/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ GitHub 화면 테마(다크/라이트)에 맞춰 한국어 메인 대시보드가 자동 전환됩니다. 아래에서 화이트·블랙 전체 화면을 모두 비교해 보세요.</sub>
@@ -29,7 +29,7 @@
 
 ---
 
-## 📌 한눈에 보는 TIRIPS 한아름 (v0.9.9)
+## 📌 한눈에 보는 TIRIPS 한아름 (v0.9.10)
 
 **TIRIPS Hanareum Platform(한아름)**은 주식회사 티립스(TIRIPS Inc.)가 자체 고성능 네이티브 아키텍처로 개발한 **초경량·초저메모리 올인원 로컬 AI 에이전트 · 4대 오피스 스튜디오 · 공학(CAD/PCB/FEM/Blender 3D) · 기업 보안 자동화 플랫폼**입니다.
 
@@ -243,7 +243,7 @@
 
 ## 📦 5. 전 운영체제 초경량 3초 설치 — Windows · macOS · Linux · Raspberry Pi
 
-👉 **[공식 최신 v0.9.9 실행파일 다운로드](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 공식 홍보 사이트 열기](https://tirips-han.github.io/hanareum-ai/)**
+👉 **[공식 최신 v0.9.10 실행파일 다운로드](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 공식 홍보 사이트 열기](https://tirips-han.github.io/hanareum-ai/)**
 
 ### ⌨️ 터미널 · PowerShell 1줄 자동 설치 (SHA-256 무결성 검증 · 관리자/sudo 불필요)
 
@@ -259,14 +259,14 @@ curl -fsSL https://tirips-han.github.io/hanareum-ai/install.sh | sh
 
 | 운영체제 (OS) | 다운로드 파일명 | 실행 및 접속 방법 |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.9-Windows-x64.zip` | 1. 3초 압축 해제<br>2. `hanareum.exe` 더블클릭 (0.3초 기동)<br>3. `http://127.0.0.1:1900` 자동 열기 |
-| **macOS Universal (M1–M4 · Intel)** | `TIRIPS-Hanareum-v0.9.9-macOS-Universal.tar.gz` | 1. 압축 해제<br>2. `Start_Hanareum_macOS.command` 더블클릭 (또는 `./hanareum`)<br>3. `http://127.0.0.1:1900` 열기 |
-| **Linux (Ubuntu / Debian · x64)** | `TIRIPS-Hanareum-v0.9.9-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.9-Linux-x64.tar.gz`<br>2. `./start_hanareum.sh` 실행<br>3. `http://127.0.0.1:1900` 열기 (헤드리스 서버 자동 감지) |
-| **🍓 Raspberry Pi / Edge SBC (Linux ARM64)** | `TIRIPS-Hanareum-v0.9.9-Linux-ARM64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.9-Linux-ARM64.tar.gz`<br>2. `./start_hanareum.sh --host 0.0.0.0 --port 1900` (Tailscale/LAN 원격)<br>3. 유휴 RAM ~35~40 MB로 24시간 저전력 상시 AI·텔레그램 허브 운용 |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.10-Windows-x64.zip` | 1. 3초 압축 해제<br>2. `hanareum.exe` 더블클릭 (0.3초 기동)<br>3. `http://127.0.0.1:1900` 자동 열기 |
+| **macOS Universal (M1–M4 · Intel)** | `TIRIPS-Hanareum-v0.9.10-macOS-Universal.tar.gz` | 1. 압축 해제<br>2. `Start_Hanareum_macOS.command` 더블클릭 (또는 `./hanareum`)<br>3. `http://127.0.0.1:1900` 열기 |
+| **Linux (Ubuntu / Debian · x64)** | `TIRIPS-Hanareum-v0.9.10-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.10-Linux-x64.tar.gz`<br>2. `./start_hanareum.sh` 실행<br>3. `http://127.0.0.1:1900` 열기 (헤드리스 서버 자동 감지) |
+| **🍓 Raspberry Pi / Edge SBC (Linux ARM64)** | `TIRIPS-Hanareum-v0.9.10-Linux-ARM64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.10-Linux-ARM64.tar.gz`<br>2. `./start_hanareum.sh --host 0.0.0.0 --port 1900` (Tailscale/LAN 원격)<br>3. 유휴 RAM ~35~40 MB로 24시간 저전력 상시 AI·텔레그램 허브 운용 |
 
 > 💡 **무손실 자동 업데이트 & 8계층 엔터프라이즈 보안 아키텍처 ([`SECURITY.md`](./SECURITY.md))**:
 > - 브라우저 탭을 실수로 닫아도 진행 중인 AI 작업은 멈추지 않습니다. 완전 종료는 좌측 하단 **`⏻ 에이전트 서버 종료`**를 눌러주세요.
-> - **v0.9.9 보안·오프라인 강화**: ① AI 자가 권한 상승 원천 차단 & 34종 난독화 쉘 승인 게이트, ② OS 암호화 금고(Windows DPAPI · macOS/Linux/Raspberry Pi AES-256-GCM), ③ 최소 권한 표준 사용자 실행 & 원격 6자리 PIN / 텔레그램 1클릭 승인, ④ 100% 오프라인 내장 한/글·PDF 엔진 & Nonce-CSP 샌드박스 & DNS 피닝 SSRF 방어, ⑤ **SHA-256 + Ed25519 전자서명 Fail-Closed 자동 업데이트**를 기본 탑재했습니다.
+> - **v0.9.10 최신 업그레이드 & 보안·오프라인 강화**: ① 공식 기상청(KMA)·유럽기상청(ECMWF)·노르웨이 기상청(MET.no)·공식 뉴스 RSS·환율/시세 무키(Zero-Key) 직접 API & 사용자 지정 링크 고정 피드, ② 원격 접속 사용자 지정 비밀번호 + 최대 180일 자동 로그인 유지(Tailscale/LAN 재방문 패스), ③ 화이트라벨 에이전트 페르소나 & 화면 내 `새창 KV 자동정리 ON/OFF` 토글(대화 중 문맥 연속 유지), ④ AI 자가 권한 상승 차단 · OS 암호화 금고(DPAPI / AES-256-GCM) · 100% 오프라인 한/글·PDF 엔진 · **SHA-256 + Ed25519 전자서명 Fail-Closed 자동 업데이트**를 기본 탑재했습니다.
 
 ---
 

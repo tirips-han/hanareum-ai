@@ -12,14 +12,14 @@
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-111111?style=for-the-badge)](./README.ru.md)
 
 [![Официальный сайт](https://img.shields.io/badge/🌐_Официальный_промо--сайт-Светлая_и_Тёмная_темы-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/?lang=ru)
-[![Скачать v0.9.9](https://img.shields.io/badge/📦_Скачать_v0.9.9-Win_·_macOS_·_Linux_·_RPi-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
+[![Скачать v0.9.10](https://img.shields.io/badge/📦_Скачать_v0.9.10-Win_·_macOS_·_Linux_·_RPi-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
 
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/ru/home_dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/ru/home_light.webp">
-  <img alt="Главная панель TIRIPS Hanareum v0.9.9 на русском языке" src="./docs/screenshots/ru/home_light.webp" width="100%">
+  <img alt="Главная панель TIRIPS Hanareum v0.9.10 на русском языке" src="./docs/screenshots/ru/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ Русскоязычный интерфейс автоматически подстраивается под светлую или тёмную тему GitHub. Ниже — полная галерея обеих тем.</sub>
@@ -28,7 +28,7 @@
 
 ---
 
-## 📌 Что такое TIRIPS Hanareum (v0.9.9)?
+## 📌 Что такое TIRIPS Hanareum (v0.9.10)?
 
 **TIRIPS Hanareum Platform** — сверхлёгкий **локальный ИИ-агент и офисно-инженерная студия** с минимальным потреблением ОЗУ, разработанная компанией **TIRIPS Inc.** на базе собственной нативной архитектуры.
 
@@ -157,7 +157,7 @@
 
 ## 📦 4. Установка за 3 секунды — Windows · macOS · Linux · Raspberry Pi
 
-👉 **[Скачать официальные бинарники v0.9.9](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Открыть официальный промо-сайт](https://tirips-han.github.io/hanareum-ai/?lang=ru)**
+👉 **[Скачать официальные бинарники v0.9.10](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 Открыть официальный промо-сайт](https://tirips-han.github.io/hanareum-ai/?lang=ru)**
 
 ### ⌨️ Установка одной командой (PowerShell / Терминал · Проверка SHA-256 · Без sudo)
 
@@ -173,10 +173,10 @@ curl -fsSL https://tirips-han.github.io/hanareum-ai/install.sh | sh
 
 | Операционная система | Архив для скачивания | Запуск и подключение |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.9-Windows-x64.zip` | 1. Распакуйте ZIP<br>2. Запустите `hanareum.exe`<br>3. Откройте `http://127.0.0.1:1900` |
-| **macOS Universal (M1–M4 и Intel)** | `TIRIPS-Hanareum-v0.9.9-macOS-Universal.tar.gz` | 1. Распакуйте архив<br>2. Запустите `Start_Hanareum_macOS.command`<br>3. Откройте `http://127.0.0.1:1900` |
-| **Linux (Ubuntu / Debian · x64)** | `TIRIPS-Hanareum-v0.9.9-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.9-Linux-x64.tar.gz`<br>2. Выполните `./start_hanareum.sh`<br>3. Откройте `http://127.0.0.1:1900` |
-| **🍓 Raspberry Pi / Edge SBC (Linux ARM64)** | `TIRIPS-Hanareum-v0.9.9-Linux-ARM64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.9-Linux-ARM64.tar.gz`<br>2. `./start_hanareum.sh --host 0.0.0.0 --port 1900`<br>3. ~35–40 МБ ОЗУ в простое · Круглосуточный узел Pi 3/4/5 |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.10-Windows-x64.zip` | 1. Распакуйте ZIP<br>2. Запустите `hanareum.exe`<br>3. Откройте `http://127.0.0.1:1900` |
+| **macOS Universal (M1–M4 и Intel)** | `TIRIPS-Hanareum-v0.9.10-macOS-Universal.tar.gz` | 1. Распакуйте архив<br>2. Запустите `Start_Hanareum_macOS.command`<br>3. Откройте `http://127.0.0.1:1900` |
+| **Linux (Ubuntu / Debian · x64)** | `TIRIPS-Hanareum-v0.9.10-Linux-x64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.10-Linux-x64.tar.gz`<br>2. Выполните `./start_hanareum.sh`<br>3. Откройте `http://127.0.0.1:1900` |
+| **🍓 Raspberry Pi / Edge SBC (Linux ARM64)** | `TIRIPS-Hanareum-v0.9.10-Linux-ARM64.tar.gz` | 1. `tar -xzf TIRIPS-Hanareum-v0.9.10-Linux-ARM64.tar.gz`<br>2. `./start_hanareum.sh --host 0.0.0.0 --port 1900`<br>3. ~35–40 МБ ОЗУ в простое · Круглосуточный узел Pi 3/4/5 |
 
 - **Индивидуальная настройка и системное построение локальных LLM для бизнеса**:
   - Принимаем отдельные заявки на адаптацию под шаблоны и процессы специалистов/компаний, развёртывание узлов Raspberry Pi и системное построение локальных LLM на корпоративных GPU-серверах (vLLM/SGLang/Ollama).

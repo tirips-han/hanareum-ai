@@ -12,7 +12,7 @@
 [![Русский](https://img.shields.io/badge/🇷🇺_Русский-README.ru.md-44546A?style=for-the-badge)](./README.ru.md)
 
 [![公式プロモサイト](https://img.shields.io/badge/🌐_公式紹介サイト-日本語対応-0F623C?style=for-the-badge)](https://tirips-han.github.io/hanareum-ai/?lang=ja)
-[![最新版ダウンロード](https://img.shields.io/badge/📦_v0.9.9_ダウンロード-Win_·_macOS_·_Linux_·_RPi-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
+[![最新版ダウンロード](https://img.shields.io/badge/📦_v0.9.10_ダウンロード-Win_·_macOS_·_Linux_·_RPi-111111?style=for-the-badge)](https://github.com/tirips-han/hanareum-ai/releases/latest)
 [![セキュリティ設計](https://img.shields.io/badge/🛡️_8層セキュリティ-Ed25519_·_DPAPI_·_SECURITY.md-1D4ED8?style=for-the-badge)](./SECURITY.md)
 
 <br/>
@@ -20,7 +20,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./docs/screenshots/ja/home_dark.webp">
   <source media="(prefers-color-scheme: light)" srcset="./docs/screenshots/ja/home_light.webp">
-  <img alt="TIRIPS Hanareum v0.9.9 日本語ダッシュボード" src="./docs/screenshots/ja/home_light.webp" width="100%">
+  <img alt="TIRIPS Hanareum v0.9.10 日本語ダッシュボード" src="./docs/screenshots/ja/home_light.webp" width="100%">
 </picture>
 
 <sub>▲ 日本語ネイティブUI（GitHubライト/ダーク自動切替対応 · 5言語 KO・EN・JA・ES・RU 即時切替）</sub>
@@ -29,7 +29,7 @@
 
 ---
 
-## 📌 TIRIPS ハナルム (v0.9.9) とは？
+## 📌 TIRIPS ハナルム (v0.9.10) とは？
 
 **TIRIPS Hanareum Platform** は、株式会社TIRIPS が独自ネイティブ構造で開発した超軽量・超省メモリの**ローカルAIエージェント & 4大オフィス・エンジニアリングワークベンチ**です。
 
@@ -130,7 +130,7 @@
 
 ## 📦 マルチOS 3秒インストール
 
-👉 **[公式 v0.9.9 バイナリをダウンロード](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 日本語公式紹介サイト](https://tirips-han.github.io/hanareum-ai/?lang=ja)**
+👉 **[公式 v0.9.10 バイナリをダウンロード](https://github.com/tirips-han/hanareum-ai/releases/latest)** · **[🌐 日本語公式紹介サイト](https://tirips-han.github.io/hanareum-ai/?lang=ja)**
 
 ### ⌨️ PowerShell・ターミナル 1行自動インストール（SHA-256検証済・管理者/sudo不要）
 
@@ -146,10 +146,10 @@ curl -fsSL https://tirips-han.github.io/hanareum-ai/install.sh | sh
 
 | OS | パッケージファイル | クイックスタート |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.9-Windows-x64.zip` | 1. ZIP解凍 → 2. `hanareum.exe` をダブルクリック → 3. `http://127.0.0.1:1900` |
-| **macOS Universal (M1–M4 / Intel)** | `TIRIPS-Hanareum-v0.9.9-macOS-Universal.tar.gz` | 1. 解凍 → 2. `Start_Hanareum_macOS.command` をダブルクリック |
-| **Linux (Ubuntu / Debian · x64)** | `TIRIPS-Hanareum-v0.9.9-Linux-x64.tar.gz` | 1. `tar -xzf ...` → 2. `./start_hanareum.sh` |
-| **🍓 Raspberry Pi (Linux ARM64)** | `TIRIPS-Hanareum-v0.9.9-Linux-ARM64.tar.gz` | 1. `tar -xzf ...` → 2. `./start_hanareum.sh --host 0.0.0.0 --port 1900` |
+| **Windows 10 / 11 (x64)** | `TIRIPS-Hanareum-v0.9.10-Windows-x64.zip` | 1. ZIP解凍 → 2. `hanareum.exe` をダブルクリック → 3. `http://127.0.0.1:1900` |
+| **macOS Universal (M1–M4 / Intel)** | `TIRIPS-Hanareum-v0.9.10-macOS-Universal.tar.gz` | 1. 解凍 → 2. `Start_Hanareum_macOS.command` をダブルクリック |
+| **Linux (Ubuntu / Debian · x64)** | `TIRIPS-Hanareum-v0.9.10-Linux-x64.tar.gz` | 1. `tar -xzf ...` → 2. `./start_hanareum.sh` |
+| **🍓 Raspberry Pi (Linux ARM64)** | `TIRIPS-Hanareum-v0.9.10-Linux-ARM64.tar.gz` | 1. `tar -xzf ...` → 2. `./start_hanareum.sh --host 0.0.0.0 --port 1900` |
 
 ---
 

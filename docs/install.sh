@@ -2,7 +2,7 @@
 # TIRIPS Hanareum — Official macOS / Linux / Raspberry Pi 1-Line Installer
 # Usage: curl -fsSL https://tirips-han.github.io/hanareum-ai/install.sh | sh
 # Optional env vars:
-#   HANAREUM_VERSION=v0.9.9           # Pin specific tag (default: latest)
+#   HANAREUM_VERSION=v0.9.10          # Pin specific tag (default: latest)
 #   HANAREUM_INSTALL_DIR=$HOME/.hanareum
 #   HANAREUM_NO_PATH=1                # Skip shell profile PATH update
 
